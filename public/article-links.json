@@ -1,0 +1,85 @@
+{
+  "guide": "https://wonderloom.space/writing/mountains/",
+  "project": "https://wonderloom.space/projects/altiora/",
+  "articles": [
+    {
+      "id": 1,
+      "url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "sections": {
+        "relative-height": "2. 相对高差",
+        "viewshed-envelope": "3. 从山顶往下看",
+        "gongga-window": "4. 看得见多少"
+      },
+      "research": "articles/01-finding-high-mountains/README.md"
+    },
+    {
+      "id": 2,
+      "url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "sections": {
+        "angle-reduced-height": "1. 仰角修正高差",
+        "hidden-valley": "2. 澜沧江大峡谷",
+        "mountain-wall": "3. 山墙有多宽",
+        "viewpoint-parallax": "4. 在哪里看山"
+      },
+      "research": "articles/02-invisible-valley-to-mountain-wall/README.md"
+    },
+    {
+      "id": 3,
+      "url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "research": "articles/03-looking-up-from-human-settlements/README.md"
+    },
+    {
+      "id": 4,
+      "url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "research": "articles/04-scale-and-lens/README.md"
+    }
+  ],
+  "experiments": {
+    "meili": {
+      "route": "/",
+      "method": "meili",
+      "links": [
+        [
+          2,
+          "hidden-valley"
+        ],
+        [
+          2,
+          "mountain-wall"
+        ]
+      ]
+    },
+    "gongga": {
+      "route": "/gongga.html",
+      "method": "gongga",
+      "links": [
+        [
+          1,
+          "gongga-window"
+        ],
+        [
+          2,
+          "viewpoint-parallax"
+        ]
+      ]
+    },
+    "namcha": {
+      "route": "/namcha.html",
+      "method": "namcha",
+      "links": [
+        [
+          1,
+          "relative-height"
+        ],
+        [
+          1,
+          "viewshed-envelope"
+        ],
+        [
+          2,
+          "viewpoint-parallax"
+        ]
+      ]
+    }
+  }
+}

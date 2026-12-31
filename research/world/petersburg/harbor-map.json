@@ -1,0 +1,85 @@
+{
+  "source": "https://www.openstreetmap.org/api/0.6/map?bbox=-132.972,56.809,-132.956,56.817",
+  "accessed_utc": "2026-12-27T06:17:45.863305+00:00",
+  "raw_response_sha256": "ec416a379ab3dcec2571ae75d32b1c6e4483d54190dc61ede57744b5dbf6ee36",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "feature": {
+    "id": "114229578",
+    "version": "2",
+    "timestamp": "2021-01-02T14:44:07Z",
+    "name": "Ocean Beauty Seafood",
+    "geometry": [
+      [
+        56.8126018,
+        -132.9645482
+      ],
+      [
+        56.8123727,
+        -132.9641292
+      ],
+      [
+        56.8126224,
+        -132.9636493
+      ],
+      [
+        56.812666,
+        -132.9635712
+      ],
+      [
+        56.8125673,
+        -132.9633874
+      ],
+      [
+        56.8125988,
+        -132.9633242
+      ],
+      [
+        56.8127574,
+        -132.9630468
+      ],
+      [
+        56.8129453,
+        -132.9627182
+      ],
+      [
+        56.8130892,
+        -132.9629652
+      ],
+      [
+        56.8128925,
+        -132.9633412
+      ],
+      [
+        56.81296,
+        -132.9634752
+      ],
+      [
+        56.8130687,
+        -132.9632762
+      ],
+      [
+        56.813192,
+        -132.9635392
+      ],
+      [
+        56.8126018,
+        -132.9645482
+      ]
+    ],
+    "vertex_mean": [
+      56.81279493076923,
+      -132.96345934615385
+    ],
+    "vertex_mean_method": "arithmetic mean of nonduplicated closing vertices, not area centroid",
+    "mean_distance_azimuth": [
+      358.41273586160725,
+      60.70774204510363
+    ],
+    "vertex_distance_range_m": [
+      290.4278919280522,
+      406.00517970482764
+    ]
+  },
+  "limits": "Public industrial footprint only, not identification of individual photo buildings or boat position. Present map does not establish 2023 geometry. No residential elements retained."
+}

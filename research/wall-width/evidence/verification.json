@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "independentApplicationComparison": {
+    "real": {
+      "jsMaxVertexCoordinateErrorMetres": 0.0
+    },
+    "narrow": {
+      "jsMaxVertexCoordinateErrorMetres": 0.0
+    },
+    "wall": {
+      "jsMaxVertexCoordinateErrorMetres": 0.0
+    }
+  },
+  "applicationSectionMaxErrorMetres": 1.0913936421275139e-11,
+  "independentCameraProjectionMaxError": 1.0913936421275139e-11,
+  "independentRayCount": 72,
+  "rayVsRasterMaxDepthErrorMetres": 5.758192855864763e-08,
+  "centreRaysExact": true,
+  "skylineAboveBelowIndependentRays": true,
+  "zeroAmplitudeExact": true,
+  "componentGapAndCropTests": true,
+  "knownBadCentreMutationRejected": true,
+  "allChangedDepthPixelsAccountedFor": true,
+  "depthAttributionResolutions": [
+    [
+      1200,
+      600
+    ],
+    [
+      600,
+      300
+    ]
+  ],
+  "entireCentrePlaneUnchangedAllCases": true,
+  "finiteTerrainDomain": true
+}

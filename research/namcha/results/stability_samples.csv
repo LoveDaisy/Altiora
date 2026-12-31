@@ -1,0 +1,323 @@
+case,from_observer_m,terrain_m,los_clearance_m
+"max_line centre, 1m eye",399.000,1263.541,170.753788
+"max_line centre, 1m eye",394.000,1265.694,167.697505
+"max_line centre, 1m eye",389.000,1267.645,164.844263
+"max_line centre, 1m eye",384.000,1269.432,162.154432
+"max_line centre, 1m eye",379.000,1271.235,159.448400
+"max_line centre, 1m eye",374.000,1273.055,156.726167
+"max_line centre, 1m eye",369.000,1274.891,153.987734
+"max_line centre, 1m eye",364.000,1276.817,151.158432
+"max_line centre, 1m eye",359.000,1279.141,147.931624
+"max_line centre, 1m eye",354.000,1281.466,144.703638
+"max_line centre, 1m eye",349.000,1283.792,141.474475
+"max_line centre, 1m eye",344.000,1286.120,138.244135
+"max_line centre, 1m eye",339.000,1288.448,135.012618
+"max_line centre, 1m eye",334.000,1291.628,130.928563
+"max_line centre, 1m eye",329.000,1295.038,126.614285
+"max_line centre, 1m eye",324.000,1298.431,122.317435
+"max_line centre, 1m eye",319.000,1301.807,118.038016
+"max_line centre, 1m eye",314.000,1305.165,113.776027
+"max_line centre, 1m eye",309.000,1309.004,109.032520
+"max_line centre, 1m eye",304.000,1313.606,103.524792
+"max_line centre, 1m eye",299.000,1318.201,98.025309
+"max_line centre, 1m eye",294.000,1322.787,92.534073
+"max_line centre, 1m eye",289.000,1327.365,87.051084
+"max_line centre, 1m eye",284.000,1331.934,81.576425
+"max_line centre, 1m eye",279.000,1336.486,76.119741
+"max_line centre, 1m eye",274.000,1341.034,70.666799
+"max_line centre, 1m eye",269.000,1345.578,65.217601
+"max_line centre, 1m eye",264.000,1350.117,59.773082
+"max_line centre, 1m eye",259.000,1354.630,54.355482
+"max_line centre, 1m eye",254.000,1358.038,50.043303
+"max_line centre, 1m eye",249.000,1360.776,46.401557
+"max_line centre, 1m eye",244.000,1363.497,42.777620
+"max_line centre, 1m eye",239.000,1366.200,39.171493
+"max_line centre, 1m eye",234.000,1368.885,35.583175
+"max_line centre, 1m eye",229.000,1371.317,32.247711
+"max_line centre, 1m eye",224.000,1372.981,29.681261
+"max_line centre, 1m eye",219.000,1374.630,27.129786
+"max_line centre, 1m eye",214.000,1376.265,24.593286
+"max_line centre, 1m eye",209.000,1377.884,22.071761
+"max_line centre, 1m eye",204.000,1379.488,19.565212
+"max_line centre, 1m eye",199.000,1380.712,17.439876
+"max_line centre, 1m eye",194.000,1381.857,15.392319
+"max_line centre, 1m eye",189.000,1382.988,13.359582
+"max_line centre, 1m eye",184.000,1384.104,11.341665
+"max_line centre, 1m eye",179.000,1385.206,9.338568
+"max_line centre, 1m eye",174.000,1385.486,8.156924
+"max_line centre, 1m eye",169.000,1384.835,7.907953
+"max_line centre, 1m eye",164.000,1384.164,7.678895
+"max_line centre, 1m eye",159.000,1383.473,7.469749
+"max_line centre, 1m eye",154.000,1382.762,7.280516
+"max_line centre, 1m eye",149.000,1381.829,7.313997
+"max_line centre, 1m eye",144.000,1378.684,9.560788
+"max_line centre, 1m eye",139.000,1375.542,11.804840
+"max_line centre, 1m eye",134.000,1372.403,14.046153
+"max_line centre, 1m eye",129.000,1369.267,16.284728
+"max_line centre, 1m eye",124.000,1366.133,18.520565
+"max_line centre, 1m eye",119.000,1363.111,20.645366
+"max_line centre, 1m eye",114.000,1360.166,22.691512
+"max_line centre, 1m eye",109.000,1357.260,24.700297
+"max_line centre, 1m eye",104.000,1354.390,26.671721
+"max_line centre, 1m eye",99.000,1351.558,28.605783
+"max_line centre, 1m eye",94.000,1349.191,30.074443
+"max_line centre, 1m eye",89.000,1347.776,30.590336
+"max_line centre, 1m eye",84.000,1346.375,31.091880
+"max_line centre, 1m eye",79.000,1344.988,31.579076
+"max_line centre, 1m eye",74.000,1343.616,32.051924
+"max_line centre, 1m eye",69.000,1342.258,32.510423
+"max_line centre, 1m eye",64.000,1342.694,31.173544
+"max_line centre, 1m eye",59.000,1343.261,29.705365
+"max_line centre, 1m eye",54.000,1343.826,28.239508
+"max_line centre, 1m eye",49.000,1344.388,26.775972
+"max_line centre, 1m eye",44.000,1344.948,25.314759
+"max_line centre, 1m eye",39.000,1346.145,23.215890
+"max_line centre, 1m eye",34.000,1347.883,20.575629
+"max_line centre, 1m eye",29.000,1349.633,17.922946
+"max_line centre, 1m eye",24.000,1351.396,15.257840
+"max_line centre, 1m eye",19.000,1353.172,12.580312
+"max_line centre, 1m eye",14.000,1355.028,9.821373
+"max_line centre, 1m eye",9.000,1357.259,6.687873
+"max_line centre, 1m eye",4.000,1359.508,3.535868
+"max_line north 30m, 1m eye",399.834,1271.917,175.763772
+"max_line north 30m, 1m eye",394.834,1273.763,173.017267
+"max_line north 30m, 1m eye",389.834,1275.429,170.450596
+"max_line north 30m, 1m eye",384.834,1276.788,168.191231
+"max_line north 30m, 1m eye",379.834,1278.143,165.936761
+"max_line north 30m, 1m eye",374.834,1279.492,163.687186
+"max_line north 30m, 1m eye",369.834,1280.837,161.442506
+"max_line north 30m, 1m eye",364.834,1282.176,159.202721
+"max_line north 30m, 1m eye",359.834,1284.497,155.980399
+"max_line north 30m, 1m eye",354.834,1286.819,152.757458
+"max_line north 30m, 1m eye",349.834,1289.131,149.544955
+"max_line north 30m, 1m eye",344.834,1291.432,146.342888
+"max_line north 30m, 1m eye",339.834,1293.722,143.151259
+"max_line north 30m, 1m eye",334.834,1297.039,138.933157
+"max_line north 30m, 1m eye",329.834,1301.028,134.041251
+"max_line north 30m, 1m eye",324.834,1305.015,129.151540
+"max_line north 30m, 1m eye",319.834,1309.000,124.264025
+"max_line north 30m, 1m eye",314.834,1312.983,119.378705
+"max_line north 30m, 1m eye",309.834,1317.156,114.302637
+"max_line north 30m, 1m eye",304.834,1322.019,108.536700
+"max_line north 30m, 1m eye",299.834,1326.896,102.756016
+"max_line north 30m, 1m eye",294.834,1331.788,96.960585
+"max_line north 30m, 1m eye",289.834,1336.695,91.150406
+"max_line north 30m, 1m eye",284.834,1341.616,85.325479
+"max_line north 30m, 1m eye",279.834,1346.384,79.654168
+"max_line north 30m, 1m eye",274.834,1351.088,74.047475
+"max_line north 30m, 1m eye",269.834,1355.787,68.444479
+"max_line north 30m, 1m eye",264.834,1360.483,62.845180
+"max_line north 30m, 1m eye",259.834,1365.176,57.249577
+"max_line north 30m, 1m eye",254.834,1369.044,52.479280
+"max_line north 30m, 1m eye",249.834,1371.915,48.706523
+"max_line north 30m, 1m eye",244.834,1374.784,44.935527
+"max_line north 30m, 1m eye",239.834,1377.652,41.166290
+"max_line north 30m, 1m eye",234.834,1380.518,37.398813
+"max_line north 30m, 1m eye",229.834,1383.341,33.674378
+"max_line north 30m, 1m eye",224.834,1385.592,30.522803
+"max_line north 30m, 1m eye",219.834,1387.830,27.383287
+"max_line north 30m, 1m eye",214.834,1390.057,24.255832
+"max_line north 30m, 1m eye",209.834,1392.271,21.140438
+"max_line north 30m, 1m eye",204.834,1394.474,18.037104
+"max_line north 30m, 1m eye",199.834,1396.633,14.976750
+"max_line north 30m, 1m eye",194.834,1398.757,11.952017
+"max_line north 30m, 1m eye",189.834,1400.858,8.950348
+"max_line north 30m, 1m eye",184.834,1402.936,5.971744
+"max_line north 30m, 1m eye",179.834,1404.991,3.016204
+"max_line north 30m, 1m eye",174.834,1406.391,0.715912
+"max_line north 30m, 1m eye",169.834,1406.301,-0.092359
+"max_line north 30m, 1m eye",164.834,1406.201,-0.890958
+"max_line north 30m, 1m eye",159.834,1406.091,-1.679886
+"max_line north 30m, 1m eye",154.834,1405.972,-2.459142
+"max_line north 30m, 1m eye",149.834,1405.843,-3.228726
+"max_line north 30m, 1m eye",144.834,1402.972,-1.254023
+"max_line north 30m, 1m eye",139.834,1399.849,0.972681
+"max_line north 30m, 1m eye",134.834,1396.728,3.198328
+"max_line north 30m, 1m eye",129.834,1393.607,5.422917
+"max_line north 30m, 1m eye",124.834,1390.488,7.646449
+"max_line north 30m, 1m eye",119.834,1387.092,10.146427
+"max_line north 30m, 1m eye",114.834,1383.458,12.885317
+"max_line north 30m, 1m eye",109.834,1379.831,15.616753
+"max_line north 30m, 1m eye",104.834,1376.212,18.340736
+"max_line north 30m, 1m eye",99.834,1372.600,21.057264
+"max_line north 30m, 1m eye",94.834,1369.282,23.479778
+"max_line north 30m, 1m eye",89.834,1367.628,24.237155
+"max_line north 30m, 1m eye",84.834,1365.972,24.995134
+"max_line north 30m, 1m eye",79.834,1364.317,25.753714
+"max_line north 30m, 1m eye",74.834,1362.660,26.512896
+"max_line north 30m, 1m eye",69.834,1361.003,27.272679
+"max_line north 30m, 1m eye",64.834,1360.965,26.412814
+"max_line north 30m, 1m eye",59.834,1361.434,25.044701
+"max_line north 30m, 1m eye",54.834,1361.908,23.671377
+"max_line north 30m, 1m eye",49.834,1362.387,22.292844
+"max_line north 30m, 1m eye",44.834,1362.872,20.909102
+"max_line north 30m, 1m eye",39.834,1363.641,19.240155
+"max_line north 30m, 1m eye",34.834,1364.879,17.102870
+"max_line north 30m, 1m eye",29.834,1366.127,14.955103
+"max_line north 30m, 1m eye",24.834,1367.385,12.796854
+"max_line north 30m, 1m eye",19.834,1368.654,10.628123
+"max_line north 30m, 1m eye",14.834,1369.933,8.448910
+"max_line north 30m, 1m eye",9.834,1371.535,5.947508
+"max_line north 30m, 1m eye",4.834,1373.146,3.436269
+"max_line north 30m, 1m eye",0.000,1374.711,1.000938
+"max_stencil centre, 1m eye",399.000,1280.130,169.100658
+"max_stencil centre, 1m eye",394.000,1282.382,165.949025
+"max_stencil centre, 1m eye",389.000,1284.626,162.806600
+"max_stencil centre, 1m eye",384.000,1286.860,159.673383
+"max_stencil centre, 1m eye",379.000,1288.985,156.648309
+"max_stencil centre, 1m eye",374.000,1291.054,153.680675
+"max_stencil centre, 1m eye",369.000,1293.100,150.735479
+"max_stencil centre, 1m eye",364.000,1295.124,147.812721
+"max_stencil centre, 1m eye",359.000,1297.125,144.912401
+"max_stencil centre, 1m eye",354.000,1299.172,141.966222
+"max_stencil centre, 1m eye",349.000,1301.325,138.914403
+"max_stencil centre, 1m eye",344.000,1303.452,135.888720
+"max_stencil centre, 1m eye",339.000,1305.552,132.889173
+"max_stencil centre, 1m eye",334.000,1307.626,129.915761
+"max_stencil centre, 1m eye",329.000,1309.675,126.968486
+"max_stencil centre, 1m eye",324.000,1311.529,124.214718
+"max_stencil centre, 1m eye",319.000,1313.366,121.479547
+"max_stencil centre, 1m eye",314.000,1315.191,118.755312
+"max_stencil centre, 1m eye",309.000,1317.006,116.042014
+"max_stencil centre, 1m eye",304.000,1318.809,113.339652
+"max_stencil centre, 1m eye",299.000,1320.214,111.036577
+"max_stencil centre, 1m eye",294.000,1321.329,109.023575
+"max_stencil centre, 1m eye",289.000,1322.446,107.007742
+"max_stencil centre, 1m eye",284.000,1323.567,104.989075
+"max_stencil centre, 1m eye",279.000,1324.690,102.967577
+"max_stencil centre, 1m eye",274.000,1325.811,100.948252
+"max_stencil centre, 1m eye",269.000,1326.916,98.945355
+"max_stencil centre, 1m eye",264.000,1328.028,96.935424
+"max_stencil centre, 1m eye",259.000,1329.147,94.918458
+"max_stencil centre, 1m eye",254.000,1330.273,92.894457
+"max_stencil centre, 1m eye",249.000,1331.406,90.863421
+"max_stencil centre, 1m eye",244.000,1332.162,89.209590
+"max_stencil centre, 1m eye",239.000,1332.827,87.646676
+"max_stencil centre, 1m eye",234.000,1333.496,86.079888
+"max_stencil centre, 1m eye",229.000,1334.169,84.509226
+"max_stencil centre, 1m eye",224.000,1334.846,82.934688
+"max_stencil centre, 1m eye",219.000,1334.668,82.215658
+"max_stencil centre, 1m eye",214.000,1333.293,82.694581
+"max_stencil centre, 1m eye",209.000,1331.928,83.163989
+"max_stencil centre, 1m eye",204.000,1330.572,83.623883
+"max_stencil centre, 1m eye",199.000,1329.226,84.074262
+"max_stencil centre, 1m eye",194.000,1327.850,84.554869
+"max_stencil centre, 1m eye",189.000,1325.220,86.290454
+"max_stencil centre, 1m eye",184.000,1322.584,88.031658
+"max_stencil centre, 1m eye",179.000,1319.943,89.778482
+"max_stencil centre, 1m eye",174.000,1317.296,91.530925
+"max_stencil centre, 1m eye",169.000,1314.643,93.288987
+"max_stencil centre, 1m eye",164.000,1313.149,93.887261
+"max_stencil centre, 1m eye",159.000,1312.301,93.838697
+"max_stencil centre, 1m eye",154.000,1311.462,93.781718
+"max_stencil centre, 1m eye",149.000,1310.631,93.716325
+"max_stencil centre, 1m eye",144.000,1309.809,93.642516
+"max_stencil centre, 1m eye",139.000,1309.308,93.246771
+"max_stencil centre, 1m eye",134.000,1309.713,91.944762
+"max_stencil centre, 1m eye",129.000,1310.132,90.627709
+"max_stencil centre, 1m eye",124.000,1310.567,89.295613
+"max_stencil centre, 1m eye",119.000,1311.017,87.948473
+"max_stencil centre, 1m eye",114.000,1311.482,86.586289
+"max_stencil centre, 1m eye",109.000,1312.570,84.599957
+"max_stencil centre, 1m eye",104.000,1313.759,82.513190
+"max_stencil centre, 1m eye",99.000,1314.960,80.413762
+"max_stencil centre, 1m eye",94.000,1316.174,78.301672
+"max_stencil centre, 1m eye",89.000,1317.401,76.176921
+"max_stencil centre, 1m eye",84.000,1319.323,73.355896
+"max_stencil centre, 1m eye",79.000,1321.968,69.811804
+"max_stencil centre, 1m eye",74.000,1324.619,66.261305
+"max_stencil centre, 1m eye",69.000,1327.276,62.704398
+"max_stencil centre, 1m eye",64.000,1329.940,59.141085
+"max_stencil centre, 1m eye",59.000,1332.724,55.457381
+"max_stencil centre, 1m eye",54.000,1336.504,50.776806
+"max_stencil centre, 1m eye",49.000,1340.292,46.088364
+"max_stencil centre, 1m eye",44.000,1344.088,41.392056
+"max_stencil centre, 1m eye",39.000,1347.892,36.687880
+"max_stencil centre, 1m eye",34.000,1351.703,31.975838
+"max_stencil centre, 1m eye",29.000,1355.488,27.290684
+"max_stencil centre, 1m eye",24.000,1359.268,22.610286
+"max_stencil centre, 1m eye",19.000,1363.017,17.961173
+"max_stencil centre, 1m eye",14.000,1366.753,13.324587
+"max_stencil centre, 1m eye",9.000,1370.495,8.682441
+"max_stencil centre, 1m eye",4.000,1374.039,4.238364
+"max_stencil north 30m, 1m eye",399.768,1280.231,172.168933
+"max_stencil north 30m, 1m eye",394.768,1282.814,168.687211
+"max_stencil north 30m, 1m eye",389.768,1285.390,165.211695
+"max_stencil north 30m, 1m eye",384.768,1287.961,161.742385
+"max_stencil north 30m, 1m eye",379.768,1290.732,158.071798
+"max_stencil north 30m, 1m eye",374.768,1293.644,154.260490
+"max_stencil north 30m, 1m eye",369.768,1296.537,150.467716
+"max_stencil north 30m, 1m eye",364.768,1299.412,146.693475
+"max_stencil north 30m, 1m eye",359.768,1302.268,142.937769
+"max_stencil north 30m, 1m eye",354.768,1305.192,139.114647
+"max_stencil north 30m, 1m eye",349.768,1308.471,134.935270
+"max_stencil north 30m, 1m eye",344.768,1311.725,130.781806
+"max_stencil north 30m, 1m eye",339.768,1314.953,126.654256
+"max_stencil north 30m, 1m eye",334.768,1318.155,122.552619
+"max_stencil north 30m, 1m eye",329.768,1321.331,118.476897
+"max_stencil north 30m, 1m eye",324.768,1324.171,114.737167
+"max_stencil north 30m, 1m eye",319.768,1326.909,111.099646
+"max_stencil north 30m, 1m eye",314.768,1329.623,107.486524
+"max_stencil north 30m, 1m eye",309.768,1332.313,103.897800
+"max_stencil north 30m, 1m eye",304.768,1334.978,100.333474
+"max_stencil north 30m, 1m eye",299.768,1337.219,97.193255
+"max_stencil north 30m, 1m eye",294.768,1338.875,94.639114
+"max_stencil north 30m, 1m eye",289.768,1340.510,92.105673
+"max_stencil north 30m, 1m eye",284.768,1342.125,89.592931
+"max_stencil north 30m, 1m eye",279.768,1343.719,87.100887
+"max_stencil north 30m, 1m eye",274.768,1345.276,84.645629
+"max_stencil north 30m, 1m eye",269.768,1346.294,82.729736
+"max_stencil north 30m, 1m eye",264.768,1347.310,80.815805
+"max_stencil north 30m, 1m eye",259.768,1348.325,78.903837
+"max_stencil north 30m, 1m eye",254.768,1349.337,76.993830
+"max_stencil north 30m, 1m eye",249.768,1350.348,75.085786
+"max_stencil north 30m, 1m eye",244.768,1351.085,73.451192
+"max_stencil north 30m, 1m eye",239.768,1351.670,71.968244
+"max_stencil north 30m, 1m eye",234.768,1352.254,70.487150
+"max_stencil north 30m, 1m eye",229.768,1352.836,69.007907
+"max_stencil north 30m, 1m eye",224.768,1353.417,67.530518
+"max_stencil north 30m, 1m eye",219.768,1353.462,66.588243
+"max_stencil north 30m, 1m eye",214.768,1351.980,67.174980
+"max_stencil north 30m, 1m eye",209.768,1350.489,67.770664
+"max_stencil north 30m, 1m eye",204.768,1348.989,68.375297
+"max_stencil north 30m, 1m eye",199.768,1347.481,68.988878
+"max_stencil north 30m, 1m eye",194.768,1345.963,69.611407
+"max_stencil north 30m, 1m eye",189.768,1343.371,71.309105
+"max_stencil north 30m, 1m eye",184.768,1340.634,73.151662
+"max_stencil north 30m, 1m eye",179.768,1337.907,74.984597
+"max_stencil north 30m, 1m eye",174.768,1335.190,76.807910
+"max_stencil north 30m, 1m eye",169.768,1332.482,78.621601
+"max_stencil north 30m, 1m eye",164.768,1330.435,79.774425
+"max_stencil north 30m, 1m eye",159.768,1329.081,80.232194
+"max_stencil north 30m, 1m eye",154.768,1327.745,80.673066
+"max_stencil north 30m, 1m eye",149.768,1326.426,81.097041
+"max_stencil north 30m, 1m eye",144.768,1325.123,81.504118
+"max_stencil north 30m, 1m eye",139.768,1323.937,81.795281
+"max_stencil north 30m, 1m eye",134.768,1323.621,81.214262
+"max_stencil north 30m, 1m eye",129.768,1323.329,80.610651
+"max_stencil north 30m, 1m eye",124.768,1323.059,79.984446
+"max_stencil north 30m, 1m eye",119.768,1322.811,79.335648
+"max_stencil north 30m, 1m eye",114.768,1322.586,78.664257
+"max_stencil north 30m, 1m eye",109.768,1323.039,77.314515
+"max_stencil north 30m, 1m eye",104.768,1323.754,75.701648
+"max_stencil north 30m, 1m eye",99.768,1324.474,74.084507
+"max_stencil north 30m, 1m eye",94.768,1325.199,72.463092
+"max_stencil north 30m, 1m eye",89.768,1325.927,70.837402
+"max_stencil north 30m, 1m eye",84.768,1327.194,68.673133
+"max_stencil north 30m, 1m eye",79.768,1329.532,65.436310
+"max_stencil north 30m, 1m eye",74.768,1331.878,62.191566
+"max_stencil north 30m, 1m eye",69.768,1334.232,58.938901
+"max_stencil north 30m, 1m eye",64.768,1336.593,55.678313
+"max_stencil north 30m, 1m eye",59.768,1338.963,52.409805
+"max_stencil north 30m, 1m eye",54.768,1342.312,48.161712
+"max_stencil north 30m, 1m eye",49.768,1345.732,43.841256
+"max_stencil north 30m, 1m eye",44.768,1349.173,39.500543
+"max_stencil north 30m, 1m eye",39.768,1352.635,35.139575
+"max_stencil north 30m, 1m eye",34.768,1356.116,30.758351
+"max_stencil north 30m, 1m eye",29.768,1359.566,26.409078
+"max_stencil north 30m, 1m eye",24.768,1362.982,22.093333
+"max_stencil north 30m, 1m eye",19.768,1366.407,17.768618
+"max_stencil north 30m, 1m eye",14.768,1369.841,13.434933
+"max_stencil north 30m, 1m eye",9.768,1373.283,9.092277
+"max_stencil north 30m, 1m eye",4.768,1376.670,4.806073
+"max_stencil north 30m, 1m eye",0.000,1379.617,1.000938

@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E094_00_DEM/Copernicus_DSM_COG_10_N29_00_E094_00_DEM.tif",
+      "sha256": "a91cf8ca8e47bcaf3e5c1e6f2c39d71388227fb8ab70fcf688255ff9daa81642",
+      "bytes": 40248500
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+      "sha256": "b2374af9b76b2e9f5d7950f8df64295e3e76b0e73e2ee551f8d52a776b750587",
+      "bytes": 41838101
+    }
+  ],
+  "masks": {
+    "FLM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_FLM.tif",
+      "sha256": "a894636bcc8101ae1aec45516942bc5a7e7d4e47ca27b1186b7ed074b3771942",
+      "bytes": 2009090
+    },
+    "EDM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_EDM.tif",
+      "sha256": "66dc980c514dac59e9a2b57975c992bf7ff7c4939a85d17677a124ee07ac533f",
+      "bytes": 1550809
+    }
+  },
+  "target": {
+    "lon": 95.06527777777777,
+    "lat": 29.639166666666668,
+    "height_m": 7354.8857421875,
+    "endpoint_scenario": "native",
+    "surface_at_endpoint_m": 7354.885742186501
+  },
+  "stations": {
+    "max_line": {
+      "lon": 95.4037638798517,
+      "lat": 29.618160348471516,
+      "ground_m": 1361.3208351785738,
+      "eye_m": 2,
+      "azimuth_deg": 274.1673400428938,
+      "target_angle_deg": 10.197628286223908
+    },
+    "max_stencil": {
+      "lon": 95.40422507028498,
+      "lat": 29.617484908366453,
+      "ground_m": 1376.5561046192424,
+      "eye_m": 2,
+      "azimuth_deg": 274.2925663097881,
+      "target_angle_deg": 10.156281717386271
+    }
+  },
+  "scene_files": {
+    "public/namcha/max_line.bin.gz": "ef292f77cb7685bcf12f5a0f63f9447fcd983cf2a49a42022a7d82d8494c8e56",
+    "public/namcha/max_stencil.bin.gz": "23e4548b4b09d7285f00e04eb0614dd0bce6d0437945a1a5676b21a327924090"
+  }
+}

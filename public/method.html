@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>地形与实验方法 · Altiora</title
+  ><style>
+    body {
+      font:
+        16px/1.85 -apple-system,
+        BlinkMacSystemFont,
+        "PingFang SC",
+        "Microsoft YaHei",
+        sans-serif;
+      color: #171717;
+      background: #f8f8f8;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 12px;
+    }
+    :focus-visible { outline: 2px solid #1d5fbf; outline-offset: 3px; }
+    nav a { display: inline-block; min-height: 44px; }
+    a {
+      color: inherit;
+      text-underline-offset: 4px;
+    }
+    p {
+      margin: 12px 0;
+    }
+    code {
+      font-size: 13px;
+      word-break: break-all;
+    }
+    pre {
+      padding: 16px;
+      background: #ececec;
+      overflow: auto;
+    }
+    table {
+      display: block;
+      overflow-x: auto;
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      padding: 10px 4px;
+      border-bottom: 1px solid #ddd;
+      text-align: right;
+      white-space: nowrap;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+    }
+    small {
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+  <nav aria-label="山名导航"><a href="/">← 梅里山景</a> · <a href="/gongga.html">贡嘎</a> · <a href="/namcha.html">南迦巴瓦</a></nav>
+  <h1>三座山，三组有条件的实验</h1>
+  <p>从具体问题进入方法，再回到同一实验。<a href="https://wonderloom.space/writing/mountains/">系列导读</a> · <a href="https://wonderloom.space/projects/altiora/">项目介绍</a></p>
+  <section id="meili"><h2>梅里：填谷、局部挖填与山脊两翼</h2>
+  <p><a href="/">整体填谷</a> · <a href="/?mode=local">局部挖填</a> · <a href="/?mode=wall">山脊两翼</a>。约 60 m 抽稀网格，针孔相机，球形曲率，无折射。6636 m 为模型峰顶；原谷底 3.952 km / 1997.361 m；50% 抬升约 718 m 仍被挡，99.96% 有 Float32 运算路径分歧。下文详列梅里算法与复现。</p>
+  <p>第二篇使用 70° 水平视场的卫星纹理模拟，部分近景侵蚀锐化；本站使用示意雪色、光照与不同画幅。文章 flat_to_eye 是填成与眼位地面同高的平地；本站 100% 沿曲率网格变形，100% 理想角隙仅 0.000012°，不能称为肉眼可辨。文章山墙是 ±50°、14–29 km 的露出角域；本站 W/T 为 ±30° 内量线以上的中心连续／总角宽。相同机制不意味着指标相同。</p>
+  <p><a href="https://wonderloom.space/writing/articles/mountains-2/#hidden-valley">第二篇 §2 澜沧江大峡谷</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#mountain-wall">§3 山墙有多宽</a></p></section>
+  <section id="gongga"><h2>贡嘎：眼位与角窗</h2>
+  <p><a href="/gongga.html">回到贡嘎 31 眼位</a>。GLO-30、WGS84 测地线、有效地球半径，折射 k=0.13；眼高随地面 +2 m。本站 +175 → +200 m 跨 25 m，最大仰角前景坡约从 26.62 km 换到 25 m。文章第二篇的 +175/+185 m 跨 10 m，不能在滑杆里寻找 +185。文章第二篇用 DSM 山顶约 7437.52 m；本站 7508.9 m 为独立假设点，未拔高表面；第一篇标称峰高与前景窗口也不证明峰尖可见。</p>
+  <p><a href="https://wonderloom.space/writing/articles/mountains-1/#gongga-window">第一篇 §4 看得见多少</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#viewpoint-parallax">第二篇 §4 在哪里看山</a> · <a href="https://github.com/LoveDaisy/Altiora/blob/main/research/gongga/README.md">输入与复建</a></p></section>
+  <section id="namcha"><h2>南迦巴瓦：近坡视差与有限六眼位</h2>
+  <p><a href="/namcha.html">13 站拖动眼位</a> · <a href="/namcha.html?mode=eyes">六个眼位</a>。球半径 6371008.8 m、无折射、原生约 30 m DSM；表面代理 7354.8857 m 位于 ASTER 填补区，未闭合到标称 7782 m 真峰。单线最优高差约 5993.6 m 仅针对已检验候选；九点眼位不是整个邻域保证。西侧 8–12 km 子集眼位不是文章索松村 18 km 的相机。</p>
+  <p>第一篇采用标称峰高、R=6371 km、k=0.13，并排除峰周 500 m；本站检查近峰末段，保留“裁剪会误判”的反例。第二篇 A/B 约 87 m、地面 +2 m 与本站路径两端相承，但文章有纹理与近景锐化，不能按像素核对。本站 13 站非等距，s05 距 A 19.10575 m、s06 为 21.83515 m；同一远坡点由挡转为有限检查通，不是连续临界值。s06 的 9° 射线仍撞约 161 m 近坡；天际线、首次命中与绘图区间代表样点须分读。</p>
+  <p><a href="https://wonderloom.space/writing/articles/mountains-1/#relative-height">第一篇 §2 相对高差</a> · <a href="https://wonderloom.space/writing/articles/mountains-1/#viewshed-envelope">§3 从山顶往下看</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#viewpoint-parallax">第二篇 §4 在哪里看山</a> · <a href="https://github.com/LoveDaisy/Altiora/blob/main/research/namcha/ENDPOINTS.md">端点审计</a></p></section>
+  <p>章节 ID 是主站接入契约，尚需站主开通与实测；当前构建不代表线上已经可访问。</p>
+  <h2>梅里的网格、相机与计算细节</h2>
+  <p>
+    这是一项固定观察点的地形思想实验。依据是公开数字表面模型（含编辑与填补）；假想的是有限区域里的挖填和两翼变形；“看起来是否更高”留给观看者判断。地形高差、相机和光照在操作中不作夸张或重构。
+  </p>
+  <h2>先区分模型、现场与假想改动</h2>
+  <p>源产品 GLO-30 是 DSM，不是一条纯粹的原生雷达测量链。模型谷底的两个支持顶点分别记录为河流编辑和 SRTM30 外部填补；6636 米模型峰顶及近峰挡山表面来自 SRTM30plus 填补。眼位、99% 时的限制坡折及首次撞坡支持未标记填补，不能据此推断全条视线无编辑。类别是产品记录，不是高程误差或真假概率。</p>
+  <p>关键点定义、源行列、插值权重及类别见仓库 <code>research/terrain-sources/README.md</code>、<code>research/terrain-sources/evidence/points.json</code>、<code>research/terrain-sources/evidence/meili-points.json</code>。源对象 URL、字节哈希和类别依据见 <code>research/terrain-sources/evidence/sources.json</code>。这是一组有限关键点核验，不是全域来源普查；未修改本作品的数据或计算。</p>
+  <p>图中“卡瓦格博方向”仅为方向投影：模型峰顶被近脊遮挡。6740 米为标称峰高，6636 米为本派生网格保留值；约 99.96% 是此网格和运算路径下的填谷临界量，不是现场施工或肉眼辨认阈值。“更高”“更壮观”由观看者判断，不设跨山评分。</p>
+  <p>梅里采用固定针孔相机，整体 / 局部的竖视场为 38°，山墙模式固定 2∶1 画幅；贡嘎为 8°×4°共同视场与 2°×2°放大，南迦巴瓦为 60°水平等角柱面投影。三站只在各自明确的投影和尺度内比较，不能直接跨图比山的像素高度。</p>
+  <h2>视点与峰顶怎样确定</h2>
+  <p>
+    观察点取自<a
+      href="https://en-gb.topographic-map.com/map-4mqmgp/飞来寺观景台/"
+      >公开地图“飞来寺观景台”的地名标注范围</a
+    >
+    (28.44116, 98.87591)–(28.44126, 98.87601) 的中心，即
+    28.44121°N、98.87596°E。位置在澜沧江东侧，朝向西侧雪山；<a
+      href="https://www.ynxc.gov.cn/uploadfile/s61/2024/0419/20240419095132272.pdf"
+      >云南公开旅游资料</a
+    >也将飞来寺列为正对卡瓦格博的观景点。本选点是有公开依据的地形探针，没有实测平台边缘或相机站位；不能保证现场的树、栏杆、建筑、道路和游客遮挡情况。
+  </p>
+  <p>
+    用<a
+      href="https://geographic.org/geographic_names/name.php?c=china&amp;fid=1186&amp;uni=10912894"
+      >地名库卡瓦格博坐标</a
+    >
+    (28.44004°N、98.68726°E) 作为搜索线索，在其经纬各 ±0.018° 范围内寻找原生 DEM
+    最大值；得到 28.438333°N、98.682500°E，6636.888 米。交付网格里保留的最高点为
+    28.438333°N、98.682222°E，6636
+    米。此处标记称为“模型峰顶”，不把地名库中的标称 6740 米当成 DEM 高度。约 103
+    米的差异保留原样；这里没有足够证据把误差归因于某一个因素。
+  </p>
+  <h2>数据、使用条件与像元中心</h2>
+  <p>
+    数据来自
+    <a href="https://registry.opendata.aws/copernicus-dem/"
+      >AWS Open Data 的 Copernicus DEM</a
+    >，GLO-30，N28E098，2021 发布集合。它是
+    DSM，包含地表、植被和建筑影响，不能视为裸地实测。水平坐标 EPSG:4326 /
+    WGS84，高程参考 EGM2008。使用条件见
+    <a
+      href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+      >Copernicus 官方数据页与许可入口</a
+    >，GLO-30
+    可免费使用、修改和再分发，并须保留来源和责任声明。此切片没有卫星影像纹理，也没有外部照片。
+  </p>
+  <p>
+    精确源对象：<a
+      href="https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E098_00_DEM/Copernicus_DSM_COG_10_N28_00_E098_00_DEM.tif"
+      >Copernicus_DSM_COG_10_N28_00_E098_00_DEM.tif</a
+    >。按
+    <a href="https://copernicus-dem-30m.s3.amazonaws.com/readme.html"
+      >AWS 像元说明</a
+    >，最西列中心在 98°E，最北行中心在
+    29°N；右、下重复边已去掉。实际仿射外边界起点是
+    97.9998611111°E、29.0001388889°N，不能把它误作像元中心。
+  </p>
+  <p>
+    只读窗口
+    col=1940、row=1370、width=1321、height=1301；每隔一个原生像元取样，再将高程四舍五入至米。输出
+    661×651 点，东西间距约 54 米、南北约 62 米，共 858,000
+    个三角形。保留本地派生网格仅 860,622
+    字节，不需要在线下载才能看。没有平均滤波，没有程序补造的山脊，没有垂直夸张。
+  </p>
+  <p>
+    <code>meili.u16</code>：小端 uint16、逐行北至南。西北像元中心
+    98.5388888889°E、28.6194444444°N，增量
+    +1/1800°、−1/1800°。SHA256：<code>abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe</code>。完整参数见同目录
+    <a href="/data/meili.json">meili.json</a>。
+  </p>
+  <h2>究竟填了哪里</h2>
+  <p>
+    以观察点指向模型峰顶的方向为中心线，在距观察者 700 米至峰距的 80%（约 15.17
+    千米）、两侧各 7 千米以内定义填谷区；纵横边缘各有 900 米的 smoothstep
+    过渡。观察点附近和峰顶均在保护区，不受改变。每个顶点只抬升低于观察点地面的部分，目标高程为
+    3433.092 米；从不削山。100%
+    表示达到这个带保护边缘的目标，不表示整条剖面都变成平线。
+  </p>
+  <p>
+    <code>Δh = max(0, h_observer_ground − h_original) × mask</code>，<code
+      >h(t) = h_original + t × Δh</code
+    >，<code>0 ≤ t ≤ 1</code>。先计算顶点
+    Δh，之后在同一组三角面上插值；画面、剖面和读数共用
+    <code>src/model.js</code> 与
+    <code>src/mesh-section.js</code
+    >。蓝色表面标记只对当前通过深度测试、确实画出来的已抬升表面着色；它不显示藏在其他山坡后面的填土。
+  </p>
+  <h2>固定条件与投影核算</h2>
+  <p>
+    观察点网格高程 3433.092 米，眼睛高于地面 1.7 米，眼高 3434.792 米。相机方位
+    269.078723°、向上俯仰 2°、垂直视场 38°，近裁剪面 0.5 米，远裁剪面 90
+    千米。不提供移动相机控件，滑杆只改填土量。屏幕宽高变化时保留垂直视场，水平视场按宽高比变化；同一窗口里的对照使用完全相同的投影矩阵。
+  </p>
+  <p>
+    网格将经纬高转换到半径 6371008.8
+    米球体的观察点局部东/上/南坐标，保留地球曲率。原高程用于材质，坡面明暗由当前三角面法向、固定示意光源得到。灰绿岩土、示意雪色和固定雾化提供可辨的前后层次，不代表当地实况，也没有计算山体投影。
+  </p>
+  <p>
+    独立 Python 程序不导入前端模型或 THREE：从二进制网格独立取样眼高，用 WGS84
+    椭球 ECEF→ENU 和针孔投影核算。球面模型峰距 18965.282 米、峰顶仰角
+    9.497971°；独立链路为 19000.866 米、9.480352°，方位 269.083732°。仰角差
+    0.01762°、方位差 0.00501°。独立针孔投影保留一个固定参考画布（1368×460），
+    与界面球面投影差小于 0.002 NDC。当前画布随视口变化，垂直视场仍为 38°。
+    明示容差 0.03°是跨球面/椭球的粗核对，不是本轮 0.024° 遮挡结论的证明。
+    本轮遮挡另用同一球面网格的独立射线复核。两条地理链路都把 EGM2008
+    高程近似用于 球面/椭球高度，没有另取大地水准面格网；未模拟折射。
+  </p>
+  <h2>剖面怎样与山景对准</h2>
+  <p>
+    取眼睛、模型峰顶和局部竖直方向张成的平面，直接与 WebGL 使用的三角网相交。
+    顶点来自相同的 Float32 position、delta 属性，变形为 position + t × delta；
+    每个三角网边的交点都保留，不作等距离重采样。当前剖面有 698 个折点。 每段上的
+    (y − eye) / distance 单调，所以其近到远仰角包络可解析求出，
+    可见段起点可以落在三角面内部。图中蓝线只代表这条精确切面的几何通视，不能外推为整幅山景的比例。
+  </p>
+  <p>
+    点击剖面选一个水平距离，或用左右键每次移动 100
+    米；“原谷底位置”固定在原地形最低点的
+    水平距离，不随填谷迁移。沿眼睛至所选当前表面作射线，分别记录首次碰到的坡面、
+    以及选点之前仰角最大的限制坡折。这两个位置一般不同。蓝实线到首次碰撞，棕虚线继续到被遮挡选点。
+    山景中线可反向选可见坡面；点击方向标记也可选中首次落点。
+    所有山景浮标都是带说明的方向投影，不把隐藏地物画成能透视的真实地物。原始谷底方向在画外时显示画外提示。
+  </p>
+  <p>
+    剖面横纵同米比例，纵坐标采用局部相机坐标的上方 y，保留曲率；它与 EGM2008
+    高程并非同一量。 点选读数的高程由三角面交点到球心的距离减球半径计算。
+    旧剖面的经纬度直线最多偏离相机平面 3.817 米；旧 1001 点的最低值为 1998.190
+    米， 同一经纬直线精确最低为 1996.668 米，抽样漏低 1.522 米。
+    这两个旧值只用于解释误差；本轮权威值为实际相机切面的 1997.361
+    米，不能靠继续加密旧直线修正方向误差。
+  </p>
+  <h2>到底哪道坡挡住原谷底</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>填谷</th>
+        <th>原谷底处当前高程 m</th>
+        <th>当前最低 m</th>
+        <th>首次撞坡 km</th>
+        <th>限制坡折 km</th>
+        <th>相对前包络 °</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>0%</td>
+        <td>1997.361</td>
+        <td>1997.361</td>
+        <td>0.012</td>
+        <td>0.040</td>
+        <td>−5.426553</td>
+      </tr>
+      <tr>
+        <td>50%</td>
+        <td>2715.375</td>
+        <td>2715.227</td>
+        <td>2.119</td>
+        <td>2.540</td>
+        <td>−2.434512</td>
+      </tr>
+      <tr>
+        <td>99%</td>
+        <td>3418.741</td>
+        <td>2999.072</td>
+        <td>2.174</td>
+        <td>2.540</td>
+        <td>−0.042706</td>
+      </tr>
+      <tr>
+        <td>99.9%</td>
+        <td>3431.657</td>
+        <td>2999.102</td>
+        <td>3.939</td>
+        <td>3.946</td>
+        <td>−0.000018</td>
+      </tr>
+      <tr>
+        <td>100%</td>
+        <td>3433.092</td>
+        <td>2999.105</td>
+        <td>3.952（目标）</td>
+        <td>3.946</td>
+        <td>+0.000012</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    原谷底在 3.952296 千米处。50% 时该位置表面已升高约 718.014 米，却仍被挡住；
+    99% 时约 2.54 千米的坡折仍限制着视线，视线实际首先撞上的是约 2.17
+    千米处的坡面。 99.9% 时最后的遮挡已转移到紧邻谷底的坡折。 100%
+    时理想三角面视线可通，原谷底位置抬升约 1435.731 米；当前最低点则在 0.746142
+    千米处的保护过渡带。 几何最低点与原谷底的固定水平位置必须分别跟踪：50%
+    时两者已相差约 0.445 米。
+  </p>
+  <p>
+    在共享属性的双精度计算中，高填量分支的局部临界约为 99.95967%。独立射线验证
+    99.95% 仍遮挡、99.97% 可通，并对顶点的 shader Float32
+    乘加取整后再求目标表面和射线复核， 两端结果一致。对外保守报告
+    <strong>99.9%–100% 之间有几何通视变化</strong>，
+    不把二分的末尾数位当作数据精度。100% 时与前方折点的角差仅约 0.000012°； 在
+    当前 1366×768 CSS 视口、606 像素高画布下约 0.000185 CSS 像素（旧 230 像素画布为约 0.000070）。
+    这说明“理想射线刚通过”，不说明已画出独立可辨的谷底像素，更不说明现场人眼能看清。
+    填到一半的山脚变化，来自别处已可见的表面变化，而非原谷底显露。
+  </p>
+  <p>
+    <strong>99.96% 是可直接选到的取整敏感步。</strong
+    >独立向下射线先在各自运算方式的三角面上取目标表面，
+    再从眼睛射向该表面：双精度理想计算与融合乘加取整先命中约 3952.296 米的目标，
+    Float32 分步乘加却先命中约 3945.471 米的近坡，仍被遮挡。
+    这属于几何分类翻转，与“像素不可辨”不同。每次选点都比较理想、Float32
+    分步乘加和融合乘加取整切面；
+    分类不同时，读数、方向标记及谷底结论统一标为“取整敏感”，不能断言绘制表面通视。
+    谷底后方 0.99 米（3953.286 米）的普通坡面在这一填量下三种计算均通视，
+    不应因接近谷底就冠以谷底专名。界面仅在精确选择原谷底或峰顶距离时使用专名，
+    其余距离保持自由选择，不作隐式吸附。
+    蓝线与射线落点属于理想计算诊断；实际 shader
+    编译器可采用不同乘加方式，这三种探针不保证覆盖全部 GPU 行为。
+  </p>
+  <h2>峰顶方向也不是可见峰顶</h2>
+  <p>
+    峰顶方向仰角始终为 9.497971°，但指向模型峰顶的射线先在 18.889690
+    千米处撞到山坡。 限制包络的近脊在 18.910892 千米处，仰角比模型峰顶方向高
+    0.023889°。
+    因此图上“卡瓦格博方向”是投影方向，展开选点读数可见“模型峰顶被近脊遮挡”。
+    在上述 606 像素高画布里差约 0.373 CSS
+    像素；网格射线上的遮挡与屏幕上是否能分出两条边缘是不同问题。
+    此结果仅限本球面网格，不能由此断言现场峰顶被遮，或用约 60
+    米网格推测亚像元尖脊。
+  </p>
+  <h2>观看构图与示意光影</h2>
+  <p>
+    桌面山景与窄操作台并排，剖面横纵同尺度；手机先展示山景，滑杆紧随其下。
+    1366×768 视口的山景为 958×606 CSS 像素，水平视场约 57.1°，
+    垂直视场仍为 38°。展开山景会按新画幅重算水平视场，独立细看后可收起；
+    同一画幅内填谷、按住原貌与复位都不改变投影。按住原貌暂时把填量设为零，
+    松开恢复原填量并保留选点。高级读数按需展开。
+  </p>
+  <p>
+    网格坐标、索引和变形未更改。仅光照法线使用原始与填平两端的平滑顶点法线插值，
+    用于减弱三角面分块，不影响轮廓或遮挡核验。固定暖色侧光、冷色半球光与指数雾化
+    区分坡面和远近；2048×2048 阴影贴图使用同一变形网格，含偏移与滤波，
+    只作近似地形投影，不能用来推断真实日照或精确几何通视。
+    雪色随原高程和坡度示意，非真实雪线。不加纹理或虚构细节；
+    近处仍可看到源网格的有限分辨率，平滑明暗也不等于更精细的地形。
+  </p>
+  <h2>独立复核承载什么</h2>
+  <p>
+    <code>scripts/verify_geometry.mjs</code> 从原始交付高程重新建立 ECEF
+    基向量、顶点和填谷量， 不调用被测 mask、raise 或剖面函数构造期望结果。全部
+    430311 个顶点逐一比较，独立边界式包含
+    起止距离、两侧范围、高程条件和三处平滑过渡；33151 个顶点抬升，397160
+    个应保护顶点均未改变。 独立变形量与应用最大差约 1.7×10⁻⁹ 米；独立 ECEF
+    与应用 Float32 属性最大差为 0.000244 米。
+  </p>
+  <p>
+    同一程序用 THREE Raycaster 的射线/三角形算法复核
+    0/50/99/99.9/99.95/99.96/99.97/100% 的谷底和峰顶，
+    对每种状态的可见段内部取独立射线；用 Plane/Line3
+    对三角网切面及段内部到球心的最近点独立求极值。
+    每个谷底目标另用独立向下射线核验确实位于当前表面。射线的平面候选三角面从独立顶点建立，不使用应用切面候选集合。位置容差
+    0.003 米， 高程容差 0.003 米；相机平面残差低于 10⁻⁷
+    米。验证读取已交付网格，不重取在线地形。 shader
+    取整探针瞄准取整后的表面，避免把离面点当成目标；实际光栅化仍受
+    GPU、抗锯齿、深度缓冲和像素中心影响。
+  </p>
+  <h2>重建与复核</h2>
+  <p>正常启动无需 Python、私有数据或旧仓库。仓库根目录：</p>
+  <pre>
+npm ci
+npm run dev</pre
+  >
+  <p>读数与边界验证：</p>
+  <pre>
+npm test
+python3 scripts/independent_geometry.py
+node scripts/verify_geometry.mjs
+node scripts/measure.mjs</pre
+  >
+  <p>
+    可选重建高程网格（需要网络，uv
+    会安装隔离依赖；仅小窗口读取，约几十秒，性能与网络有关）：
+  </p>
+  <pre>
+uv run --python 3.13 --with rasterio==1.4.3 --with numpy==2.5.5 scripts/build_terrain.py</pre
+  >
+  <p>
+    可选真实 Chromium 复核：已安装 Chrome 时运行以下命令；其他安装路径用环境变量
+    <code>CHROME</code> 指定。截图与报告写到指定目录；省略
+    <code>--out</code> 时使用独占系统临时目录。
+  </p>
+  <pre>
+npm run build
+npm run verify-browser -- --out /path/to/evidence</pre
+  >
+  <p>
+    此程序验证连续填谷、99% 与临界附近操作、剖面鼠标/键盘选点、山景反向选点、
+    相机与峰顶投影不动、上半画面不变、复位后逐像素一致、六个视口无横向溢出（含
+    320px）， 以及 1366×768、1440×900、1280×800
+    下完整剖面、山景和控件同屏。截图不是照片，不用于证明审美体验。
+  </p>
+  <h2>仍然看不到什么</h2>
+  <p>
+    GLO-30 源分辨率约 30 米，本切片约 60
+    米；陡峰、尖脊、谷底与建筑的亚像元结构会丢失或偏移。站位比一个像元还细的变化可能影响近景遮挡，观察点地面也只是三角面插值。DSM
+    可能包含树冠，眼高不保证高于现场树木。峰顶原生高程低于标称峰高的事实没有修补。遮挡结论限于这个站位、网格、裁剪范围、变形区和相机条件；不推广为其他站位的结论。
+  </p>
+  <p>
+    <small
+      >Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus
+      Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European
+      Union and ESA; all rights reserved.</small
+    >
+  </p>
+  <p>
+    <small
+      >The organisations in charge of the Copernicus programme by law or by
+      delegation do not incur any liability for any use of the Copernicus
+      WorldDEM-30.</small
+    >
+  </p>
+  <p><a href="/">← 回到梅里山景与操作</a></p>
+</html>

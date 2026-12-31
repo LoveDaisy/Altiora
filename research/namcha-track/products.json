@@ -1,0 +1,22 @@
+{
+  "public/namcha-track/A_raised_to_B_eye.bin.gz": "60e6719e1ca82dd0d9d9cc008b32ec37cfd8ab4e1d8a769d29ab96c63e6d0f3b",
+  "public/namcha-track/independent.json": "7a5a4e2b2ff007796271f37dd744a4c991fc2f089c0e0cb5052d9fd0f9e10752",
+  "public/namcha-track/load.mjs": "4406e71524def1e2208bba34781f392014189cad7525f0694b39994310d9b556",
+  "public/namcha-track/s01.bin.gz": "71eb626804c6386b636b3887b175457c309cf0737fcc3167120c5e4506a533f4",
+  "public/namcha-track/s02.bin.gz": "7d04e9f9533ccb42fb87d31e23d721878b49ae03cb39e6974bd6bbf964106415",
+  "public/namcha-track/s03.bin.gz": "6865771db709d3662625eff9de8811b93a5a8ba1126eb7a469a4e8427ef1fb83",
+  "public/namcha-track/s04.bin.gz": "31b2310513911fb9a6d16227002c624ae9e6e8866e4f11f4ca5f9f35d4ad452c",
+  "public/namcha-track/s05.bin.gz": "25c0cc4f960449646f76f63c11b7a1209c6c61bd061cf9424064c8c10ecb8039",
+  "public/namcha-track/s06.bin.gz": "d0372e7fe58674ef1a0bdf2347dd618c9589a2545220c7a558d0aa55b2fdbdb0",
+  "public/namcha-track/s07.bin.gz": "bf755b4d6a458400bd270d952afae07af9a9ccfa7999a54740ad049b5a4f62f1",
+  "public/namcha-track/s08.bin.gz": "86081ed4aac7e7bbee6f0d49a5be12dfcd95fda5ed7706986e6de577aa63e75f",
+  "public/namcha-track/s09.bin.gz": "ed859c42be421fa3222141936cf4ea6d1a186d5b4b6f3ce4f7928b088028f69a",
+  "public/namcha-track/s10.bin.gz": "dff9499c506e4ab3bacd4b47984baf92e9a7f378d97054e253ea0d3fc0a1e75c",
+  "public/namcha-track/s11.bin.gz": "7267b5a3b4cc972f0e10c9bbc907b23a480dd1c079b74a09187aaa0375ab8de3",
+  "public/namcha-track/track.json": "e218b08163bbe0fdcb8de5a46914f81c80f2f91e4a934e2e85bc13d2315e69c4",
+  "research/namcha-track/evidence/READOUTS.md": "16f6fa3bbb30e33641c9ecbcbc812632f425a51d53de6b4271c178594a956b19",
+  "research/namcha-track/evidence/points.csv": "9af44bedf158f6b7edbcff66658901d00e53e1e54bdc859ee1034c288b9aa8d2",
+  "research/namcha-track/evidence/same-fov.png": "ea23bd7b7363b524add109119df65ee19b681ad5c0a10ce425f9f779691c0be2",
+  "research/namcha-track/evidence/sensitivity.json": "4d0f85232e3266983c224b1e7606d625d515c6048c4ac53a28571cbbee5c7876",
+  "research/namcha-track/evidence/stations.csv": "b4c0240a130de16b37af3ab28276874bf01596d857d58fb3db2940f5bc78d0ad"
+}

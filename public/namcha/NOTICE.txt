@@ -1,0 +1,26 @@
+Altiora Namcha native DSM visible-surface derivatives
+
+Source: Copernicus DEM GLO-30, N29E094 and N29E095.
+Pinned source URLs, byte lengths and SHA-256: scripts/namcha/sources.json and scene.json.
+No original TIFF is included. Horizontal WGS84; heights EGM2008 metres.
+
+© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+Licence and disclaimer:
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+https://docs.sentinel-hub.com/api/latest/static/files/data/dem/resources/license/License-COPDEM-30.pdf
+
+Modifications: bilinear pixel-centre sampling, spherical angular projection
+(R=6371008.8 m, no refraction), visible-surface intervals, upward 0.012-degree
+quantization, rounded distance/height encoding, surface-gradient lighting and
+an approximately 175 m derived context map. Browser snow colours, fog and light
+are illustrative. This is a data-derived surface reconstruction, not a photograph.
+The 7354.8857 m surface-proxy endpoint lies in an ASTER external-fill region;
+it has not been confirmed as the true summit. No 7782 m mountain was synthesized.
+The organisations in charge of the Copernicus programme by law or by delegation
+do not incur any liability for any use of the Copernicus WorldDEM-30.
+No warranty of accuracy, ground visibility, route access or safety.
+
+Rebuild: scripts/namcha/build_scene.py. Check: scripts/namcha/check_scene.py.
+Methods and evidence: docs/namcha/README.md.

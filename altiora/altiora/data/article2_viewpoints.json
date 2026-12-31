@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "viewpoints": [
+    {
+      "observer": {
+        "key": "meili_feilaisi",
+        "name_zh": "飞来寺 → 梅里",
+        "name_en": "飞来寺 → 梅里",
+        "lat": 28.44121,
+        "lon": 98.87596,
+        "target_peak_key": "meili",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "meili",
+        "name_zh": "梅里雪山",
+        "name_en": "Kawagarbo",
+        "lat": 28.4383333333,
+        "lon": 98.6825,
+        "nominal_elev_m": 6740,
+        "color": "#2B6A99",
+        "search_radius_m": 600,
+        "note": ""
+      },
+      "near_m": 14000,
+      "far_m": 29000,
+      "half_span_deg": 50,
+      "coordinate_basis": "public/data/meili.json observer and nativeSummit; historical mechanism camera, 2 m eye in uniform benchmark",
+      "context_map": "https://www.openstreetmap.org/?mlat=28.44121&mlon=98.87596#map=14/28.44121/98.87596"
+    },
+    {
+      "observer": {
+        "key": "namcha_suosong",
+        "name_zh": "索松 → 南迦巴瓦",
+        "name_en": "索松 → 南迦巴瓦",
+        "lat": 29.575,
+        "lon": 94.8943,
+        "target_peak_key": "namcha_barwa",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "namcha_barwa",
+        "name_zh": "南迦巴瓦峰",
+        "name_en": "Namcha Barwa",
+        "lat": 29.63111111111111,
+        "lon": 95.05527777777777,
+        "nominal_elev_m": 7782.0,
+        "color": "#6E4C7A",
+        "search_radius_m": 1500.0,
+        "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; classic reference or historical virtual observer",
+      "context_map": "https://www.openstreetmap.org/?mlat=29.575&mlon=94.8943#map=14/29.575/94.8943"
+    },
+    {
+      "observer": {
+        "key": "namcha_cliff",
+        "name_zh": "东崖 → 南迦巴瓦",
+        "name_en": "东崖 → 南迦巴瓦",
+        "lat": 29.61816,
+        "lon": 95.403764,
+        "target_peak_key": "namcha_barwa",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "namcha_barwa",
+        "name_zh": "南迦巴瓦峰",
+        "name_en": "Namcha Barwa",
+        "lat": 29.63111111111111,
+        "lon": 95.05527777777777,
+        "nominal_elev_m": 7782.0,
+        "color": "#6E4C7A",
+        "search_radius_m": 1500.0,
+        "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; classic reference or historical virtual observer",
+      "context_map": "https://www.openstreetmap.org/?mlat=29.61816&mlon=95.403764#map=14/29.61816/95.403764"
+    },
+    {
+      "observer": {
+        "key": "gongga_dadu",
+        "name_zh": "大渡河 → 贡嘎",
+        "name_en": "大渡河 → 贡嘎",
+        "lat": 29.314844,
+        "lon": 102.282437,
+        "target_peak_key": "gongga",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "gongga",
+        "name_zh": "贡嘎山",
+        "name_en": "Minya Konka",
+        "lat": 29.595277777777778,
+        "lon": 101.87972222222221,
+        "nominal_elev_m": 7509.0,
+        "color": "#5C6B73",
+        "search_radius_m": 600.0,
+        "note": "横断山脉 · 蜀山之王"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; classic reference or historical virtual observer",
+      "context_map": "https://www.openstreetmap.org/?mlat=29.314844&mlon=102.282437#map=14/29.314844/102.282437"
+    },
+    {
+      "observer": {
+        "key": "gongga_zimei",
+        "name_zh": "子梅垭口 → 贡嘎",
+        "name_en": "子梅垭口 → 贡嘎",
+        "lat": 29.5178889,
+        "lon": 101.7210901,
+        "target_peak_key": "gongga",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "gongga",
+        "name_zh": "贡嘎山",
+        "name_en": "Minya Konka",
+        "lat": 29.595277777777778,
+        "lon": 101.87972222222221,
+        "nominal_elev_m": 7509.0,
+        "color": "#5C6B73",
+        "search_radius_m": 600.0,
+        "note": "横断山脉 · 蜀山之王"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "OSM saddle node 710090121, Zimei / Dzumi Pass; mapped reference location, not a surveyed camera. https://www.openstreetmap.org/node/710090121 ; cross-check https://mapcarta.com/zh/N710090121",
+      "context_map": "https://www.openstreetmap.org/node/710090121",
+      "coordinate_source": {
+        "name": "OpenStreetMap contributors, saddle node 710090121 version 8",
+        "url": "https://www.openstreetmap.org/node/710090121",
+        "license": "ODbL 1.0",
+        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "timestamp": "2025-08-24T07:35:23Z",
+        "verified_date": "2026-12-30"
+      }
+    },
+    {
+      "observer": {
+        "key": "rakaposhi_kkh",
+        "name_zh": "罕萨公路 → 拉卡波希",
+        "name_en": "罕萨公路 → 拉卡波希",
+        "lat": 36.2574,
+        "lon": 74.3606,
+        "target_peak_key": "rakaposhi",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "rakaposhi",
+        "name_zh": "拉卡波希峰",
+        "name_en": "Rakaposhi",
+        "lat": 36.1425,
+        "lon": 74.48944444444444,
+        "nominal_elev_m": 7788.0,
+        "color": "#2B6A99",
+        "search_radius_m": 600.0,
+        "note": "喀喇昆仑 · 10–20 km 领跑"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; Article 1 reference",
+      "context_map": "https://www.openstreetmap.org/?mlat=36.2574&mlon=74.3606#map=14/36.2574/74.3606"
+    },
+    {
+      "observer": {
+        "key": "nanga_fairy_meadows",
+        "name_zh": "童话草甸 → 南迦帕尔巴特",
+        "name_en": "童话草甸 → 南迦帕尔巴特",
+        "lat": 35.3801,
+        "lon": 74.5776,
+        "target_peak_key": "nanga_parbat",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "nanga_parbat",
+        "name_zh": "南迦帕尔巴特峰",
+        "name_en": "Nanga Parbat",
+        "lat": 35.23722222222222,
+        "lon": 74.58916666666666,
+        "nominal_elev_m": 8126.0,
+        "color": "#C9563B",
+        "search_radius_m": 600.0,
+        "note": "西喜马拉雅 · 25 km 处印度河谷骤降"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; Article 1 reference",
+      "context_map": "https://www.openstreetmap.org/?mlat=35.3801&mlon=74.5776#map=14/35.3801/74.5776"
+    },
+    {
+      "observer": {
+        "key": "nanga_indus",
+        "name_zh": "印度河 → 南迦帕尔巴特",
+        "name_en": "印度河 → 南迦帕尔巴特",
+        "lat": 35.4372,
+        "lon": 74.2769,
+        "target_peak_key": "nanga_parbat",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "nanga_parbat",
+        "name_zh": "南迦帕尔巴特峰",
+        "name_en": "Nanga Parbat",
+        "lat": 35.23722222222222,
+        "lon": 74.58916666666666,
+        "nominal_elev_m": 8126.0,
+        "color": "#C9563B",
+        "search_radius_m": 600.0,
+        "note": "西喜马拉雅 · 25 km 处印度河谷骤降"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; Article 1 reference",
+      "context_map": "https://www.openstreetmap.org/?mlat=35.4372&mlon=74.2769#map=14/35.4372/74.2769"
+    },
+    {
+      "observer": {
+        "key": "kangchenjunga_darjeeling",
+        "name_zh": "大吉岭 → 干城章嘉",
+        "name_en": "大吉岭 → 干城章嘉",
+        "lat": 27.085,
+        "lon": 88.255,
+        "target_peak_key": "kangchenjunga",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "kangchenjunga",
+        "name_zh": "干城章嘉峰",
+        "name_en": "Kangchenjunga",
+        "lat": 27.703333333333333,
+        "lon": 88.14750000000001,
+        "nominal_elev_m": 8586.0,
+        "color": "#C4831D",
+        "search_radius_m": 600.0,
+        "note": "东喜马拉雅 · 30+ km 独领风骚"
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; Article 1 reference",
+      "context_map": "https://www.openstreetmap.org/?mlat=27.085&mlon=88.255#map=14/27.085/88.255"
+    },
+    {
+      "observer": {
+        "key": "everest_ebc",
+        "name_zh": "绒布 → 珠峰",
+        "name_en": "绒布 → 珠峰",
+        "lat": 28.1414,
+        "lon": 86.8528,
+        "target_peak_key": "everest",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "everest",
+        "name_zh": "珠穆朗玛峰",
+        "name_en": "Mount Everest",
+        "lat": 27.9881,
+        "lon": 86.925,
+        "nominal_elev_m": 8848.86,
+        "color": "#2B6A99",
+        "search_radius_m": 600.0,
+        "note": ""
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "altiora.peaks.VIEWPOINTS; Article 1 reference",
+      "context_map": "https://www.openstreetmap.org/?mlat=28.1414&mlon=86.8528#map=14/28.1414/86.8528"
+    },
+    {
+      "observer": {
+        "key": "pokhara",
+        "name_zh": "费瓦湖 → 鱼尾峰",
+        "name_en": "费瓦湖 → 鱼尾峰",
+        "lat": 28.204062,
+        "lon": 83.945102,
+        "target_peak_key": "machapuchare",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "machapuchare",
+        "name_zh": "鱼尾峰",
+        "name_en": "Machapuchare",
+        "lat": 28.49769,
+        "lon": 83.94583,
+        "nominal_elev_m": 6993,
+        "color": "#2B6A99",
+        "search_radius_m": 600,
+        "note": ""
+      },
+      "near_m": 20000,
+      "far_m": 55000,
+      "half_span_deg": 50,
+      "coordinate_basis": "public/pokhara/scene.json; photograph camera metadata",
+      "context_map": "https://www.openstreetmap.org/?mlat=28.204062&mlon=83.945102#map=14/28.204062/83.945102"
+    },
+    {
+      "observer": {
+        "key": "dhaulagiri_lete",
+        "name_zh": "卡洛帕尼 → 道拉吉里",
+        "name_en": "卡洛帕尼 → 道拉吉里",
+        "lat": 28.645,
+        "lon": 83.593,
+        "target_peak_key": "dhaulagiri",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "dhaulagiri",
+        "name_zh": "道拉吉里峰",
+        "name_en": "Dhaulagiri",
+        "lat": 28.6967,
+        "lon": 83.4875,
+        "nominal_elev_m": 8167,
+        "color": "#2B6A99",
+        "search_radius_m": 600,
+        "note": ""
+      },
+      "near_m": 5000,
+      "far_m": 22000,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=28.645&mlon=83.593#map=14/28.645/83.593"
+    },
+    {
+      "observer": {
+        "key": "illimani_lapaz",
+        "name_zh": "拉巴斯 → 伊利马尼",
+        "name_en": "拉巴斯 → 伊利马尼",
+        "lat": -16.499,
+        "lon": -68.146,
+        "target_peak_key": "illimani",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "illimani",
+        "name_zh": "伊利马尼峰",
+        "name_en": "Illimani",
+        "lat": -16.6547,
+        "lon": -67.7892,
+        "nominal_elev_m": 6438,
+        "color": "#2B6A99",
+        "search_radius_m": 600,
+        "note": ""
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=-16.499&mlon=-68.146#map=14/-16.499/-68.146"
+    },
+    {
+      "observer": {
+        "key": "matterhorn_zermatt",
+        "name_zh": "采尔马特 → 马特洪",
+        "name_en": "采尔马特 → 马特洪",
+        "lat": 46.0207,
+        "lon": 7.7491,
+        "target_peak_key": "matterhorn",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "matterhorn",
+        "name_zh": "马特洪峰",
+        "name_en": "Matterhorn",
+        "lat": 45.9763,
+        "lon": 7.6586,
+        "nominal_elev_m": 4478,
+        "color": "#2B6A99",
+        "search_radius_m": 400,
+        "note": ""
+      },
+      "near_m": null,
+      "far_m": null,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=46.0207&mlon=7.7491#map=14/46.0207/7.7491"
+    },
+    {
+      "observer": {
+        "key": "tateyama_toyama",
+        "name_zh": "富山 → 立山",
+        "name_en": "富山 → 立山",
+        "lat": 36.6953,
+        "lon": 137.2113,
+        "target_peak_key": "tateyama",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "tateyama",
+        "name_zh": "立山",
+        "name_en": "Tateyama",
+        "lat": 36.5758,
+        "lon": 137.6197,
+        "nominal_elev_m": 3015,
+        "color": "#2B6A99",
+        "search_radius_m": 400,
+        "note": ""
+      },
+      "near_m": 20000,
+      "far_m": 55000,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=36.6953&mlon=137.2113#map=14/36.6953/137.2113"
+    },
+    {
+      "observer": {
+        "key": "ushba_svaneti",
+        "name_zh": "马泽里 → 乌什巴",
+        "name_en": "马泽里 → 乌什巴",
+        "lat": 43.073,
+        "lon": 42.605,
+        "target_peak_key": "ushba",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "ushba",
+        "name_zh": "乌什巴峰",
+        "name_en": "Ushba",
+        "lat": 43.1283,
+        "lon": 42.6592,
+        "nominal_elev_m": 4710,
+        "color": "#2B6A99",
+        "search_radius_m": 500,
+        "note": ""
+      },
+      "near_m": 3000,
+      "far_m": 15000,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=43.073&mlon=42.605#map=14/43.073/42.605"
+    },
+    {
+      "observer": {
+        "key": "kilimanjaro_moshi",
+        "name_zh": "莫希 → 乞力马扎罗",
+        "name_en": "莫希 → 乞力马扎罗",
+        "lat": -3.338,
+        "lon": 37.341,
+        "target_peak_key": "kilimanjaro",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "kilimanjaro",
+        "name_zh": "乞力马扎罗山",
+        "name_en": "Kilimanjaro",
+        "lat": -3.0674,
+        "lon": 37.3556,
+        "nominal_elev_m": 5895,
+        "color": "#2B6A99",
+        "search_radius_m": 700,
+        "note": ""
+      },
+      "near_m": 15000,
+      "far_m": 45000,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=-3.338&mlon=37.341#map=14/-3.338/37.341"
+    },
+    {
+      "observer": {
+        "key": "denali_wonderlake",
+        "name_zh": "奇迹湖 → 德纳里",
+        "name_en": "奇迹湖 → 德纳里",
+        "lat": 63.467,
+        "lon": -150.86,
+        "target_peak_key": "denali",
+        "eye_height_m": 2.0,
+        "note": ""
+      },
+      "peak": {
+        "key": "denali",
+        "name_zh": "德纳里峰",
+        "name_en": "Denali",
+        "lat": 63.0695,
+        "lon": -151.0074,
+        "nominal_elev_m": 6190,
+        "color": "#2B6A99",
+        "search_radius_m": 700,
+        "note": ""
+      },
+      "near_m": 28000,
+      "far_m": 70000,
+      "half_span_deg": 50,
+      "coordinate_basis": "curated geographic reference; not a surveyed camera",
+      "context_map": "https://www.openstreetmap.org/?mlat=63.467&mlon=-150.86#map=14/63.467/-150.86"
+    }
+  ]
+}

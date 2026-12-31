@@ -1,0 +1,1391 @@
+{
+  "status": "passed",
+  "domainDegrees": [
+    -30,
+    30
+  ],
+  "centreElevationDegrees": 9.521859531364848,
+  "analyticFloorDegrees": 6.0,
+  "cases": {
+    "real": {
+      "levels": [
+        {
+          "q": 0.76,
+          "elevationDegrees": 7.236613243837285,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -21.335009338928884,
+                8.089874042177144
+              ],
+              [
+                10.167591642639414,
+                10.61380258333255
+              ],
+              [
+                11.559055929949277,
+                11.64001538313866
+              ],
+              [
+                12.409294569007779,
+                15.493379841913226
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -21.335009338928884,
+              8.089874042177144
+            ],
+            "connectedDegrees": 29.424883381106028,
+            "totalDegrees": 33.036139047894,
+            "censored": false
+          },
+          "sampling": {
+            "original025": {
+              "intervalsDegrees": [
+                [
+                  -21.335008798102884,
+                  8.089873552070186
+                ],
+                [
+                  10.167592271613206,
+                  10.613801889472656
+                ],
+                [
+                  11.559056995779619,
+                  11.640014910577793
+                ],
+                [
+                  12.409295173437698,
+                  15.493379392412777
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -21.335008798102884,
+                8.089873552070186
+              ],
+              "connectedDegrees": 29.42488235017307,
+              "totalDegrees": 33.03613410180577,
+              "censored": false,
+              "connectedErrorDegrees": -1.0309329567803616e-06,
+              "totalErrorDegrees": -4.9460882252105876e-06
+            },
+            "fine005": {
+              "intervalsDegrees": [
+                [
+                  -21.33500933877397,
+                  8.089874040255756
+                ],
+                [
+                  10.167591676481123,
+                  10.613802564891385
+                ],
+                [
+                  11.559055958337387,
+                  11.640015382882378
+                ],
+                [
+                  12.409294580007057,
+                  15.493379824009727
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -21.33500933877397,
+                8.089874040255756
+              ],
+              "connectedDegrees": 29.424883379029723,
+              "totalDegrees": 33.036138935987644,
+              "censored": false,
+              "connectedErrorDegrees": -2.076305349874019e-09,
+              "totalErrorDegrees": -1.1190635262892101e-07
+            },
+            "phaseShift025": {
+              "intervalsDegrees": [
+                [
+                  -21.335009152364485,
+                  8.089873874221457
+                ],
+                [
+                  10.167592192364689,
+                  10.613802458371214
+                ],
+                [
+                  11.559056480236984,
+                  11.640015194176549
+                ],
+                [
+                  12.409294822574033,
+                  15.493379474480065
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -21.335009152364485,
+                8.089873874221457
+              ],
+              "connectedDegrees": 29.424883026585942,
+              "totalDegrees": 33.03613665843807,
+              "censored": false,
+              "connectedErrorDegrees": -3.545200861765352e-07,
+              "totalErrorDegrees": -2.389455929119322e-06
+            }
+          }
+        },
+        {
+          "q": 0.761,
+          "elevationDegrees": 7.246135103368649,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -21.3256341394141,
+                -14.219480508049866
+              ],
+              [
+                -13.817091047675024,
+                8.07775162028084
+              ],
+              [
+                10.21580119005292,
+                10.584788745415391
+              ],
+              [
+                12.433335682880788,
+                15.474692607403234
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -13.817091047675024,
+              8.07775162028084
+            ],
+            "connectedDegrees": 21.894842667955864,
+            "totalDegrees": 32.41134077920501,
+            "censored": false
+          },
+          "sampling": {
+            "original025": {
+              "intervalsDegrees": [
+                [
+                  -21.325634047163263,
+                  -14.22036696978402
+                ],
+                [
+                  -13.817082849372566,
+                  8.077751392288336
+                ],
+                [
+                  10.21580230609635,
+                  10.581883561847102
+                ],
+                [
+                  12.43333620364792,
+                  15.474692611512001
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -13.817082849372566,
+                8.077751392288336
+              ],
+              "connectedDegrees": 21.894834241660902,
+              "totalDegrees": 32.40753898265498,
+              "censored": false,
+              "connectedErrorDegrees": -8.426294961338954e-06,
+              "totalErrorDegrees": -0.003801796550035874
+            },
+            "fine005": {
+              "intervalsDegrees": [
+                [
+                  -21.325634130199383,
+                  -14.219480554002798
+                ],
+                [
+                  -13.817090663599965,
+                  8.07775160089631
+                ],
+                [
+                  10.215801214691067,
+                  10.584748664882552
+                ],
+                [
+                  12.433335703065866,
+                  15.474692602680415
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -13.817090663599965,
+                8.07775160089631
+              ],
+              "connectedDegrees": 21.894842264496276,
+              "totalDegrees": 32.41130019049889,
+              "censored": false,
+              "connectedErrorDegrees": -4.034595875168634e-07,
+              "totalErrorDegrees": -4.058870612055898e-05
+            },
+            "phaseShift025": {
+              "intervalsDegrees": [
+                [
+                  -21.325633620577793,
+                  -14.222401252307701
+                ],
+                [
+                  -13.817085137067084,
+                  8.077751154345794
+                ],
+                [
+                  10.2158017147917,
+                  10.5822709810612
+                ],
+                [
+                  12.4333359982563,
+                  15.474692096195737
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -13.817085137067084,
+                8.077751154345794
+              ],
+              "connectedDegrees": 21.89483629141288,
+              "totalDegrees": 32.4058940238919,
+              "censored": false,
+              "connectedErrorDegrees": -6.376542984298794e-06,
+              "totalErrorDegrees": -0.0054467553131090085
+            }
+          }
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "q": 0.76,
+          "elevationDegrees": 7.236613243837285,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -21.335009338928884,
+                8.089874042177144
+              ],
+              [
+                10.167591642639414,
+                10.61380258333255
+              ],
+              [
+                11.559055929949277,
+                11.64001538313866
+              ],
+              [
+                12.409294569007779,
+                15.493379841913226
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -21.335009338928884,
+              8.089874042177144
+            ],
+            "connectedDegrees": 29.424883381106028,
+            "totalDegrees": 33.036139047894,
+            "censored": false
+          }
+        },
+        {
+          "q": 0.762,
+          "elevationDegrees": 7.255656962900014,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -21.31625835467585,
+                -14.452415559153659
+              ],
+              [
+                -13.579419240582808,
+                8.065628277445743
+              ],
+              [
+                10.27666355204727,
+                10.510004398901316
+              ],
+              [
+                12.457381000529415,
+                15.456003086137416
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -13.579419240582808,
+              8.065628277445743
+            ],
+            "connectedDegrees": 21.64504751802855,
+            "totalDegrees": 31.74085324601279,
+            "censored": false
+          }
+        }
+      ],
+      "saddle": {
+        "azimuthDegrees": -13.958153203696908,
+        "elevationDegrees": 7.243672594658345,
+        "horizontalRangeMetres": 16134.794137161362,
+        "edgeVertices": [
+          256788,
+          256127
+        ],
+        "vertexId": 256788,
+        "candidateEdges": 7,
+        "eventCount": 8,
+        "boundsDegrees": [
+          -13.975,
+          -13.95
+        ],
+        "searchedGapDegrees": [
+          -14.225,
+          -13.8
+        ],
+        "q": 0.7607413836339222,
+        "vertexLocation": {
+          "longitudeDegrees": 98.71666666666667,
+          "latitudeDegrees": 28.403888888888886,
+          "localMetres": [
+            -15593.767578125,
+            5485.58642578125,
+            4143.1865234375
+          ],
+          "originalRadialHeightMetres": 5506.0,
+          "radialIncrementMetres": 0.0
+        },
+        "requestedPairBracketsSaddle": true,
+        "local0001DegreeCutCrossings": [
+          {
+            "q": 0.76,
+            "crossingsDegrees": [],
+            "analyticCrossingsDegrees": [],
+            "maxErrorDegrees": 0.0
+          },
+          {
+            "q": 0.761,
+            "crossingsDegrees": [],
+            "analyticCrossingsDegrees": [],
+            "maxErrorDegrees": 0.0
+          }
+        ],
+        "sampledMinimumQ": {
+          "original025": 0.7607458056001901,
+          "fine005": 0.7607418715214926,
+          "phaseShift025": 0.7607425307269683
+        },
+        "sources": [
+          {
+            "azimuthDegrees": -13.958163203696907,
+            "faceId": 512798,
+            "mainRidge": true,
+            "horizontalRangeMetres": 16134.79835950176,
+            "ridgeOnlyDegrees": 7.243672619833288,
+            "outsideRidgeDegrees": 5.3935718591635045,
+            "vertexIds": [
+              256787,
+              257448,
+              256788
+            ],
+            "originalRadialHeightsMetres": [
+              5512.0,
+              5515.0,
+              5506.0
+            ],
+            "radialIncrementsMetres": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "localVerticesMetres": [
+              [
+                -15648.1669921875,
+                5491.45361328125,
+                4143.1181640625
+              ],
+              [
+                -15648.255859375,
+                5494.41259765625,
+                4204.94873046875
+              ],
+              [
+                -15593.767578125,
+                5485.58642578125,
+                4143.1865234375
+              ]
+            ]
+          },
+          {
+            "azimuthDegrees": -13.958153203696908,
+            "faceId": 511481,
+            "mainRidge": true,
+            "horizontalRangeMetres": 16134.794137161358,
+            "ridgeOnlyDegrees": 7.243672594658344,
+            "outsideRidgeDegrees": 5.393572281186646,
+            "vertexIds": [
+              256128,
+              256788,
+              256789
+            ],
+            "originalRadialHeightsMetres": [
+              5494.0,
+              5506.0,
+              5496.0
+            ],
+            "radialIncrementsMetres": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "localVerticesMetres": [
+              [
+                -15539.271484375,
+                5473.75927734375,
+                4081.422119140625
+              ],
+              [
+                -15593.767578125,
+                5485.58642578125,
+                4143.1865234375
+              ],
+              [
+                -15539.357421875,
+                5475.71923828125,
+                4143.251953125
+              ]
+            ]
+          },
+          {
+            "azimuthDegrees": -13.958143203696908,
+            "faceId": 511479,
+            "mainRidge": true,
+            "horizontalRangeMetres": 16134.793384806115,
+            "ridgeOnlyDegrees": 7.243672770768192,
+            "outsideRidgeDegrees": 5.393572703209625,
+            "vertexIds": [
+              256127,
+              256787,
+              256788
+            ],
+            "originalRadialHeightsMetres": [
+              5505.0,
+              5512.0,
+              5506.0
+            ],
+            "radialIncrementsMetres": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "localVerticesMetres": [
+              [
+                -15593.6826171875,
+                5484.626953125,
+                4081.357421875
+              ],
+              [
+                -15648.1669921875,
+                5491.45361328125,
+                4143.1181640625
+              ],
+              [
+                -15593.767578125,
+                5485.58642578125,
+                4143.1865234375
+              ]
+            ]
+          }
+        ]
+      },
+      "independentTangentRayHitMiss": true,
+      "aboveHighButExcludedIntervalsDegrees": [
+        [
+          -21.31625835467585,
+          -14.452415559153659
+        ]
+      ],
+      "definitionExcludedDegrees": 6.86384279552219,
+      "belowHighWithinFormerCentreDegrees": 0.9159930675552843
+    },
+    "wall": {
+      "levels": [
+        {
+          "q": 0.87,
+          "elevationDegrees": 8.284017792287418,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -22.77172306827574,
+                2.4783669399718096
+              ],
+              [
+                2.4797156925079364,
+                22.35786921622463
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -22.77172306827574,
+              2.4783669399718096
+            ],
+            "connectedDegrees": 25.25009000824755,
+            "totalDegrees": 45.128243531964245,
+            "censored": false
+          },
+          "sampling": {
+            "original025": {
+              "intervalsDegrees": [
+                [
+                  -22.771713253988715,
+                  22.357868651809603
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.771713253988715,
+                22.357868651809603
+              ],
+              "connectedDegrees": 45.12958190579832,
+              "totalDegrees": 45.12958190579832,
+              "censored": false,
+              "connectedErrorDegrees": 19.879491897550768,
+              "totalErrorDegrees": 0.0013383738340735363
+            },
+            "fine005": {
+              "intervalsDegrees": [
+                [
+                  -22.771723047485338,
+                  22.3578691916839
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.771723047485338,
+                22.3578691916839
+              ],
+              "connectedDegrees": 45.12959223916924,
+              "totalDegrees": 45.12959223916924,
+              "censored": false,
+              "connectedErrorDegrees": 19.87950223092169,
+              "totalErrorDegrees": 0.0013487072049969129
+            },
+            "phaseShift025": {
+              "intervalsDegrees": [
+                [
+                  -22.771722532589983,
+                  22.357868837330457
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.771722532589983,
+                22.357868837330457
+              ],
+              "connectedDegrees": 45.12959136992044,
+              "totalDegrees": 45.12959136992044,
+              "censored": false,
+              "connectedErrorDegrees": 19.87950136167289,
+              "totalErrorDegrees": 0.0013478379561959741
+            }
+          }
+        },
+        {
+          "q": 0.871,
+          "elevationDegrees": 8.293539651818783,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -22.761287001194134,
+                2.448022303603624
+              ],
+              [
+                2.5023780143214216,
+                22.349632055397525
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -22.761287001194134,
+              2.448022303603624
+            ],
+            "connectedDegrees": 25.209309304797756,
+            "totalDegrees": 45.056563345873855,
+            "censored": false
+          },
+          "sampling": {
+            "original025": {
+              "intervalsDegrees": [
+                [
+                  -22.761246359486538,
+                  2.4480222247832955
+                ],
+                [
+                  2.5023781965178307,
+                  22.34963199002369
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.761246359486538,
+                2.4480222247832955
+              ],
+              "connectedDegrees": 25.209268584269832,
+              "totalDegrees": 45.05652237777569,
+              "censored": false,
+              "connectedErrorDegrees": -4.072052792380987e-05,
+              "totalErrorDegrees": -4.0968098161897615e-05
+            },
+            "fine005": {
+              "intervalsDegrees": [
+                [
+                  -22.76128698357956,
+                  2.4480222751018172
+                ],
+                [
+                  2.5023780394722377,
+                  22.349632048547388
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.76128698357956,
+                2.4480222751018172
+              ],
+              "connectedDegrees": 25.209309258681376,
+              "totalDegrees": 45.05656326775653,
+              "censored": false,
+              "connectedErrorDegrees": -4.6116380048033534e-08,
+              "totalErrorDegrees": -7.811732416485029e-08
+            },
+            "phaseShift025": {
+              "intervalsDegrees": [
+                [
+                  -22.761223541008686,
+                  2.4480215772468563
+                ],
+                [
+                  2.5023786217234223,
+                  22.34963142808299
+                ]
+              ],
+              "centreIntervalDegrees": [
+                -22.761223541008686,
+                2.4480215772468563
+              ],
+              "connectedDegrees": 25.20924511825554,
+              "totalDegrees": 45.05649792461511,
+              "censored": false,
+              "connectedErrorDegrees": -6.418654221462816e-05,
+              "totalErrorDegrees": -6.54212587463121e-05
+            }
+          }
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "q": 0.869,
+          "elevationDegrees": 8.274495932756054,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -22.782158333331196,
+                22.36610583239092
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -22.782158333331196,
+              22.36610583239092
+            ],
+            "connectedDegrees": 45.14826416572212,
+            "totalDegrees": 45.14826416572212,
+            "censored": false
+          }
+        },
+        {
+          "q": 0.871,
+          "elevationDegrees": 8.293539651818783,
+          "analytic": {
+            "intervalsDegrees": [
+              [
+                -22.761287001194134,
+                2.448022303603624
+              ],
+              [
+                2.5023780143214216,
+                22.349632055397525
+              ]
+            ],
+            "centreIntervalDegrees": [
+              -22.761287001194134,
+              2.448022303603624
+            ],
+            "connectedDegrees": 25.209309304797756,
+            "totalDegrees": 45.056563345873855,
+            "censored": false
+          }
+        }
+      ],
+      "saddle": {
+        "azimuthDegrees": 2.4791390357805017,
+        "elevationDegrees": 8.283775480016656,
+        "horizontalRangeMetres": 18314.367023655803,
+        "edgeVertices": [
+          207163,
+          206502
+        ],
+        "vertexId": 207163,
+        "candidateEdges": 7,
+        "eventCount": 6,
+        "boundsDegrees": [
+          2.475,
+          2.5
+        ],
+        "searchedGapDegrees": [
+          2.425,
+          2.525
+        ],
+        "q": 0.8699745520011124,
+        "vertexLocation": {
+          "longitudeDegrees": 98.6888888888889,
+          "latitudeDegrees": 28.445555555555554,
+          "localMetres": [
+            -18307.59765625,
+            6101.27294921875,
+            -497.90313720703125
+          ],
+          "originalRadialHeightMetres": 6121.0,
+          "radialIncrementMetres": 6.571546808577239
+        },
+        "requestedPairBracketsSaddle": false,
+        "local0001DegreeCutCrossings": [
+          {
+            "q": 0.87,
+            "crossingsDegrees": [
+              2.4783669399622235,
+              2.479715692515143
+            ],
+            "analyticCrossingsDegrees": [
+              2.4783669399718096,
+              2.4797156925079364
+            ],
+            "maxErrorDegrees": 9.586109683823452e-12
+          },
+          {
+            "q": 0.871,
+            "crossingsDegrees": [
+              2.5023780143310166
+            ],
+            "analyticCrossingsDegrees": [
+              2.5023780143214216
+            ],
+            "maxErrorDegrees": 9.594991468020453e-12
+          }
+        ],
+        "sampledMinimumQ": {
+          "original025": 0.8701109665301301,
+          "fine005": 0.8700125465138997,
+          "phaseShift025": 0.8703435117730721
+        },
+        "sources": [
+          {
+            "azimuthDegrees": 2.4791290357805016,
+            "faceId": 413698,
+            "mainRidge": true,
+            "horizontalRangeMetres": 18314.369696114925,
+            "ridgeOnlyDegrees": 8.283778618398545,
+            "outsideRidgeDegrees": 4.845378515743728,
+            "vertexIds": [
+              207162,
+              207823,
+              207163
+            ],
+            "originalRadialHeightsMetres": [
+              6125.0,
+              6155.0,
+              6121.0
+            ],
+            "radialIncrementsMetres": [
+              6.609257776698126,
+              0.6755335041872735,
+              6.571546808577239
+            ],
+            "localVerticesMetres": [
+              [
+                -18361.978515625,
+                6105.15478515625,
+                -497.9881286621094
+              ],
+              [
+                -18362.142578125,
+                6129.224609375,
+                -436.1553649902344
+              ],
+              [
+                -18307.59765625,
+                6101.27294921875,
+                -497.90313720703125
+              ]
+            ]
+          },
+          {
+            "azimuthDegrees": 2.4791390357805017,
+            "faceId": 412379,
+            "mainRidge": true,
+            "horizontalRangeMetres": 18314.367023655803,
+            "ridgeOnlyDegrees": 8.283775480016656,
+            "outsideRidgeDegrees": 4.845376887806361,
+            "vertexIds": [
+              206502,
+              207162,
+              207163
+            ],
+            "originalRadialHeightsMetres": [
+              6105.0,
+              6125.0,
+              6121.0
+            ],
+            "radialIncrementsMetres": [
+              18.65062409662102,
+              6.609257776698126,
+              6.571546808577239
+            ],
+            "localVerticesMetres": [
+              [
+                -18307.48828125,
+                6097.34716796875,
+                -559.7371826171875
+              ],
+              [
+                -18361.978515625,
+                6105.15478515625,
+                -497.9881286621094
+              ],
+              [
+                -18307.59765625,
+                6101.27294921875,
+                -497.90313720703125
+              ]
+            ]
+          },
+          {
+            "azimuthDegrees": 2.4791490357805017,
+            "faceId": 412380,
+            "mainRidge": true,
+            "horizontalRangeMetres": 18314.36435802489,
+            "ridgeOnlyDegrees": 8.283779682045562,
+            "outsideRidgeDegrees": 4.84537525986884,
+            "vertexIds": [
+              206502,
+              207163,
+              206503
+            ],
+            "originalRadialHeightsMetres": [
+              6105.0,
+              6121.0,
+              6130.0
+            ],
+            "radialIncrementsMetres": [
+              18.65062409662102,
+              6.571546808577239,
+              16.869310917283705
+            ],
+            "localVerticesMetres": [
+              [
+                -18307.48828125,
+                6097.34716796875,
+                -559.7371826171875
+              ],
+              [
+                -18307.59765625,
+                6101.27294921875,
+                -497.90313720703125
+              ],
+              [
+                -18253.1875,
+                6120.7216796875,
+                -559.65478515625
+              ]
+            ]
+          }
+        ]
+      },
+      "independentTangentRayHitMiss": true,
+      "aboveHighButExcludedIntervalsDegrees": [
+        [
+          2.5023780143214216,
+          22.349632055397525
+        ]
+      ],
+      "definitionExcludedDegrees": 19.847254041076102,
+      "belowHighWithinFormerCentreDegrees": 0.09170081984826339
+    }
+  },
+  "sensitivity": [
+    {
+      "case": "real",
+      "perturbation": "alternating radial +/-1m, sign -1",
+      "centreElevationDegrees": 9.519006184972424,
+      "saddleQ": 0.7610791687401147,
+      "levels": [
+        {
+          "intervalsDegrees": [
+            [
+              -21.33528233785133,
+              8.093425398607984
+            ],
+            [
+              10.166119850122646,
+              10.624895613028471
+            ],
+            [
+              11.548512869869544,
+              11.639890646986913
+            ],
+            [
+              12.407312174490253,
+              15.493444189668338
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -21.33528233785133,
+            8.093425398607984
+          ],
+          "connectedDegrees": 29.428707736459312,
+          "totalDegrees": 33.06499329166059,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -21.326217063192175,
+              8.080790980745249
+            ],
+            [
+              10.216530633223918,
+              10.59848946633071
+            ],
+            [
+              12.429524915477183,
+              15.47589415652296
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -21.326217063192175,
+            8.080790980745249
+          ],
+          "connectedDegrees": 29.407008043937424,
+          "totalDegrees": 32.83533611808999,
+          "censored": false
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "intervalsDegrees": [
+            [
+              -21.33528233785133,
+              8.093425398607984
+            ],
+            [
+              10.166119850122646,
+              10.624895613028471
+            ],
+            [
+              11.548512869869544,
+              11.639890646986913
+            ],
+            [
+              12.407312174490253,
+              15.493444189668338
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -21.33528233785133,
+            8.093425398607984
+          ],
+          "connectedDegrees": 29.428707736459312,
+          "totalDegrees": 33.06499329166059,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -21.31715123476977,
+              -14.38219951089635
+            ],
+            [
+              -13.663725049926148,
+              8.06815556662967
+            ],
+            [
+              10.266976646056698,
+              10.553098654406664
+            ],
+            [
+              12.451741108952152,
+              15.458342142142108
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -13.663725049926148,
+            8.06815556662967
+          ],
+          "connectedDegrees": 21.73188061655582,
+          "totalDegrees": 31.959555381969164,
+          "censored": false
+        }
+      ],
+      "candidatePairStillJumps": false
+    },
+    {
+      "case": "real",
+      "perturbation": "alternating radial +/-1m, sign 1",
+      "centreElevationDegrees": 9.524712829184558,
+      "saddleQ": 0.7603670638130521,
+      "levels": [
+        {
+          "intervalsDegrees": [
+            [
+              -21.33471719453407,
+              8.086601310397873
+            ],
+            [
+              10.168284556145068,
+              10.60028916308972
+            ],
+            [
+              11.56594201970592,
+              11.640124230853136
+            ],
+            [
+              12.411630960830554,
+              15.493306669983964
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -21.33471719453407,
+            8.086601310397873
+          ],
+          "connectedDegrees": 29.42131850493194,
+          "totalDegrees": 33.00918103217722,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -21.325010344255016,
+              -14.230969243005305
+            ],
+            [
+              -13.809487902996157,
+              8.074950733580376
+            ],
+            [
+              10.214693410243841,
+              10.548117839080602
+            ],
+            [
+              11.617019081858285,
+              11.621433666263139
+            ],
+            [
+              12.437827020889936,
+              15.473325491784976
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -13.809487902996157,
+            8.074950733580376
+          ],
+          "connectedDegrees": 21.884438636576533,
+          "totalDegrees": 32.351817221962904,
+          "censored": false
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "intervalsDegrees": [
+            [
+              -21.33471719453407,
+              8.086601310397873
+            ],
+            [
+              10.168284556145068,
+              10.60028916308972
+            ],
+            [
+              11.56594201970592,
+              11.640124230853136
+            ],
+            [
+              12.411630960830554,
+              15.493306669983964
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -21.33471719453407,
+            8.086601310397873
+          ],
+          "connectedDegrees": 29.42131850493194,
+          "totalDegrees": 33.00918103217722,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -21.315302873712973,
+              -14.450412228918077
+            ],
+            [
+              -13.535301272261805,
+              8.063299301354082
+            ],
+            [
+              10.291383720871249,
+              10.466898573719682
+            ],
+            [
+              12.464028312936534,
+              15.453341638621314
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -13.535301272261805,
+            8.063299301354082
+          ],
+          "connectedDegrees": 21.598600573615887,
+          "totalDegrees": 31.628319396943994,
+          "censored": false
+        }
+      ],
+      "candidatePairStillJumps": true
+    },
+    {
+      "case": "wall",
+      "perturbation": "alternating radial +/-1m, sign -1",
+      "centreElevationDegrees": 9.519006184972424,
+      "saddleQ": 0.8699135861802652,
+      "levels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.77319493971151,
+              2.4765182861511055
+            ],
+            [
+              2.4810966722355783,
+              22.361105723158754
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.77319493971151,
+            2.4765182861511055
+          ],
+          "connectedDegrees": 25.249713225862614,
+          "totalDegrees": 45.12972227678579,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761631824922567,
+              2.446187018574453
+            ],
+            [
+              2.503754516114479,
+              22.352952889448797
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761631824922567,
+            2.446187018574453
+          ],
+          "connectedDegrees": 25.20781884349702,
+          "totalDegrees": 45.05701721683134,
+          "censored": false
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.78475709128249,
+              22.36925802096507
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.78475709128249,
+            22.36925802096507
+          ],
+          "connectedDegrees": 45.15401511224756,
+          "totalDegrees": 45.15401511224756,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761631824922567,
+              2.446187018574453
+            ],
+            [
+              2.503754516114479,
+              22.352952889448797
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761631824922567,
+            2.446187018574453
+          ],
+          "connectedDegrees": 25.20781884349702,
+          "totalDegrees": 45.05701721683134,
+          "censored": false
+        }
+      ],
+      "candidatePairStillJumps": false
+    },
+    {
+      "case": "wall",
+      "perturbation": "alternating radial +/-1m, sign 1",
+      "centreElevationDegrees": 9.524712829184558,
+      "saddleQ": 0.8700354806578595,
+      "levels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.77117194171465,
+              22.357620542719868
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.77117194171465,
+            22.357620542719868
+          ],
+          "connectedDegrees": 45.12879248443451,
+          "totalDegrees": 45.12879248443451,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761344752812818,
+              2.4498581194335616
+            ],
+            [
+              2.501001792697754,
+              22.349131191229205
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761344752812818,
+            2.4498581194335616
+          ],
+          "connectedDegrees": 25.21120287224638,
+          "totalDegrees": 45.05933227077783,
+          "censored": false
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.780998406779325,
+              22.366109323270408
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.780998406779325,
+            22.366109323270408
+          ],
+          "connectedDegrees": 45.14710773004973,
+          "totalDegrees": 45.14710773004973,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761344752812818,
+              2.4498581194335616
+            ],
+            [
+              2.501001792697754,
+              22.349131191229205
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761344752812818,
+            2.4498581194335616
+          ],
+          "connectedDegrees": 25.21120287224638,
+          "totalDegrees": 45.05933227077783,
+          "censored": false
+        }
+      ],
+      "candidatePairStillJumps": true
+    },
+    {
+      "case": "wall",
+      "perturbation": "radial increments rounded to nearest metre",
+      "centreElevationDegrees": 9.521859531364848,
+      "saddleQ": 0.8701124830443824,
+      "levels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.772004677601988,
+              22.358342416833924
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.772004677601988,
+            22.358342416833924
+          ],
+          "connectedDegrees": 45.13034709443591,
+          "totalDegrees": 45.13034709443591,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761652608056743,
+              2.4520675238396654
+            ],
+            [
+              2.4994745641238683,
+              22.350023449061123
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761652608056743,
+            2.4520675238396654
+          ],
+          "connectedDegrees": 25.21372013189641,
+          "totalDegrees": 45.06426901683366,
+          "censored": false
+        }
+      ],
+      "interactiveLevels": [
+        {
+          "intervalsDegrees": [
+            [
+              -22.782355956299607,
+              22.36666083159252
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.782355956299607,
+            22.36666083159252
+          ],
+          "connectedDegrees": 45.14901678789212,
+          "totalDegrees": 45.14901678789212,
+          "censored": false
+        },
+        {
+          "intervalsDegrees": [
+            [
+              -22.761652608056743,
+              2.4520675238396654
+            ],
+            [
+              2.4994745641238683,
+              22.350023449061123
+            ]
+          ],
+          "centreIntervalDegrees": [
+            -22.761652608056743,
+            2.4520675238396654
+          ],
+          "connectedDegrees": 25.21372013189641,
+          "totalDegrees": 45.06426901683366,
+          "censored": false
+        }
+      ],
+      "candidatePairStillJumps": true
+    }
+  ],
+  "definition": "component and sum of ALL superlevel intervals in identical domain",
+  "rootBisectionSteps": 48,
+  "notes": "Numerical precision within fixed mesh, not terrain accuracy"
+}

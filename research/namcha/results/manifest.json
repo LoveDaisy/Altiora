@@ -1,0 +1,124 @@
+{
+  "sources": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E094_00_DEM/Copernicus_DSM_COG_10_N29_00_E094_00_DEM.tif",
+      "sha256": "a91cf8ca8e47bcaf3e5c1e6f2c39d71388227fb8ab70fcf688255ff9daa81642",
+      "bytes": 40248500,
+      "fetch_or_hash_seconds": 0.018
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+      "sha256": "b2374af9b76b2e9f5d7950f8df64295e3e76b0e73e2ee551f8d52a776b750587",
+      "bytes": 41838101,
+      "fetch_or_hash_seconds": 0.018
+    }
+  ],
+  "source_metadata": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E094_00_DEM/Copernicus_DSM_COG_10_N29_00_E094_00_DEM.tif",
+      "crs": "EPSG:4326",
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        93.99986111111112,
+        0.0,
+        -0.0002777777777777778,
+        30.000138888888888
+      ],
+      "shape": [
+        3600,
+        3600
+      ],
+      "tags": {
+        "AREA_OR_POINT": "Point"
+      }
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+      "crs": "EPSG:4326",
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        94.99986111111112,
+        0.0,
+        -0.0002777777777777778,
+        30.000138888888888
+      ],
+      "shape": [
+        3600,
+        3600
+      ],
+      "tags": {
+        "AREA_OR_POINT": "Point"
+      }
+    }
+  ],
+  "summit": {
+    "lon": 95.06527777777777,
+    "lat": 29.639166666666668,
+    "height_m": 7354.8857421875,
+    "row": 1299,
+    "col": 1675,
+    "search_seed_lon_lat": [
+      95.05483,
+      29.63144
+    ],
+    "search_halfwidth_deg": 0.012,
+    "endpoint_scenario": "native",
+    "surface_at_endpoint_m": 7354.885742186501
+  },
+  "native_surface_max": {
+    "lon": 95.06527777777777,
+    "lat": 29.639166666666668,
+    "height_m": 7354.8857421875,
+    "row": 1299,
+    "col": 1675,
+    "search_seed_lon_lat": [
+      95.05483,
+      29.63144
+    ],
+    "search_halfwidth_deg": 0.012
+  },
+  "crop_shape": [
+    2701,
+    3241
+  ],
+  "crop_origin_pixel_center": [
+    94.6,
+    30.0
+  ],
+  "crop_step": [
+    0.0002777777777777778,
+    -0.0002777777777777778
+  ],
+  "scan_primary": {
+    "sampled": 563040,
+    "visible": 108786,
+    "legacy_only": 10774
+  },
+  "scan_shifted": {
+    "sampled": 561600,
+    "visible": 108301,
+    "legacy_only": 10534
+  },
+  "ray_candidates_checked": 132,
+  "stencil_candidates_checked": 131,
+  "elapsed_seconds": 2.532,
+  "sampling": {
+    "bands": "[1,2], (2,3], ..., (39,40] km; radius curves maximize over [1,R] only",
+    "azimuth_step_deg": 0.25,
+    "radial_candidate_step_m": 100,
+    "terrain_step_m": 10,
+    "shifted_azimuth_deg": 0.125,
+    "shifted_radial_m": 50,
+    "radial_range_m": [
+      1000,
+      40000
+    ],
+    "eye_m": 2,
+    "stencil_offset_m": 30,
+    "stencil_eye_m": 1,
+    "earth_radius_m": 6371008.8,
+    "k": 0
+  }
+}

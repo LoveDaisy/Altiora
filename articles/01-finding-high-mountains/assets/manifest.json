@@ -1,0 +1,1512 @@
+{
+  "schema_version": 2,
+  "scope": "Public research evidence; article text and images are served by the article site. Photo entries are external source references, not local files.",
+  "data_files": [],
+  "photograph_sources": [
+    {
+      "file": "photo01_aconcagua.jpg",
+      "type": "photograph",
+      "caption": "阿空加瓜山",
+      "dimensions_px": [
+        4320,
+        3240
+      ],
+      "sha256": "7bb9029f348a70a2b6608d2e7b95924ba2b04a210b2f1cc208de26a4aa916a72",
+      "author": "Daniel Peppes Gauer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Monte_Aconcagua.jpg",
+      "source_revision_id": 976333690,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Monte_Aconcagua.jpg",
+      "original_sha1": "27c30aeecd0c180e344a1ec44a7e97539d7e7df4",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "El Centinela de Piedra",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=976333690"
+    },
+    {
+      "file": "photo02_everest_ebc.jpg",
+      "type": "photograph",
+      "caption": "绒布河谷近北坡大本营望珠峰",
+      "dimensions_px": [
+        3008,
+        2000
+      ],
+      "sha256": "6b6d01e08f236d5c8349c5973b7e811eb923214779b6636fa0e9a0365582b6f1",
+      "author": "Ocrambo (Commons attribution; author inferred from original uploader copyright claim)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG",
+      "source_revision_id": 1227548511,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mount_Everest_from_Rongbuk_may_2005.JPG",
+      "original_sha1": "1a63d10b52e73f051efaa38db9e51fca43802ce9",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "View of the majestic Mount Everest from the Rongbuk valley, close to base camp and the terminus of the Rongbuk glacier at 5,200m.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1227548511"
+    },
+    {
+      "file": "photo03_rakaposhi_hunza.jpg",
+      "type": "photograph",
+      "caption": "从罕萨河谷望拉卡波希峰",
+      "dimensions_px": [
+        5323,
+        3553
+      ],
+      "sha256": "63709e57e2ca57f3e6d29f5f58755f74b35741b98ac4eb74d5eb1844a67bbda6",
+      "author": "Wasif Mehmood Arain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_Rakaposhi_from_Hunza_valley.jpg",
+      "source_revision_id": 1273852083,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/View_of_Rakaposhi_from_Hunza_valley.jpg",
+      "original_sha1": "af3deb410e2b2035985bd4c40af15f871efcd6cb",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "View of Hyderabad Hunza valley",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1273852083"
+    },
+    {
+      "file": "photo04_namcha_suosong_area.jpg",
+      "type": "photograph",
+      "caption": "南迦巴瓦西坡：直白观景台（索松周边峡谷）",
+      "dimensions_px": [
+        2000,
+        1333
+      ],
+      "sha256": "edf1ecab4848ea2befe1ab4a5e2f72938d21465a52d75630531b36dfb9a93024",
+      "author": "Cherry933",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg",
+      "source_revision_id": 1257876604,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Namcha_Barwa_from_the_west.jpg",
+      "original_sha1": "884743e9bac913301ee2f236db386dccba9202aa",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Namcha Barwa from the west, seen from the Zhibai observation platform, Tibet, China",
+      "viewpoint_note": "来源明确为直白观景台，属于索松周边峡谷西坡景观；不是29.5750N,94.8943E统一计算机位实拍。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1257876604"
+    },
+    {
+      "file": "photo05_nanga_fairy_meadows.jpg",
+      "type": "photograph",
+      "caption": "童话草甸与南迦帕尔巴特峰",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "sha256": "795c2fea665b16e11e975990b41bbf4be26b24e97e2ee3578739ad484b849e3d",
+      "author": "Hafiz Muhammad Umar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatView.jpg",
+      "source_revision_id": 1267458388,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NangaParbatView.jpg",
+      "original_sha1": "bf58c2c096db9a3c1599ac9c3dcfe004276f0367",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Nanga Parbat Shadow View",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1267458388"
+    },
+    {
+      "file": "photo06_kangchenjunga_darjeeling_hills.jpg",
+      "type": "photograph",
+      "caption": "圣保罗学校望大吉岭丘陵与干城章嘉",
+      "dimensions_px": [
+        1080,
+        810
+      ],
+      "sha256": "03838cb97953802976d1bb4715690d583bdabec8e0caca6e6a3fbf9ae7495f14",
+      "author": "Chenu2607",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg",
+      "source_revision_id": 1042526320,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school%2Cdarjeeling.jpg",
+      "original_sha1": "e982bb128c3842afdb0585288fc42d835ed31df2",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "This is a view of downtown Darjeeling from the south, with Kangchenjunga in the centre of the background. This photo was taken from St. Paul's School.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1042526320"
+    },
+    {
+      "file": "photo07_kangchenjunga_darjeeling_tele.jpg",
+      "type": "photograph",
+      "caption": "大吉岭城镇与干城章嘉：长焦视角",
+      "dimensions_px": [
+        3088,
+        2056
+      ],
+      "sha256": "5a77e0a5ccd858a87c1b1e3cb14aaa5f0a3e624bfff20b60e49e167b8d156609",
+      "author": "Judith",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg",
+      "source_revision_id": 1165138211,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg",
+      "original_sha1": "6bc03b5b1d06338448c892f652fd5b2572d9fd94",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Darjeeling with the Himalayas and the Kangchenjunga in the backdrop.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1165138211"
+    },
+    {
+      "file": "photo08_rakaposhi_kkh.jpg",
+      "type": "photograph",
+      "caption": "从喀喇昆仑公路近望拉卡波希峰",
+      "dimensions_px": [
+        5472,
+        3648
+      ],
+      "sha256": "367779f4ce3514dd213b23eb644017eb8d72d754bbed3363b1bdce6545fd1260",
+      "author": "Akbar Khan Niazi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mt_Rakaposhi_2.jpg",
+      "source_revision_id": 1236755894,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mt_Rakaposhi_2.jpg",
+      "original_sha1": "eb41305652da214560ba6be78e9aee6aed585557",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Another view of majestic Beauty, Rakaposhi from KKH",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1236755894"
+    },
+    {
+      "file": "photo09_nanga_kkh_overview.jpg",
+      "type": "photograph",
+      "caption": "喀喇昆仑公路远眺南迦帕尔巴特峰",
+      "dimensions_px": [
+        2977,
+        1898
+      ],
+      "sha256": "94d1feb71f2b58f031bb7c271128e6d4c42b0510927636867a91713c7871b24c",
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatKKH.jpg",
+      "source_revision_id": 1125506948,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/NangaParbatKKH.jpg",
+      "original_sha1": "08e2540e2bf2959f4ebca14e7bc6bfc3bff04994",
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Karakorum-Highway: Nanga Parbat",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1125506948"
+    }
+  ],
+  "figure_reconstruction": [
+    {
+      "file": "fig01_prominence_diagram.png",
+      "caption": "地形凸起度：从关键鞍部量到峰顶",
+      "sources": [
+        {
+          "name": "Original analytic two-peak conceptual surface; no real terrain",
+          "author": "Altiora"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。"
+    },
+    {
+      "file": "fig02_world_prominence_top20.png",
+      "caption": "世界凸起度前二十：海拔与独立程度",
+      "sources": [
+        {
+          "name": "List of mountain peaks by prominence",
+          "url": "https://en.wikipedia.org/wiki/List_of_mountain_peaks_by_prominence",
+          "accessed": "2026-12-30",
+          "fields": "top20 name, elevation and prominence; K2 prominence",
+          "license": "Factual values; Wikipedia page text CC BY-SA 4.0"
+        },
+        {
+          "name": "List of highest mountains on Earth",
+          "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+          "accessed": "2026-12-30",
+          "fields": "Cho Oyu and Shishapangma elevation and prominence",
+          "license": "Factual values; Wikipedia page text CC BY-SA 4.0"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。"
+    },
+    {
+      "file": "fig03_namcha_summit_360.png",
+      "caption": "南迦巴瓦峰顶 360° 通视全景",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "radius_km": 50,
+        "az_step_deg": 0.12,
+        "el_step_deg": 0.1,
+        "exclusion_m": 500,
+        "summit": "local DSM peak coordinate with nominal elevation",
+        "suosong": {
+          "viewpoint": {
+            "key": "namcha_suosong",
+            "name_zh": "索松村河谷高台",
+            "name_en": "Suosong Valley Overlook",
+            "lat": 29.575,
+            "lon": 94.8943,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 2.0,
+            "note": "俯瞰雅鲁藏布江与南迦巴瓦整面雪墙的经典视角"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 2997.9985937495726,
+          "obs_eye_m": 2999.9985937495726,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 18.003734443622573,
+          "azimuth_deg": 66.61026530355554,
+          "relief_m": 4784.001406250427,
+          "summit_elev_angle_deg": 14.809156824883914,
+          "foreground_max_angle_deg": 13.309554603991144,
+          "angular_clearance_deg": 1.4996022208927702,
+          "visible": true
+        },
+        "cliff": {
+          "viewpoint": {
+            "key": "namcha_cliff",
+            "name_zh": "雅鲁藏布江悬崖",
+            "name_en": "Yarlung Tsangpo Cliff",
+            "lat": 29.61816,
+            "lon": 95.403764,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 2.0,
+            "note": "人迹罕至、无路可达的东侧悬崖"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 1361.31079222196,
+          "obs_eye_m": 1363.31079222196,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 32.79996909416922,
+          "azimuth_deg": 274.1674061348098,
+          "relief_m": 6420.68920777804,
+          "summit_elev_angle_deg": 10.948761907240806,
+          "foreground_max_angle_deg": 10.181295830205698,
+          "angular_clearance_deg": 0.7674660770351078,
+          "visible": true
+        }
+      }
+    },
+    {
+      "file": "fig04_namcha_scatter.png",
+      "caption": "南迦巴瓦：无人悬崖与人间村落",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "radius_km": 50,
+        "az_step_deg": 0.12,
+        "el_step_deg": 0.1,
+        "exclusion_m": 500,
+        "summit": "local DSM peak coordinate with nominal elevation",
+        "suosong": {
+          "viewpoint": {
+            "key": "namcha_suosong",
+            "name_zh": "索松村河谷高台",
+            "name_en": "Suosong Valley Overlook",
+            "lat": 29.575,
+            "lon": 94.8943,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 2.0,
+            "note": "俯瞰雅鲁藏布江与南迦巴瓦整面雪墙的经典视角"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 2997.9985937495726,
+          "obs_eye_m": 2999.9985937495726,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 18.003734443622573,
+          "azimuth_deg": 66.61026530355554,
+          "relief_m": 4784.001406250427,
+          "summit_elev_angle_deg": 14.809156824883914,
+          "foreground_max_angle_deg": 13.309554603991144,
+          "angular_clearance_deg": 1.4996022208927702,
+          "visible": true
+        },
+        "cliff": {
+          "viewpoint": {
+            "key": "namcha_cliff",
+            "name_zh": "雅鲁藏布江悬崖",
+            "name_en": "Yarlung Tsangpo Cliff",
+            "lat": 29.61816,
+            "lon": 95.403764,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 2.0,
+            "note": "人迹罕至、无路可达的东侧悬崖"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 1361.31079222196,
+          "obs_eye_m": 1363.31079222196,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 32.79996909416922,
+          "azimuth_deg": 274.1674061348098,
+          "relief_m": 6420.68920777804,
+          "summit_elev_angle_deg": 10.948761907240806,
+          "foreground_max_angle_deg": 10.181295830205698,
+          "angular_clearance_deg": 0.7674660770351078,
+          "visible": true
+        }
+      }
+    },
+    {
+      "file": "fig05_peaks_envelope_4.png",
+      "caption": "4 座名山的距离—高差包络线",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "peaks": [
+          "rakaposhi",
+          "nanga_parbat",
+          "kangchenjunga",
+          "namcha_barwa"
+        ],
+        "radius_km": 80,
+        "az_step_deg": 0.15,
+        "el_step_deg": 0.1,
+        "exclusion_m": 500,
+        "summit": "local DSM peak coordinate with nominal elevation",
+        "gongga": null
+      }
+    },
+    {
+      "file": "fig06_peaks_envelope_5.png",
+      "caption": "5 座名山的距离—高差包络线",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "peaks": [
+          "rakaposhi",
+          "nanga_parbat",
+          "kangchenjunga",
+          "namcha_barwa",
+          "gyala_peri"
+        ],
+        "radius_km": 80,
+        "az_step_deg": 0.15,
+        "el_step_deg": 0.1,
+        "exclusion_m": 500,
+        "summit": "local DSM peak coordinate with nominal elevation",
+        "gongga": {
+          "viewpoint": {
+            "key": "gongga_dadu",
+            "name_zh": "大渡河山梁看贡嘎",
+            "name_en": "Dadu River Ridge -> Gongga",
+            "lat": 29.314844,
+            "lon": 102.282437,
+            "target_peak_key": "gongga",
+            "eye_height_m": 2.0,
+            "note": "约 50 km、6231 m 高差，却只露出一小尖"
+          },
+          "peak": {
+            "key": "gongga",
+            "name_zh": "贡嘎山",
+            "name_en": "Minya Konka",
+            "lat": 29.595277777777778,
+            "lon": 101.87972222222221,
+            "nominal_elev_m": 7509.0,
+            "color": "#5C6B73",
+            "search_radius_m": 600.0,
+            "note": "横断山脉 · 蜀山之王"
+          },
+          "obs_ground_m": 1277.7993681047938,
+          "obs_eye_m": 1279.7993681047938,
+          "summit_lat": 29.595,
+          "summit_lon": 101.87916666666668,
+          "dsm_summit_m": 7437.5244140625,
+          "used_summit_m": 7509.0,
+          "distance_km": 49.949847895315386,
+          "azimuth_deg": 308.68314230120757,
+          "relief_m": 6231.200631895206,
+          "summit_elev_angle_deg": 6.9161112460874685,
+          "foreground_max_angle_deg": 6.679970325958582,
+          "angular_clearance_deg": 0.23614092012888666,
+          "visible": true
+        }
+      }
+    },
+    {
+      "file": "sim01_everest_ebc.png",
+      "caption": "从绒布河谷望珠穆朗玛峰",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1503,
+            564
+          ],
+          "target_range_m": 18725.9,
+          "neighborhood_max_depth_m": 18707.9,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 28.1414,
+          "lon": 86.8528,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 157.11657762137702,
+          "pitch_deg": 8.0,
+          "hfov_deg": 30.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 32000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 9339.967551199104,
+          "erosion_fade_end_m": 15064.46379225662,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "everest_ebc",
+            "name_zh": "绒布河谷北坡大本营",
+            "name_en": "Rongbuk / North EBC",
+            "lat": 28.1414,
+            "lon": 86.8528,
+            "target_peak_key": "everest",
+            "eye_height_m": 2.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "everest",
+            "name_zh": "珠穆朗玛峰",
+            "name_en": "Mount Everest",
+            "lat": 27.9881,
+            "lon": 86.925,
+            "nominal_elev_m": 8848.86,
+            "color": "#2B6A99",
+            "search_radius_m": 600.0,
+            "note": ""
+          },
+          "obs_ground_m": 5182.028564062376,
+          "obs_eye_m": 5184.028564062376,
+          "summit_lat": 27.98916666666667,
+          "summit_lon": 86.92555555555556,
+          "dsm_summit_m": 8737.7880859375,
+          "used_summit_m": 8848.86,
+          "distance_km": 18.371297307630027,
+          "azimuth_deg": 157.11657762137702,
+          "relief_m": 3666.8314359376245,
+          "summit_elev_angle_deg": 11.212521358659064,
+          "foreground_max_angle_deg": 9.744068012961636,
+          "angular_clearance_deg": 1.4684533456974282,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 123
+        },
+        "erosion": {
+          "grid_shape": [
+            1735,
+            1468
+          ],
+          "pixel_size_m": 9.7,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -28.25
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim02_rakaposhi_kkh.png",
+      "caption": "从喀喇昆仑公路望拉卡波希峰",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1503,
+            516
+          ],
+          "target_range_m": 18112.6,
+          "neighborhood_max_depth_m": 18045.1,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 36.2574,
+          "lon": 74.3606,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 138.19153075022143,
+          "pitch_deg": 13.0,
+          "hfov_deg": 50.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 38000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 8709.227646938858,
+          "erosion_fade_end_m": 14047.141366030417,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "rakaposhi_kkh",
+            "name_zh": "N35 罕萨河谷口",
+            "name_en": "KKH Hunza entrance",
+            "lat": 36.2574,
+            "lon": 74.3606,
+            "target_peak_key": "rakaposhi",
+            "eye_height_m": 2.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "rakaposhi",
+            "name_zh": "拉卡波希峰",
+            "name_en": "Rakaposhi",
+            "lat": 36.1425,
+            "lon": 74.48944444444444,
+            "nominal_elev_m": 7788.0,
+            "color": "#2B6A99",
+            "search_radius_m": 600.0,
+            "note": "喀喇昆仑 · 10–20 km 领跑"
+          },
+          "obs_ground_m": 1784.3919521484747,
+          "obs_eye_m": 1786.3919521484747,
+          "summit_lat": 36.142500000000005,
+          "summit_lon": 74.48777777777778,
+          "dsm_summit_m": 7649.2021484375,
+          "used_summit_m": 7788.0,
+          "distance_km": 17.13066020247612,
+          "azimuth_deg": 138.19153075022143,
+          "relief_m": 6003.608047851525,
+          "summit_elev_angle_deg": 19.24784412690785,
+          "foreground_max_angle_deg": 18.430769270324294,
+          "angular_clearance_deg": 0.8170748565835559,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 252
+        },
+        "erosion": {
+          "grid_shape": [
+            1621,
+            1966
+          ],
+          "pixel_size_m": 9.31,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -30.13
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim03_namcha_cliff.png",
+      "caption": "从雅鲁藏布江东侧悬崖望南迦巴瓦",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1496,
+            734
+          ],
+          "target_range_m": 33365.7,
+          "neighborhood_max_depth_m": 33326.0,
+          "foreground_tolerance_m": 500,
+          "label_policy": "Massif caption only; no single-point arrow at the ASTER-filled DSM summit"
+        },
+        "camera": {
+          "lat": 29.61816,
+          "lon": 95.403764,
+          "eye_height_m": 22.0,
+          "azimuth_deg": 274.1674061348098,
+          "pitch_deg": 8.0,
+          "hfov_deg": 55.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 52000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 13950.0,
+          "erosion_fade_end_m": 22500.0,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "namcha_cliff",
+            "name_zh": "雅鲁藏布江悬崖",
+            "name_en": "Yarlung Tsangpo Cliff",
+            "lat": 29.61816,
+            "lon": 95.403764,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 22.0,
+            "note": "人迹罕至、无路可达的东侧悬崖"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 1361.3107922219592,
+          "obs_eye_m": 1383.3107922219592,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 32.79996909416922,
+          "azimuth_deg": 274.1674061348098,
+          "relief_m": 6420.689207778041,
+          "summit_elev_angle_deg": 10.915081889944839,
+          "foreground_max_angle_deg": 10.125092018081084,
+          "angular_clearance_deg": 0.7899898718637548,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 414
+        },
+        "erosion": {
+          "grid_shape": [
+            2824,
+            2827
+          ],
+          "pixel_size_m": 9.63,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -24.09
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim04_namcha_suosong.png",
+      "caption": "从索松村河谷高台望南迦巴瓦",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1585,
+            678
+          ],
+          "target_range_m": 18537.5,
+          "neighborhood_max_depth_m": 18527.7,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 29.575,
+          "lon": 94.8943,
+          "eye_height_m": 22.0,
+          "azimuth_deg": 65.11026530355554,
+          "pitch_deg": 10.5,
+          "hfov_deg": 50.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 42000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 9153.098591137716,
+          "erosion_fade_end_m": 14763.062243770508,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "namcha_suosong",
+            "name_zh": "索松村河谷高台",
+            "name_en": "Suosong Valley Overlook",
+            "lat": 29.575,
+            "lon": 94.8943,
+            "target_peak_key": "namcha_barwa",
+            "eye_height_m": 22.0,
+            "note": "俯瞰雅鲁藏布江与南迦巴瓦整面雪墙的经典视角"
+          },
+          "peak": {
+            "key": "namcha_barwa",
+            "name_zh": "南迦巴瓦峰",
+            "name_en": "Namcha Barwa",
+            "lat": 29.63111111111111,
+            "lon": 95.05527777777777,
+            "nominal_elev_m": 7782.0,
+            "color": "#6E4C7A",
+            "search_radius_m": 1500.0,
+            "note": "东喜马拉雅 · 雅鲁藏布大峡谷"
+          },
+          "obs_ground_m": 2997.9985937495694,
+          "obs_eye_m": 3019.9985937495694,
+          "summit_lat": 29.639166666666664,
+          "summit_lon": 95.06527777777777,
+          "dsm_summit_m": 7354.8857421875,
+          "used_summit_m": 7782.0,
+          "distance_km": 18.003734443622573,
+          "azimuth_deg": 66.61026530355554,
+          "relief_m": 4784.001406250431,
+          "summit_elev_angle_deg": 14.749650008601792,
+          "foreground_max_angle_deg": 13.243225147673094,
+          "angular_clearance_deg": 1.506424860928698,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 268
+        },
+        "erosion": {
+          "grid_shape": [
+            1690,
+            1963
+          ],
+          "pixel_size_m": 9.64,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -27.91
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim05_nanga_fairy_meadows.png",
+      "caption": "从童话草甸望南迦帕尔巴特峰",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "occluded",
+          "target_pixel": [
+            1500,
+            516
+          ],
+          "target_range_m": 16492.3,
+          "neighborhood_max_depth_m": 12799.5,
+          "foreground_tolerance_m": 500,
+          "label_policy": "Massif caption only; no arrow at the occluded DSM summit"
+        },
+        "camera": {
+          "lat": 35.3801,
+          "lon": 74.5776,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 176.0885815306234,
+          "pitch_deg": 11.0,
+          "hfov_deg": 50.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 36000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 8017.221009434831,
+          "erosion_fade_end_m": 12931.001628120695,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "nanga_fairy_meadows",
+            "name_zh": "童话草甸",
+            "name_en": "Fairy Meadows",
+            "lat": 35.3801,
+            "lon": 74.5776,
+            "target_peak_key": "nanga_parbat",
+            "eye_height_m": 2.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "nanga_parbat",
+            "name_zh": "南迦帕尔巴特峰",
+            "name_en": "Nanga Parbat",
+            "lat": 35.23722222222222,
+            "lon": 74.58916666666666,
+            "nominal_elev_m": 8126.0,
+            "color": "#C9563B",
+            "search_radius_m": 600.0,
+            "note": "西喜马拉雅 · 25 km 处印度河谷骤降"
+          },
+          "obs_ground_m": 3314.5163503906588,
+          "obs_eye_m": 3316.5163503906588,
+          "summit_lat": 35.23861111111111,
+          "summit_lon": 74.58944444444445,
+          "dsm_summit_m": 8104.31005859375,
+          "used_summit_m": 8126.0,
+          "distance_km": 15.769514180634994,
+          "azimuth_deg": 176.0885815306234,
+          "relief_m": 4811.483649609341,
+          "summit_elev_angle_deg": 16.904522552259944,
+          "foreground_max_angle_deg": 17.88858244750848,
+          "angular_clearance_deg": -0.9840598952485351,
+          "visible": false
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 226
+        },
+        "erosion": {
+          "grid_shape": [
+            1531,
+            2020
+          ],
+          "pixel_size_m": 9.36,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -28.94
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim06_nanga_indus.png",
+      "caption": "从印度河北岸望南迦帕尔巴特峰",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1508,
+            534
+          ],
+          "target_range_m": 36608.4,
+          "neighborhood_max_depth_m": 36570.1,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 35.4372,
+          "lon": 74.2769,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 127.82466005775433,
+          "pitch_deg": 6.0,
+          "hfov_deg": 45.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 55000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 13950.0,
+          "erosion_fade_end_m": 22500.0,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "nanga_indus",
+            "name_zh": "印度河北岸",
+            "name_en": "Indus north bank",
+            "lat": 35.4372,
+            "lon": 74.2769,
+            "target_peak_key": "nanga_parbat",
+            "eye_height_m": 2.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "nanga_parbat",
+            "name_zh": "南迦帕尔巴特峰",
+            "name_en": "Nanga Parbat",
+            "lat": 35.23722222222222,
+            "lon": 74.58916666666666,
+            "nominal_elev_m": 8126.0,
+            "color": "#C9563B",
+            "search_radius_m": 600.0,
+            "note": "西喜马拉雅 · 25 km 处印度河谷骤降"
+          },
+          "obs_ground_m": 1093.5679851562436,
+          "obs_eye_m": 1095.5679851562436,
+          "summit_lat": 35.238611111111105,
+          "summit_lon": 74.58944444444444,
+          "dsm_summit_m": 8104.31005859375,
+          "used_summit_m": 8126.0,
+          "distance_km": 35.93537094665701,
+          "azimuth_deg": 127.82466005775433,
+          "relief_m": 7032.432014843756,
+          "summit_elev_angle_deg": 10.934125252797585,
+          "foreground_max_angle_deg": 10.514978059637233,
+          "angular_clearance_deg": 0.4191471931603523,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 447
+        },
+        "erosion": {
+          "grid_shape": [
+            2296,
+            2992
+          ],
+          "pixel_size_m": 9.35,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -22.09
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim07_kangchenjunga_darjeeling.png",
+      "caption": "从大吉岭丘陵远眺干城章嘉峰",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1496,
+            787
+          ],
+          "target_range_m": 69933.6,
+          "neighborhood_max_depth_m": 69897.0,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 27.085,
+          "lon": 88.255,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 351.2420435243604,
+          "pitch_deg": 5.0,
+          "hfov_deg": 34.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 88000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 13950.0,
+          "erosion_fade_end_m": 22500.0,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "kangchenjunga_darjeeling",
+            "name_zh": "大吉岭北侧丘陵",
+            "name_en": "Darjeeling hills",
+            "lat": 27.085,
+            "lon": 88.255,
+            "target_peak_key": "kangchenjunga",
+            "eye_height_m": 2.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "kangchenjunga",
+            "name_zh": "干城章嘉峰",
+            "name_en": "Kangchenjunga",
+            "lat": 27.703333333333333,
+            "lon": 88.14750000000001,
+            "nominal_elev_m": 8586.0,
+            "color": "#C4831D",
+            "search_radius_m": 600.0,
+            "note": "东喜马拉雅 · 30+ km 独领风骚"
+          },
+          "obs_ground_m": 1322.8221435547523,
+          "obs_eye_m": 1324.8221435547523,
+          "summit_lat": 27.70277777777778,
+          "summit_lon": 88.1475,
+          "dsm_summit_m": 8564.2939453125,
+          "used_summit_m": 8586.0,
+          "distance_km": 69.50875293054594,
+          "azimuth_deg": 351.2420435243604,
+          "relief_m": 7263.177856445248,
+          "summit_elev_angle_deg": 5.694611981225283,
+          "foreground_max_angle_deg": 5.485874145603214,
+          "angular_clearance_deg": 0.2087378356220695,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 762
+        },
+        "erosion": {
+          "grid_shape": [
+            2458,
+            2335
+          ],
+          "pixel_size_m": 9.74,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -21.35
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim08_gyala_peri.png",
+      "caption": "加拉白垒峰南坡：近距离仰望陡壁",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1500,
+            478
+          ],
+          "target_range_m": 6910.4,
+          "neighborhood_max_depth_m": 6792.0,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 29.77,
+          "lon": 94.99,
+          "eye_height_m": 22.0,
+          "azimuth_deg": 338.2807434315541,
+          "pitch_deg": 31.0,
+          "hfov_deg": 66.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 26000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 2687.699892968347,
+          "erosion_fade_end_m": 4334.999827368301,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "gyala_south",
+            "name_zh": "加拉白垒南坡谷地",
+            "name_en": "Gyala Peri south face",
+            "lat": 29.77,
+            "lon": 94.99,
+            "target_peak_key": "gyala_peri",
+            "eye_height_m": 22.0,
+            "note": ""
+          },
+          "peak": {
+            "key": "gyala_peri",
+            "name_zh": "加拉白垒峰",
+            "name_en": "Gyala Peri",
+            "lat": 29.814444444444444,
+            "lon": 94.96861111111112,
+            "nominal_elev_m": 7294.0,
+            "color": "#448567",
+            "search_radius_m": 600.0,
+            "note": "东喜马拉雅 · 南坡极陡"
+          },
+          "obs_ground_m": 2663.194091796917,
+          "obs_eye_m": 2685.194091796917,
+          "summit_lat": 29.814166666666665,
+          "summit_lon": 94.96972222222222,
+          "dsm_summit_m": 7130.2119140625,
+          "used_summit_m": 7294.0,
+          "distance_km": 5.286585155327197,
+          "azimuth_deg": 338.2807434315541,
+          "relief_m": 4630.805908203083,
+          "summit_elev_angle_deg": 41.069925001433504,
+          "foreground_max_angle_deg": 38.75960206651465,
+          "angular_clearance_deg": 2.310322934918851,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 140
+        },
+        "erosion": {
+          "grid_shape": [
+            694,
+            937
+          ],
+          "pixel_size_m": 9.63,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -34.0
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    },
+    {
+      "file": "sim09_gongga_dadu.png",
+      "caption": "从大渡河山梁远眺贡嘎雪尖",
+      "sources": [
+        {
+          "name": "Copernicus DEM GLO-30, AWS 2021 release",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "author": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+          "license": "Copernicus DEM License (free use, adaptation and redistribution with attribution)",
+          "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+        },
+        {
+          "name": "EOX Sentinel-2 Cloudless 2024",
+          "url": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+          "author": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "license": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "changes": "原始计算与排版；地形及影像来源署名见本页页尾。",
+      "parameters": {
+        "mode": "enhanced",
+        "framing_check": {
+          "status": "clear",
+          "target_pixel": [
+            1383,
+            698
+          ],
+          "target_range_m": 50405.0,
+          "neighborhood_max_depth_m": 50340.6,
+          "foreground_tolerance_m": 500
+        },
+        "camera": {
+          "lat": 29.314844,
+          "lon": 102.282437,
+          "eye_height_m": 2.0,
+          "azimuth_deg": 310.18314230120757,
+          "pitch_deg": 4.8,
+          "hfov_deg": 40.0,
+          "width": 3000,
+          "height": 1688,
+          "max_dist_m": 62000.0,
+          "refraction_k": 0.13
+        },
+        "style": {
+          "sun_azimuth_deg": 225.0,
+          "sun_elevation_deg": 25.0,
+          "haze_density": 8.92857142857143e-06,
+          "haze_scale_height_m": 3600.0,
+          "erosion_fade_start_m": 14570.0,
+          "erosion_fade_end_m": 23500.0,
+          "erosion_droplets": 600000,
+          "max_carve_depth_m": 34.0,
+          "micro_normal_strength": 1.1,
+          "ao_strength": 1.2
+        },
+        "assessment": {
+          "viewpoint": {
+            "key": "gongga_dadu",
+            "name_zh": "大渡河山梁看贡嘎",
+            "name_en": "Dadu River Ridge -> Gongga",
+            "lat": 29.314844,
+            "lon": 102.282437,
+            "target_peak_key": "gongga",
+            "eye_height_m": 2.0,
+            "note": "约 50 km、6231 m 高差，却只露出一小尖"
+          },
+          "peak": {
+            "key": "gongga",
+            "name_zh": "贡嘎山",
+            "name_en": "Minya Konka",
+            "lat": 29.595277777777778,
+            "lon": 101.87972222222221,
+            "nominal_elev_m": 7509.0,
+            "color": "#5C6B73",
+            "search_radius_m": 600.0,
+            "note": "横断山脉 · 蜀山之王"
+          },
+          "obs_ground_m": 1277.7993681050548,
+          "obs_eye_m": 1279.7993681050548,
+          "summit_lat": 29.595,
+          "summit_lon": 101.87916666666668,
+          "dsm_summit_m": 7437.5244140625,
+          "used_summit_m": 7509.0,
+          "distance_km": 49.949847895315386,
+          "azimuth_deg": 308.68314230120757,
+          "relief_m": 6231.200631894945,
+          "summit_elev_angle_deg": 6.916111246087174,
+          "foreground_max_angle_deg": 6.679970325958064,
+          "angular_clearance_deg": 0.2361409201291096,
+          "visible": true
+        },
+        "imagery": {
+          "layer": "s2cloudless-2024",
+          "zoom": 14,
+          "tiles_loaded": 453
+        },
+        "erosion": {
+          "grid_shape": [
+            2383,
+            2869
+          ],
+          "pixel_size_m": 9.65,
+          "droplets": 600000,
+          "min_delta_m": -34.0,
+          "max_delta_m": 1.5,
+          "p05_delta_m": -22.33
+        },
+        "geometry": "native GLO-30 bilinear terrain plus bounded 10m displacement; nominal summit only used for distance-relief text"
+      }
+    }
+  ],
+  "earth_radius_m": 6371000.0,
+  "refraction_k": 0.13
+}

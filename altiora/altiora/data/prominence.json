@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {"name":"List of mountain peaks by prominence", "url":"https://en.wikipedia.org/wiki/List_of_mountain_peaks_by_prominence", "accessed":"2026-12-30", "fields":"top20 name, elevation and prominence; K2 prominence", "license":"Factual values; Wikipedia page text CC BY-SA 4.0"},
+    {"name":"List of highest mountains on Earth", "url":"https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth", "accessed":"2026-12-30", "fields":"Cho Oyu and Shishapangma elevation and prominence", "license":"Factual values; Wikipedia page text CC BY-SA 4.0"}
+  ],
+  "columns":["name_zh","elevation_m","prominence_m"],
+  "top20":[
+    ["珠穆朗玛峰",8848.86,8848.86], ["阿空加瓜山",6960.8,6960.8], ["德纳里山",6190,6155],
+    ["乞力马扎罗山",5895,5885], ["西蒙·玻利瓦尔峰",5720,5529], ["洛根山",5959,5250],
+    ["奥里萨巴山",5636,4922], ["文森峰",4892,4892], ["查亚峰",4884,4884],
+    ["厄尔布鲁士山",5642,4741], ["勃朗峰",4806,4693], ["达马万德山",5610,4667],
+    ["克柳切夫火山",4750,4649], ["南迦帕尔巴特峰",8125,4608], ["冒纳凯阿山",4205,4205],
+    ["托木尔峰",7439,4148], ["博格达峰",5445,4122], ["钦博拉索山",6263,4118],
+    ["南迦巴瓦峰",7782,4106], ["京那巴鲁山",4095,4095]
+  ],
+  "comparison":[["K2（乔戈里峰）",8611,4020],["卓奥友峰",8188,2340],["希夏邦马峰",8027,2897]]
+}

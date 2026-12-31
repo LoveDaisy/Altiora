@@ -1,0 +1,332 @@
+{
+  "sourceSha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "camera": {
+    "pitchDegrees": 2,
+    "verticalFovDegrees": 38,
+    "nearMetres": 0.5,
+    "farMetres": 90000,
+    "width": 1294,
+    "height": 230,
+    "ground": 3433.0920000000906,
+    "eye": 3434.7920000000904,
+    "peak": [
+      -18962.830078125,
+      6607.80126953125,
+      304.9355163574219
+    ],
+    "horizontalDistance": 18965.281707398346,
+    "azimuth": 269.078723360758
+  },
+  "fixedOriginalValleyDistance": 3952.2961414977317,
+  "cases": {
+    "baseline": {
+      "minimumHeight": 1997.3611553367227,
+      "minimumDistance": 3952.2961414977317,
+      "peakValleyRelief": 4638.638844663277,
+      "fixedValleyHeight": 1997.3611553367227,
+      "areaBelowEyeSummitLine": 24504132.75322355,
+      "maxSectionHorizonChangeDegrees": 0.0,
+      "changedVertices": 0,
+      "touchedTriangles": 0,
+      "actualChangedVertices": 0,
+      "maxAbsVertexHeightChange": 0.0,
+      "signedHorizontalVolume": 0.0,
+      "peakVertexUnchanged": true
+    },
+    "hidden_raise": {
+      "minimumHeight": 2131.691484205425,
+      "minimumDistance": 3571.9649411493324,
+      "peakValleyRelief": 4504.308515794575,
+      "fixedValleyHeight": 2246.318617872894,
+      "areaBelowEyeSummitLine": 24384746.509578317,
+      "maxSectionHorizonChangeDegrees": 0.0,
+      "changedVertices": 190,
+      "touchedTriangles": 435,
+      "actualChangedVertices": 189,
+      "maxAbsVertexHeightChange": 249.81533603729864,
+      "signedHorizontalVolume": 53045835.06936391,
+      "peakVertexUnchanged": true,
+      "changedVertexBoundsLonLat": [
+        98.83111111111111,
+        28.436666666666667,
+        98.84,
+        28.444444444444443
+      ],
+      "supportAlongRange": [
+        3461.551895837432,
+        4443.59745807613
+      ]
+    },
+    "hidden_dig": {
+      "minimumHeight": 1282.5890427771956,
+      "minimumDistance": 3951.852921529421,
+      "peakValleyRelief": 5353.410957222804,
+      "fixedValleyHeight": 1282.8279341990128,
+      "areaBelowEyeSummitLine": 24846990.746294424,
+      "maxSectionHorizonChangeDegrees": 0.0,
+      "changedVertices": 190,
+      "touchedTriangles": 435,
+      "actualChangedVertices": 189,
+      "maxAbsVertexHeightChange": 717.4696450991216,
+      "signedHorizontalVolume": -152347638.31921315,
+      "peakVertexUnchanged": true,
+      "changedVertexBoundsLonLat": [
+        98.83111111111111,
+        28.436666666666667,
+        98.84,
+        28.444444444444443
+      ],
+      "supportAlongRange": [
+        3461.551895837432,
+        4443.59745807613
+      ]
+    },
+    "raise_718": {
+      "minimumHeight": 2136.5347841028124,
+      "minimumDistance": 3517.6227680421107,
+      "peakValleyRelief": 4499.465215897188,
+      "fixedValleyHeight": 2712.252008477226,
+      "areaBelowEyeSummitLine": 24161246.0223216,
+      "maxSectionHorizonChangeDegrees": 4.2065521019068495,
+      "changedVertices": 190,
+      "touchedTriangles": 435,
+      "actualChangedVertices": 189,
+      "maxAbsVertexHeightChange": 717.4696450991216,
+      "signedHorizontalVolume": 152347638.31921315,
+      "peakVertexUnchanged": true,
+      "changedVertexBoundsLonLat": [
+        98.83111111111111,
+        28.436666666666667,
+        98.84,
+        28.444444444444443
+      ],
+      "supportAlongRange": [
+        3461.551895837432,
+        4443.59745807613
+      ]
+    },
+    "visible_raise": {
+      "minimumHeight": 1997.3611553367227,
+      "minimumDistance": 3952.2961414977317,
+      "peakValleyRelief": 4638.638844663277,
+      "fixedValleyHeight": 1997.3611553367227,
+      "areaBelowEyeSummitLine": 24384331.62041748,
+      "maxSectionHorizonChangeDegrees": 1.7700405134320305,
+      "changedVertices": 192,
+      "touchedTriangles": 438,
+      "actualChangedVertices": 192,
+      "maxAbsVertexHeightChange": 248.36113950998262,
+      "signedHorizontalVolume": 53085510.51558279,
+      "peakVertexUnchanged": true,
+      "changedVertexBoundsLonLat": [
+        98.79,
+        28.43611111111111,
+        98.79833333333333,
+        28.44388888888889
+      ],
+      "supportAlongRange": [
+        7536.097475650815,
+        8468.513008078986
+      ]
+    },
+    "visible_718": {
+      "minimumHeight": 1997.3611553367227,
+      "minimumDistance": 3952.2961414977317,
+      "peakValleyRelief": 4638.638844663277,
+      "fixedValleyHeight": 1997.3611553367227,
+      "areaBelowEyeSummitLine": 24160054.600905985,
+      "maxSectionHorizonChangeDegrees": 5.093069261600461,
+      "changedVertices": 192,
+      "touchedTriangles": 438,
+      "actualChangedVertices": 192,
+      "maxAbsVertexHeightChange": 713.2931926726701,
+      "signedHorizontalVolume": 152461586.20075378,
+      "peakVertexUnchanged": true,
+      "changedVertexBoundsLonLat": [
+        98.79,
+        28.43611111111111,
+        98.79833333333333,
+        28.44388888888889
+      ],
+      "supportAlongRange": [
+        7536.097475650815,
+        8468.513008078986
+      ]
+    }
+  },
+  "certificates": {
+    "hidden_sweep": {
+      "touchedTriangles": 435,
+      "vertices": 190,
+      "supportMinAlong": 3461.551895837432,
+      "foregroundMaxAlong": 2980.694052764931,
+      "foregroundTriangles": 715,
+      "sweptAngularArea": 0.03635534482852215,
+      "uncoveredAngularArea": 0.0,
+      "coverage": true,
+      "paddedCoverage": true,
+      "paddedUncoveredArea": 0.0,
+      "padding": 1e-06,
+      "angularMargin": 0.009659747039422531,
+      "angularBounds": [
+        -0.12774106798891685,
+        -0.5461771722149744,
+        0.1289640855326224,
+        -0.2710286663748035
+      ],
+      "inFrameSweptAngularArea": 0.003773606986938523
+    },
+    "raise_718_not_certified": {
+      "touchedTriangles": 435,
+      "vertices": 190,
+      "supportMinAlong": 3461.551895837432,
+      "foregroundMaxAlong": 2980.694052764931,
+      "foregroundTriangles": 772,
+      "sweptAngularArea": 0.04753528663900066,
+      "uncoveredAngularArea": 0.006946630158147041,
+      "coverage": false,
+      "paddedCoverage": false,
+      "paddedUncoveredArea": 0.006946845726274158,
+      "padding": 1e-06,
+      "angularMargin": 0.0,
+      "angularBounds": [
+        -0.12774106798891685,
+        -0.5461771722149744,
+        0.1289640855326224,
+        -0.18251033431637328
+      ]
+    }
+  },
+  "raster": {
+    "baseline_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 0,
+      "visibleChangedSupportPixels": 0
+    },
+    "hidden_raise_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 434,
+      "visibleChangedSupportPixels": 0
+    },
+    "hidden_dig_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 426,
+      "visibleChangedSupportPixels": 0
+    },
+    "raise_718_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 797,
+      "maxFiniteDepthChange": 1434.131052844261,
+      "triangleOwnerChanged": 797,
+      "isolatedChangedSupportPixels": 1661,
+      "visibleChangedSupportPixels": 797
+    },
+    "visible_raise_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 548,
+      "maxFiniteDepthChange": 603.6283377413702,
+      "triangleOwnerChanged": 412,
+      "isolatedChangedSupportPixels": 559,
+      "visibleChangedSupportPixels": 550
+    },
+    "visible_718_1x": {
+      "pixels": 297620,
+      "depthChangedOver1mm": 845,
+      "maxFiniteDepthChange": 1169.8549691302587,
+      "triangleOwnerChanged": 754,
+      "isolatedChangedSupportPixels": 855,
+      "visibleChangedSupportPixels": 846
+    },
+    "baseline_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 0,
+      "visibleChangedSupportPixels": 0
+    },
+    "hidden_raise_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 1739,
+      "visibleChangedSupportPixels": 0
+    },
+    "hidden_dig_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 0,
+      "maxFiniteDepthChange": 0.0,
+      "triangleOwnerChanged": 0,
+      "isolatedChangedSupportPixels": 1706,
+      "visibleChangedSupportPixels": 0
+    },
+    "raise_718_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 3181,
+      "maxFiniteDepthChange": 1433.9919542521047,
+      "triangleOwnerChanged": 3181,
+      "isolatedChangedSupportPixels": 6644,
+      "visibleChangedSupportPixels": 3181
+    },
+    "visible_raise_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 2205,
+      "maxFiniteDepthChange": 606.5314060386481,
+      "triangleOwnerChanged": 1639,
+      "isolatedChangedSupportPixels": 2249,
+      "visibleChangedSupportPixels": 2221
+    },
+    "visible_718_2x": {
+      "pixels": 1190480,
+      "depthChangedOver1mm": 3393,
+      "maxFiniteDepthChange": 1181.196141446373,
+      "triangleOwnerChanged": 3021,
+      "isolatedChangedSupportPixels": 3430,
+      "visibleChangedSupportPixels": 3403
+    }
+  },
+  "independentRays": {
+    "baseline": {
+      "count": 24,
+      "allBlocked": true,
+      "maxFirstHitFraction": 0.04194165968490471,
+      "minFirstHitFraction": 0.010868914827294867
+    },
+    "hidden_raise": {
+      "count": 24,
+      "allBlocked": true,
+      "maxFirstHitFraction": 0.041905599186114965,
+      "minFirstHitFraction": 0.010851594706957046
+    },
+    "hidden_dig": {
+      "count": 24,
+      "allBlocked": true,
+      "maxFirstHitFraction": 0.06999140281176999,
+      "minFirstHitFraction": 0.010918965278358651
+    },
+    "control_baseline": {
+      "count": 8,
+      "maxDistanceDisagreementMetres": 3.421504924991062e-12
+    },
+    "control_visible_718": {
+      "count": 8,
+      "maxDistanceDisagreementMetres": 5.330301526266268e-12
+    }
+  },
+  "runtimeSeconds": 10.450838634045795,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "threadLimit": 1,
+  "sourceDataSha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "files": {
+    "cases.json": {
+      "sha256": "86d11f9426365a4e1f3f621177267fb3b2fea82888ed09b34da41cc4711cffe5",
+      "bytes": 1062
+    },
+    "checks.py": {
+      "sha256": "3979698966704f773ba59381aee7614e4f133c6700c2207ee58cf0d5ae845339",
+      "bytes": 3442
+    },
+    "evidence/coverage.png": {
+      "sha256": "3f5c0a8c3dab1bd7e250a81a0a4279fcb33fbd5b5962d076c584edc4b5001e0d",
+      "bytes": 77485
+    },
+    "evidence/differences.png": {
+      "sha256": "415198987d1714e3227cd9fe4b28b7c18480bad27f5d89bf918792da104d93d3",
+      "bytes": 312027
+    },
+    "evidence/results.json": {
+      "sha256": "2eb363090666f4767e23c90387c3dcd7fc933784ec0a97d49824076b6edc9089",
+      "bytes": 10163
+    },
+    "evidence/sections.csv": {
+      "sha256": "576bacc6be2d1d32969226e65a40990ed9b77a700d759fd312f165e6a43cf8b4",
+      "bytes": 85551
+    },
+    "evidence/sections.png": {
+      "sha256": "9b7c01e4cd81862fc3161e038da9954887ba0d823876b43340c5fcd9b0b28c7a",
+      "bytes": 117286
+    },
+    "evidence/verification.json": {
+      "sha256": "4192c48d8bb8b38f6c757e21954701579ca196b0ac9dd1b2e582cc49d1532cf6",
+      "bytes": 1010
+    },
+    "evidence/views.png": {
+      "sha256": "ff27b0f80b44c2e1bb35450f45bf5e5b470023da9b2f2a939bc0d321b29317f0",
+      "bytes": 1027654
+    },
+    "export-reference.mjs": {
+      "sha256": "27a3c718623a62d827b2541617f868a481fc2bcf7cbc91c405d48b8041a2a70b",
+      "bytes": 2098
+    },
+    "geometry.py": {
+      "sha256": "9a6c521f44ebfdc236199530a1073716d2fa57bdfd28d75f7cc9a040f19f2e5b",
+      "bytes": 4827
+    },
+    "probe.py": {
+      "sha256": "341342d50541a0a6758497d15ab36066ba2ba83955a6ea5a070c512c2a79715b",
+      "bytes": 2862
+    },
+    "render.py": {
+      "sha256": "05aaa7888d064bde219025efc5801c075af2dee8efc16bfa8b01542fe3024f6b",
+      "bytes": 4382
+    },
+    "reproduce.py": {
+      "sha256": "0baed48e8b6b172139ed875f995b5832f6e45cc5e30b6c7c6fac5ce761a75b11",
+      "bytes": 12383
+    },
+    "requirements.txt": {
+      "sha256": "b5289e1ba7c1382250d0483123ecb64ff22289dc99c13e28a14fcac0bcca4f1f",
+      "bytes": 61
+    }
+  },
+  "verification": "checks.py and reproduce.py both exit 0 remotely; final CSV LF-only formatting fix verified by exact parse/write roundtrip locally; logs in main repo ledger; all remote processes finished",
+  "publication_note": "Public artifact digests after removal of execution metadata; scientific numeric fields unchanged. This is not a new raw-terrain reconstruction."
+}

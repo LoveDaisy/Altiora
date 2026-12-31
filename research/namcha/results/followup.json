@@ -1,0 +1,559 @@
+{
+  "bounds_west_south_east_north": [
+    95.035,
+    29.615,
+    95.085,
+    29.66
+  ],
+  "closed_centre_windows": {
+    "glo": {
+      "shape": [
+        163,
+        181
+      ],
+      "source_rows_inclusive": [
+        1224,
+        1386
+      ],
+      "source_cols_inclusive": [
+        126,
+        306
+      ],
+      "pixel_sha256": "5efd52b0d69f4efaae9390e7fc4861c96ccb5f8ac62ae364b3418cbac3a315e1",
+      "first_center": [
+        95.035,
+        29.66
+      ],
+      "last_center": [
+        95.08500000000001,
+        29.615
+      ]
+    },
+    "aw": {
+      "shape": [
+        162,
+        180
+      ],
+      "source_rows_inclusive": [
+        1224,
+        1385
+      ],
+      "source_cols_inclusive": [
+        126,
+        305
+      ],
+      "pixel_sha256": "ef71844b38ba05d48d77dacd3e6d819bab9e8397c2502e2a7737395f468d6dee",
+      "first_center": [
+        95.03513888888888,
+        29.659861111111113
+      ],
+      "last_center": [
+        95.08486111111111,
+        29.61513888888889
+      ]
+    },
+    "skadi": {
+      "shape": [
+        163,
+        181
+      ],
+      "source_rows_inclusive": [
+        1224,
+        1386
+      ],
+      "source_cols_inclusive": [
+        126,
+        306
+      ],
+      "pixel_sha256": "cd9be56e7eb97e656e82d71d00203faeab26ce6f756da43e024af2da75b21d5f",
+      "note": "Skadi sampled bilinearly at AW centres; native closed interval audited separately in tests"
+    },
+    "sentinel": "Fixed UTM image window, not selected by geographic centre bounds; geometry/hash unchanged"
+  },
+  "aw3d30": {
+    "url": "https://opentopography.s3.sdsc.edu/raster/AW3D30/AW3D30_global/ALPSMLC30_N029E095_DSM.tif",
+    "sha256": "493d4cf077d39cffadd4fe4dd4f69ae45a54edb5744d5f3b1b504b94c80fdce7",
+    "bytes": 33840613,
+    "metadata": {
+      "crs": "EPSG:4326",
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        95.0,
+        0.0,
+        -0.0002777777777777778,
+        30.0
+      ],
+      "shape": [
+        3600,
+        3600
+      ],
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "1",
+        "TIFFTAG_YRESOLUTION": "1",
+        "AREA_OR_POINT": "Area"
+      },
+      "window": [
+        124,
+        1222,
+        184,
+        166
+      ],
+      "window_pixel_sha256": "76f0bfc53128d4329b4b07225f781d23b4c2d99d807a530a99811e1d1a452045"
+    },
+    "local_maximum": {
+      "lon": 95.06541666666666,
+      "lat": 29.639027777777777,
+      "height_m": 7326.0
+    },
+    "independence": "PRISM optical product with external void filling; no local MSK/STK obtained, pixel independence unresolved",
+    "vertical_datum": "EGM96; no EGM96/EGM2008 conversion applied"
+  },
+  "glo30": {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+    "metadata": {
+      "crs": "EPSG:4326",
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        94.99986111111112,
+        0.0,
+        -0.0002777777777777778,
+        30.000138888888888
+      ],
+      "shape": [
+        3600,
+        3600
+      ],
+      "tags": {
+        "AREA_OR_POINT": "Point"
+      },
+      "window": [
+        124,
+        1222,
+        184,
+        166
+      ],
+      "window_pixel_sha256": "4d0fb02d15bd626aabb951ba6c2b43aee9dd9fc8232c5fdb15da4bbab2fefc7a"
+    },
+    "vertical_datum": "EGM2008"
+  },
+  "glo_masks": {
+    "FLM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_FLM.tif",
+      "sha256": "a894636bcc8101ae1aec45516942bc5a7e7d4e47ca27b1186b7ed074b3771942",
+      "bytes": 2009090,
+      "metadata": {
+        "crs": "EPSG:4326",
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          94.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "shape": [
+          3600,
+          3600
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        },
+        "window": [
+          124,
+          1222,
+          184,
+          166
+        ],
+        "window_pixel_sha256": "026cfdeb4f4d442e202364209d417ffe2371b42ca46f5a4062f014bae225d7bb"
+      }
+    },
+    "EDM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_EDM.tif",
+      "sha256": "66dc980c514dac59e9a2b57975c992bf7ff7c4939a85d17677a124ee07ac533f",
+      "bytes": 1550809,
+      "metadata": {
+        "crs": "EPSG:4326",
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          94.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "shape": [
+          3600,
+          3600
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        },
+        "window": [
+          124,
+          1222,
+          184,
+          166
+        ],
+        "window_pixel_sha256": "20dd8f1b85a69efec8a3f0dc774892c17df6f3dd1f2ae210faf1cb5bf68fb3ed"
+      }
+    }
+  },
+  "named_points": [
+    {
+      "name": "geonames",
+      "lon": 95.05483,
+      "lat": 29.63144,
+      "distance_to_glo_max_m": 1325.5747134410349,
+      "glo_bilinear_m": 6243.126154797443,
+      "aw_bilinear_m": 6202.717824000154,
+      "skadi_bilinear_m": 6201.775648000382,
+      "glo_support_masks": {
+        "FLM": [
+          3
+        ],
+        "EDM": [
+          2
+        ]
+      },
+      "glo_nearest_masks": {
+        "FLM": 3,
+        "EDM": 2
+      },
+      "glo_500m_mask_counts": {
+        "FLM": {
+          "3": 947,
+          "7": 1
+        },
+        "EDM": {
+          "2": 948
+        }
+      }
+    },
+    {
+      "name": "wikipedia",
+      "lon": 95.05583,
+      "lat": 29.62917,
+      "distance_to_glo_max_m": 1436.984323333373,
+      "glo_bilinear_m": 6252.0423736017465,
+      "aw_bilinear_m": 6200.929855999675,
+      "skadi_bilinear_m": 6207.035712000147,
+      "glo_support_masks": {
+        "FLM": [
+          3
+        ],
+        "EDM": [
+          2
+        ]
+      },
+      "glo_nearest_masks": {
+        "FLM": 3,
+        "EDM": 2
+      },
+      "glo_500m_mask_counts": {
+        "FLM": {
+          "3": 956
+        },
+        "EDM": {
+          "2": 956
+        }
+      }
+    },
+    {
+      "name": "peakwiki",
+      "lon": 95.05955,
+      "lat": 29.6341,
+      "distance_to_glo_max_m": 789.3414773420119,
+      "glo_bilinear_m": 5716.494688281117,
+      "aw_bilinear_m": 5669.783199999516,
+      "skadi_bilinear_m": 5672.29439999983,
+      "glo_support_masks": {
+        "FLM": [
+          3
+        ],
+        "EDM": [
+          2
+        ]
+      },
+      "glo_nearest_masks": {
+        "FLM": 3,
+        "EDM": 2
+      },
+      "glo_500m_mask_counts": {
+        "FLM": {
+          "3": 940,
+          "7": 7
+        },
+        "EDM": {
+          "2": 947
+        }
+      }
+    },
+    {
+      "name": "glo_max",
+      "lon": 95.06527777777778,
+      "lat": 29.639166666666664,
+      "distance_to_glo_max_m": 0.0,
+      "glo_bilinear_m": 7354.885742187348,
+      "aw_bilinear_m": 7309.7500000003965,
+      "skadi_bilinear_m": 7327.000000000065,
+      "glo_support_masks": {
+        "FLM": [
+          3
+        ],
+        "EDM": [
+          2
+        ]
+      },
+      "glo_nearest_masks": {
+        "FLM": 3,
+        "EDM": 2
+      },
+      "glo_500m_mask_counts": {
+        "FLM": {
+          "2": 5,
+          "3": 875,
+          "7": 77
+        },
+        "EDM": {
+          "1": 5,
+          "2": 952
+        }
+      }
+    },
+    {
+      "name": "aw_max",
+      "lon": 95.06541666666666,
+      "lat": 29.639027777777777,
+      "distance_to_glo_max_m": 20.442465481277157,
+      "glo_bilinear_m": 7318.1944580081845,
+      "aw_bilinear_m": 7325.999999999696,
+      "skadi_bilinear_m": 7330.000000000064,
+      "glo_support_masks": {
+        "FLM": [
+          3,
+          7
+        ],
+        "EDM": [
+          2
+        ]
+      },
+      "glo_nearest_masks": {
+        "FLM": 3,
+        "EDM": 2
+      },
+      "glo_500m_mask_counts": {
+        "FLM": {
+          "2": 5,
+          "3": 876,
+          "7": 63
+        },
+        "EDM": {
+          "1": 5,
+          "2": 939
+        }
+      }
+    }
+  ],
+  "common_aw_centres_pairwise": {
+    "aw_minus_glo": {
+      "samples": 29160,
+      "raw_median_difference_m": -15.64245605463475,
+      "median_centred_rmse_m": 105.24112686750497,
+      "raw_difference_p05_p95_m": [
+        -125.88307495063569,
+        25.061163330513953
+      ],
+      "pearson_r": 0.9819953657680074
+    },
+    "aw_minus_skadi": {
+      "samples": 29160,
+      "raw_median_difference_m": 5.093170329928398e-11,
+      "median_centred_rmse_m": 5.4092387341814785,
+      "raw_difference_p05_p95_m": [
+        -3.24999999991378,
+        3.2500000003205516
+      ],
+      "pearson_r": 0.9999509969272918
+    },
+    "glo_minus_skadi": {
+      "samples": 29160,
+      "raw_median_difference_m": 15.602905273391116,
+      "median_centred_rmse_m": 105.40469559409131,
+      "raw_difference_p05_p95_m": [
+        -24.75331420930047,
+        126.58197021436946
+      ],
+      "pearson_r": 0.9819517855859671
+    }
+  },
+  "largest_adjacent_glo_jumps": [
+    {
+      "direction": "south",
+      "lon": [
+        95.06444444444445,
+        95.06444444444445
+      ],
+      "lat": [
+        29.637777777777778,
+        29.6375
+      ],
+      "glo_height_m": [
+        6771.3154296875,
+        6456.12890625
+      ],
+      "aw_bilinear_m": [
+        6808.750000000624,
+        6586.999999999609
+      ],
+      "skadi_bilinear_m": [
+        6899.000000000022,
+        6507.999999999578
+      ],
+      "glo_masks": {
+        "FLM": [
+          7,
+          3
+        ],
+        "EDM": [
+          2,
+          2
+        ]
+      },
+      "separation_m": 30.790655080935935
+    },
+    {
+      "direction": "east",
+      "lon": [
+        95.03833333333334,
+        95.03861111111111
+      ],
+      "lat": [
+        29.62111111111111,
+        29.62111111111111
+      ],
+      "glo_height_m": [
+        5688.96044921875,
+        5958.95361328125
+      ],
+      "aw_bilinear_m": [
+        5155.250000002014,
+        5202.250000000273
+      ],
+      "skadi_bilinear_m": [
+        5157.000000001394,
+        5200.9999999997935
+      ],
+      "glo_masks": {
+        "FLM": [
+          3,
+          3
+        ],
+        "EDM": [
+          2,
+          2
+        ]
+      },
+      "separation_m": 26.90297051160003
+    }
+  ],
+  "sentinel2": {
+    "item": "S2B_46RFT_20251218_0_L2A",
+    "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_46RFT_20251218_0_L2A",
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/46/R/FT/2025/12/S2B_46RFT_20251218_0_L2A/TCI.tif",
+    "datetime_utc": "2025-12-18T04:30:19.316000Z",
+    "tile_cloud_percent": 0.020425,
+    "window": [
+      9695,
+      1707,
+      494,
+      508
+    ],
+    "crs": "EPSG:32646",
+    "transform": [
+      10.0,
+      0.0,
+      696950.0,
+      0.0,
+      -10.0,
+      3282930.0
+    ],
+    "shape": [
+      3,
+      508,
+      494
+    ],
+    "pixel_sha256": "4d32679ed99f9241bd07c97b54f5e841c769a77a18cf51e76184455b5c3211d2",
+    "limitation": "Single orthorectified 10m true colour, snow clipping/shadow; not stereo elevation or surveyed summit control"
+  },
+  "fixed_eye_directions": {
+    "lon": 95.40422507028498,
+    "lat": 29.617484908366453,
+    "ground_m": 1376.5561046192424,
+    "eye_m": 2.0,
+    "method": "WGS84 ECEF; orthometric heights approximated as ellipsoidal, no geoid conversion; direction only, not visibility",
+    "targets": [
+      {
+        "endpoint": "native",
+        "lon": 95.06527777777778,
+        "lat": 29.639166666666664,
+        "target_height_m": 7354.8857421875,
+        "azimuth_deg": 274.2713427001483,
+        "elevation_deg": 10.137055630018263,
+        "angle_from_native_deg": 0.0
+      },
+      {
+        "endpoint": "native7782",
+        "lon": 95.06527777777778,
+        "lat": 29.639166666666664,
+        "target_height_m": 7782.0,
+        "azimuth_deg": 274.2713441185401,
+        "elevation_deg": 10.85436486908849,
+        "angle_from_native_deg": 0.7173092390712926
+      },
+      {
+        "endpoint": "geonames7782",
+        "lon": 95.05483,
+        "lat": 29.63144,
+        "target_height_m": 7782.0,
+        "azimuth_deg": 272.70375386683475,
+        "elevation_deg": 10.545364170982051,
+        "angle_from_native_deg": 1.5952586483996254
+      },
+      {
+        "endpoint": "wiki7782",
+        "lon": 95.05583,
+        "lat": 29.62917,
+        "target_height_m": 7782.0,
+        "azimuth_deg": 272.28446202601054,
+        "elevation_deg": 10.578943528653479,
+        "angle_from_native_deg": 2.003823342462889
+      },
+      {
+        "endpoint": "peakwiki7782_direction_only",
+        "lon": 95.05955,
+        "lat": 29.6341,
+        "target_height_m": 7782.0,
+        "azimuth_deg": 273.2432114819553,
+        "elevation_deg": 10.685493095444661,
+        "angle_from_native_deg": 1.1503511102080828
+      }
+    ]
+  },
+  "glo_mask_window_counts": {
+    "FLM": {
+      "1": 9,
+      "2": 1303,
+      "3": 26996,
+      "4": 157,
+      "5": 7,
+      "7": 1031
+    },
+    "EDM": {
+      "1": 1303,
+      "2": 28191,
+      "3": 9
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E094_00_DEM/Copernicus_DSM_COG_10_N29_00_E094_00_DEM.tif",
+      "sha256": "a91cf8ca8e47bcaf3e5c1e6f2c39d71388227fb8ab70fcf688255ff9daa81642",
+      "bytes": 40248500
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+      "sha256": "b2374af9b76b2e9f5d7950f8df64295e3e76b0e73e2ee551f8d52a776b750587",
+      "bytes": 41838101
+    }
+  ],
+  "target": {
+    "lon": 95.06527777777777,
+    "lat": 29.639166666666668,
+    "height_m": 7354.8857421875,
+    "endpoint_scenario": "native",
+    "surface_at_endpoint_m": 7354.885742186501
+  }
+}

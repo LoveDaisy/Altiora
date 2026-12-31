@@ -1,0 +1,2 @@
+# Python csv emits RFC 4180 CRLF; retain exact bytes for product fingerprints.
+evidence/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

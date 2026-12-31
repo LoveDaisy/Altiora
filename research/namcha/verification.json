@@ -1,0 +1,43 @@
+{
+  "scope": "Retained independent source-mask window statistics; execution logs omitted, not a new raw-terrain run.",
+  "pre_review_verification": {
+    "independent_window": {
+      "windows": {
+        "glo": {
+          "shape": [
+            163,
+            181
+          ],
+          "pixel_sha256": "5efd52b0d69f4efaae9390e7fc4861c96ccb5f8ac62ae364b3418cbac3a315e1"
+        },
+        "aw": {
+          "shape": [
+            162,
+            180
+          ],
+          "pixel_sha256": "ef71844b38ba05d48d77dacd3e6d819bab9e8397c2502e2a7737395f468d6dee"
+        },
+        "skadi": {
+          "shape": [
+            163,
+            181
+          ],
+          "pixel_sha256": "cd9be56e7eb97e656e82d71d00203faeab26ce6f756da43e024af2da75b21d5f"
+        },
+        "FLM": {
+          "1": 9,
+          "2": 1303,
+          "3": 26996,
+          "4": 157,
+          "5": 7,
+          "7": 1031
+        },
+        "EDM": {
+          "1": 1303,
+          "2": 28191,
+          "3": 9
+        }
+      }
+    }
+  }
+}

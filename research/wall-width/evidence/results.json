@@ -1,0 +1,764 @@
+{
+  "inputSha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "camera": {
+    "pitchDegrees": 2,
+    "verticalFovDegrees": 38,
+    "nearMetres": 0.5,
+    "farMetres": 90000,
+    "width": 1200,
+    "height": 600
+  },
+  "distanceSemantics": "range_m / RangeMetres = horizontal eye-to-skyline distance; width endpoints interpolate adjacent azimuth samples, not slant range",
+  "mesh": {
+    "vertices": 430311,
+    "triangles": 858000
+  },
+  "observer": {
+    "lon": 98.87596,
+    "lat": 28.44121,
+    "eye": 1.7
+  },
+  "eyeUpMetres": 3434.7920000000904,
+  "peak": {
+    "lon": 98.68222222222222,
+    "lat": 28.438333333333333,
+    "height": 6636,
+    "row": 326,
+    "col": 258
+  },
+  "peakDistanceMetres": 18965.281707398346,
+  "peakElevationDegrees": 9.497970889797436,
+  "centreSkylineElevationDegrees": 9.521859531364848,
+  "centreOcclusionDegrees": 0.023888641567411995,
+  "cases": {
+    "real": {
+      "certificate": {
+        "changedVertices": 0,
+        "affectedFaces": 0,
+        "centrePlaneFaces": 1320,
+        "changedCentrePlaneFaces": 0,
+        "minAffectedSideMetres": null,
+        "centreSectionPoints": 698,
+        "centreSectionCoordinateMaxDeltaMetres": 0.0,
+        "maxRadialChangeMetres": 0.0,
+        "protectedForegroundExact": true,
+        "protectedCentreStripExact": true,
+        "peakVertexExact": true
+      },
+      "widths": [
+        {
+          "widthDegrees": 46.272973850808924,
+          "leftDegrees": -24.844421069860594,
+          "rightDegrees": 21.42855278094833,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 16224.357228288998,
+          "relativeHeight": 0.5,
+          "thresholdElevationDegrees": 4.760929765682424,
+          "visibleRidgeOnlyWidthDegrees": 23.076048652325074,
+          "coarseWidthDegrees": 46.27297245092714,
+          "samplingDeltaDegrees": 1.399881782049306e-06,
+          "leftEndpointRangeMetres": 16170.042588246228,
+          "rightEndpointRangeMetres": 21156.2040006192,
+          "ridgeWinnerFraction": 0.9124797406807131,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 46.272973850808924,
+              "leftDegrees": -24.844421069860594,
+              "rightDegrees": 21.42855278094833,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 46.272973850808924,
+              "leftDegrees": -24.844421069860594,
+              "rightDegrees": 21.42855278094833,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 46.272973850808924,
+              "leftDegrees": -24.844421069860594,
+              "rightDegrees": 21.42855278094833,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 42.6784440901728,
+          "leftDegrees": -23.270379413728815,
+          "rightDegrees": 19.40806467644399,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 14837.850794844559,
+          "relativeHeight": 0.6,
+          "thresholdElevationDegrees": 5.713115718818909,
+          "visibleRidgeOnlyWidthDegrees": 23.075556774651876,
+          "coarseWidthDegrees": 42.68089816169392,
+          "samplingDeltaDegrees": 0.0024540715211145425,
+          "leftEndpointRangeMetres": 16441.798812653044,
+          "rightEndpointRangeMetres": 26390.272849568253,
+          "ridgeWinnerFraction": 0.9420035149384886,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 42.6784440901728,
+              "leftDegrees": -23.270379413728815,
+              "rightDegrees": 19.40806467644399,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 42.6784440901728,
+              "leftDegrees": -23.270379413728815,
+              "rightDegrees": 19.40806467644399,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 42.6784440901728,
+              "leftDegrees": -23.270379413728815,
+              "rightDegrees": 19.40806467644399,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 38.3761429095407,
+          "leftDegrees": -21.94366218842036,
+          "rightDegrees": 16.432480721120335,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 13234.258068876803,
+          "relativeHeight": 0.7,
+          "thresholdElevationDegrees": 6.665301671955393,
+          "visibleRidgeOnlyWidthDegrees": 20.607752702660445,
+          "coarseWidthDegrees": 38.3747039599462,
+          "samplingDeltaDegrees": 0.0014389495944939767,
+          "leftEndpointRangeMetres": 16551.29285889035,
+          "rightEndpointRangeMetres": 20122.210446107885,
+          "ridgeWinnerFraction": 0.9485342019543974,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 38.3761429095407,
+              "leftDegrees": -21.94366218842036,
+              "rightDegrees": 16.432480721120335,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 38.3761429095407,
+              "leftDegrees": -21.94366218842036,
+              "rightDegrees": 16.432480721120335,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 38.3761429095407,
+              "leftDegrees": -21.94366218842036,
+              "rightDegrees": 16.432480721120335,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 14.002750473227419,
+          "leftDegrees": -7.130216514239125,
+          "rightDegrees": 6.872533958988293,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 4658.235637224166,
+          "relativeHeight": 0.8,
+          "thresholdElevationDegrees": 7.617487625091879,
+          "visibleRidgeOnlyWidthDegrees": 11.047562361173462,
+          "coarseWidthDegrees": 14.007883995645482,
+          "samplingDeltaDegrees": 0.005133522418063308,
+          "leftEndpointRangeMetres": 16845.53338737423,
+          "rightEndpointRangeMetres": 16927.995431899573,
+          "ridgeWinnerFraction": 0.8589285714285714,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 14.002750473227419,
+              "leftDegrees": -7.130216514239125,
+              "rightDegrees": 6.872533958988293,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 14.002750473227419,
+              "leftDegrees": -7.130216514239125,
+              "rightDegrees": 6.872533958988293,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 14.002750473227419,
+              "leftDegrees": -7.130216514239125,
+              "rightDegrees": 6.872533958988293,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 4.097234903374464,
+          "leftDegrees": -2.474262989122587,
+          "rightDegrees": 1.6229719142518777,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 1356.8650469932763,
+          "relativeHeight": 0.9,
+          "thresholdElevationDegrees": 8.569673578228363,
+          "visibleRidgeOnlyWidthDegrees": 4.097234903374464,
+          "coarseWidthDegrees": 4.099117826713176,
+          "samplingDeltaDegrees": 0.0018829233387114286,
+          "leftEndpointRangeMetres": 18070.034645275002,
+          "rightEndpointRangeMetres": 18602.078853751274,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 4.097234903374464,
+              "leftDegrees": -2.474262989122587,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 4.097234903374464,
+              "leftDegrees": -2.474262989122587,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 4.097234903374464,
+              "leftDegrees": -2.474262989122587,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 2.1130387504196735,
+          "leftDegrees": -1.0384281714089434,
+          "rightDegrees": 1.0746105790107303,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 699.5091470976727,
+          "relativeHeight": 0.95,
+          "thresholdElevationDegrees": 9.045766554796606,
+          "visibleRidgeOnlyWidthDegrees": 2.1130387504196735,
+          "coarseWidthDegrees": 2.1130351641556313,
+          "samplingDeltaDegrees": 3.5862640421768788e-06,
+          "leftEndpointRangeMetres": 19230.44193296085,
+          "rightEndpointRangeMetres": 18798.66626040855,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        }
+      ],
+      "changedDepthPixels": 0,
+      "totalPixels": 720000,
+      "halfResolutionChangedDepthPixels": 0,
+      "visibleAffectedPixels": 0,
+      "skylineBoundaryOwnedSamples": 0,
+      "maxSkylineElevationDegrees": 9.535084085171912,
+      "maxSkylineAzimuthDegrees": 0.3500000000000014,
+      "maxSkylineRangeMetres": 18691.58642377697,
+      "modifiedRadialHeightMinMetres": 2680.0,
+      "modifiedRadialHeightMaxMetres": 6311.0
+    },
+    "narrow": {
+      "certificate": {
+        "changedVertices": 44144,
+        "affectedFaces": 89499,
+        "centrePlaneFaces": 1320,
+        "changedCentrePlaneFaces": 0,
+        "minAffectedSideMetres": 639.3399410481532,
+        "centreSectionPoints": 698,
+        "centreSectionCoordinateMaxDeltaMetres": 0.0,
+        "maxRadialChangeMetres": 1500.0,
+        "protectedForegroundExact": true,
+        "protectedCentreStripExact": true,
+        "peakVertexExact": true
+      },
+      "widths": [
+        {
+          "widthDegrees": 29.19146863007508,
+          "leftDegrees": -24.728229502702,
+          "rightDegrees": 4.463239127373081,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 10214.73566400158,
+          "relativeHeight": 0.5,
+          "thresholdElevationDegrees": 4.760929765682424,
+          "visibleRidgeOnlyWidthDegrees": 7.663858465917615,
+          "coarseWidthDegrees": 29.192760253191032,
+          "samplingDeltaDegrees": 0.001291623115953655,
+          "leftEndpointRangeMetres": 16154.210338489625,
+          "rightEndpointRangeMetres": 17962.172767889264,
+          "ridgeWinnerFraction": 0.875,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 29.19146863007508,
+              "leftDegrees": -24.728229502702,
+              "rightDegrees": 4.463239127373081,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 29.19146863007508,
+              "leftDegrees": -24.728229502702,
+              "rightDegrees": 4.463239127373081,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 29.19146863007508,
+              "leftDegrees": -24.728229502702,
+              "rightDegrees": 4.463239127373081,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 25.472310587598447,
+          "leftDegrees": -21.47292209160393,
+          "rightDegrees": 3.9993884959945176,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 8786.24964029948,
+          "relativeHeight": 0.6,
+          "thresholdElevationDegrees": 5.713115718818909,
+          "visibleRidgeOnlyWidthDegrees": 7.199762850415073,
+          "coarseWidthDegrees": 25.47230911968902,
+          "samplingDeltaDegrees": 1.4679094277880722e-06,
+          "leftEndpointRangeMetres": 15808.27272325329,
+          "rightEndpointRangeMetres": 18058.648957863334,
+          "ridgeWinnerFraction": 0.8565815324165029,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 25.472310587598447,
+              "leftDegrees": -21.47292209160393,
+              "rightDegrees": 3.9993884959945176,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 25.472310587598447,
+              "leftDegrees": -21.47292209160393,
+              "rightDegrees": 3.9993884959945176,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 25.472310587598447,
+              "leftDegrees": -21.47292209160393,
+              "rightDegrees": 3.9993884959945176,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 14.533564070887142,
+          "leftDegrees": -11.019121427416403,
+          "rightDegrees": 3.514442643470738,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 4857.811100779319,
+          "relativeHeight": 0.7,
+          "thresholdElevationDegrees": 6.665301671955393,
+          "visibleRidgeOnlyWidthDegrees": 6.714572013767315,
+          "coarseWidthDegrees": 14.53582762081125,
+          "samplingDeltaDegrees": 0.002263549924109043,
+          "leftEndpointRangeMetres": 15479.949460535227,
+          "rightEndpointRangeMetres": 18095.971616752424,
+          "ridgeWinnerFraction": 0.7487091222030982,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 14.533564070887142,
+              "leftDegrees": -11.019121427416403,
+              "rightDegrees": 3.514442643470738,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 14.533564070887142,
+              "leftDegrees": -11.019121427416403,
+              "rightDegrees": 3.514442643470738,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 14.533564070887142,
+              "leftDegrees": -11.019121427416403,
+              "rightDegrees": 3.514442643470738,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 5.966720443173259,
+          "leftDegrees": -2.985425427546126,
+          "rightDegrees": 2.9812950156271323,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 1976.810757046367,
+          "relativeHeight": 0.8,
+          "thresholdElevationDegrees": 7.617487625091879,
+          "visibleRidgeOnlyWidthDegrees": 5.966720443173259,
+          "coarseWidthDegrees": 5.9667162863711996,
+          "samplingDeltaDegrees": 4.156802059007703e-06,
+          "leftEndpointRangeMetres": 18025.181023994683,
+          "rightEndpointRangeMetres": 18181.369983466513,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 5.966720443173259,
+              "leftDegrees": -2.985425427546126,
+              "rightDegrees": 2.9812950156271323,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 5.966720443173259,
+              "leftDegrees": -2.985425427546126,
+              "rightDegrees": 2.9812950156271323,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 5.966720443173259,
+              "leftDegrees": -2.985425427546126,
+              "rightDegrees": 2.9812950156271323,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 3.998199666547742,
+          "leftDegrees": -2.375227752295864,
+          "rightDegrees": 1.6229719142518777,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 1324.0249404722883,
+          "relativeHeight": 0.9,
+          "thresholdElevationDegrees": 8.569673578228363,
+          "visibleRidgeOnlyWidthDegrees": 3.998199666547742,
+          "coarseWidthDegrees": 4.000082618088346,
+          "samplingDeltaDegrees": 0.0018829515406038055,
+          "leftEndpointRangeMetres": 18068.159101295332,
+          "rightEndpointRangeMetres": 18602.078853751274,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 3.998199666547742,
+              "leftDegrees": -2.375227752295864,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 3.998199666547742,
+              "leftDegrees": -2.375227752295864,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 3.998199666547742,
+              "leftDegrees": -2.375227752295864,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 2.1130387504196735,
+          "leftDegrees": -1.0384281714089434,
+          "rightDegrees": 1.0746105790107303,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 699.5091470976727,
+          "relativeHeight": 0.95,
+          "thresholdElevationDegrees": 9.045766554796606,
+          "visibleRidgeOnlyWidthDegrees": 2.1130387504196735,
+          "coarseWidthDegrees": 2.1130351641556313,
+          "samplingDeltaDegrees": 3.5862640421768788e-06,
+          "leftEndpointRangeMetres": 19230.44193296085,
+          "rightEndpointRangeMetres": 18798.66626040855,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        }
+      ],
+      "changedDepthPixels": 30744,
+      "totalPixels": 720000,
+      "halfResolutionChangedDepthPixels": 7690,
+      "visibleAffectedPixels": 13335,
+      "skylineBoundaryOwnedSamples": 0,
+      "maxSkylineElevationDegrees": 9.535084085171912,
+      "maxSkylineAzimuthDegrees": 0.3500000000000014,
+      "maxSkylineRangeMetres": 18691.58642377697,
+      "modifiedRadialHeightMinMetres": 1802.882211179588,
+      "modifiedRadialHeightMaxMetres": 6218.788554316739
+    },
+    "wall": {
+      "certificate": {
+        "changedVertices": 44143,
+        "affectedFaces": 89496,
+        "centrePlaneFaces": 1320,
+        "changedCentrePlaneFaces": 0,
+        "minAffectedSideMetres": 639.3399410481532,
+        "centreSectionPoints": 698,
+        "centreSectionCoordinateMaxDeltaMetres": 0.0,
+        "maxRadialChangeMetres": 3090.8316658064923,
+        "protectedForegroundExact": true,
+        "protectedCentreStripExact": true,
+        "peakVertexExact": true
+      },
+      "widths": [
+        {
+          "widthDegrees": 49.81578347570853,
+          "leftDegrees": -25.275223392209334,
+          "rightDegrees": 24.540560083499194,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 17614.011949346474,
+          "relativeHeight": 0.5,
+          "thresholdElevationDegrees": 4.760929765682424,
+          "visibleRidgeOnlyWidthDegrees": 49.81578347570853,
+          "coarseWidthDegrees": 49.8157811544283,
+          "samplingDeltaDegrees": 2.321280227590705e-06,
+          "leftEndpointRangeMetres": 18171.22554149834,
+          "rightEndpointRangeMetres": 18236.588954463263,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 49.540560083499194,
+              "leftDegrees": -25.0,
+              "rightDegrees": 24.540560083499194,
+              "censored": true
+            },
+            "40.0": {
+              "widthDegrees": 49.81578347570853,
+              "leftDegrees": -25.275223392209334,
+              "rightDegrees": 24.540560083499194,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 49.81578347570853,
+              "leftDegrees": -25.275223392209334,
+              "rightDegrees": 24.540560083499194,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 48.68073219854771,
+          "leftDegrees": -24.708172191796184,
+          "rightDegrees": 23.972560006751525,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 17159.338959415392,
+          "relativeHeight": 0.6,
+          "thresholdElevationDegrees": 5.713115718818909,
+          "visibleRidgeOnlyWidthDegrees": 48.68073219854771,
+          "coarseWidthDegrees": 48.68073606896518,
+          "samplingDeltaDegrees": 3.870417472739973e-06,
+          "leftEndpointRangeMetres": 18024.198521806415,
+          "rightEndpointRangeMetres": 17995.453769576197,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 48.68073219854771,
+              "leftDegrees": -24.708172191796184,
+              "rightDegrees": 23.972560006751525,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 48.68073219854771,
+              "leftDegrees": -24.708172191796184,
+              "rightDegrees": 23.972560006751525,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 48.68073219854771,
+              "leftDegrees": -24.708172191796184,
+              "rightDegrees": 23.972560006751525,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 47.551315529347235,
+          "leftDegrees": -24.117447482267277,
+          "rightDegrees": 23.433868047079958,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 16710.835792649767,
+          "relativeHeight": 0.7,
+          "thresholdElevationDegrees": 6.665301671955393,
+          "visibleRidgeOnlyWidthDegrees": 47.551315529347235,
+          "coarseWidthDegrees": 47.55131213260505,
+          "samplingDeltaDegrees": 3.3967421870784165e-06,
+          "leftEndpointRangeMetres": 17936.945135511127,
+          "rightEndpointRangeMetres": 18040.76388117039,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 47.551315529347235,
+              "leftDegrees": -24.117447482267277,
+              "rightDegrees": 23.433868047079958,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 47.551315529347235,
+              "leftDegrees": -24.117447482267277,
+              "rightDegrees": 23.433868047079958,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 47.551315529347235,
+              "leftDegrees": -24.117447482267277,
+              "rightDegrees": 23.433868047079958,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 46.35293464496187,
+          "leftDegrees": -23.502888626978205,
+          "rightDegrees": 22.850046017983665,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 16239.246397519662,
+          "relativeHeight": 0.8,
+          "thresholdElevationDegrees": 7.617487625091879,
+          "visibleRidgeOnlyWidthDegrees": 46.35293464496187,
+          "coarseWidthDegrees": 46.35284337245581,
+          "samplingDeltaDegrees": 9.127250606155712e-05,
+          "leftEndpointRangeMetres": 17783.194603939755,
+          "rightEndpointRangeMetres": 18075.035285624104,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 46.35293464496187,
+              "leftDegrees": -23.502888626978205,
+              "rightDegrees": 22.850046017983665,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 46.35293464496187,
+              "leftDegrees": -23.502888626978205,
+              "rightDegrees": 22.850046017983665,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 46.35293464496187,
+              "leftDegrees": -23.502888626978205,
+              "rightDegrees": 22.850046017983665,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 4.14073203444388,
+          "leftDegrees": -2.5177601201920017,
+          "rightDegrees": 1.6229719142518777,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 1371.2902442276304,
+          "relativeHeight": 0.9,
+          "thresholdElevationDegrees": 8.569673578228363,
+          "visibleRidgeOnlyWidthDegrees": 4.14073203444388,
+          "coarseWidthDegrees": 4.14261529445368,
+          "samplingDeltaDegrees": 0.001883260009800658,
+          "leftEndpointRangeMetres": 18070.87562695893,
+          "rightEndpointRangeMetres": 18602.078853751274,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 4.14073203444388,
+              "leftDegrees": -2.5177601201920017,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 4.14073203444388,
+              "leftDegrees": -2.5177601201920017,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 4.14073203444388,
+              "leftDegrees": -2.5177601201920017,
+              "rightDegrees": 1.6229719142518777,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        },
+        {
+          "widthDegrees": 2.1130387504196735,
+          "leftDegrees": -1.0384281714089434,
+          "rightDegrees": 1.0746105790107303,
+          "censored": false,
+          "spanAtPeakDistanceMetres": 699.5091470976727,
+          "relativeHeight": 0.95,
+          "thresholdElevationDegrees": 9.045766554796606,
+          "visibleRidgeOnlyWidthDegrees": 2.1130387504196735,
+          "coarseWidthDegrees": 2.1130351641556313,
+          "samplingDeltaDegrees": 3.5862640421768788e-06,
+          "leftEndpointRangeMetres": 19230.44193296085,
+          "rightEndpointRangeMetres": 18798.66626040855,
+          "ridgeWinnerFraction": 1.0,
+          "cropChecks": {
+            "25.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "40.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            },
+            "60.0": {
+              "widthDegrees": 2.1130387504196735,
+              "leftDegrees": -1.0384281714089434,
+              "rightDegrees": 1.0746105790107303,
+              "censored": false
+            }
+          },
+          "beyondHorizontalCameraEdges": false
+        }
+      ],
+      "changedDepthPixels": 54788,
+      "totalPixels": 720000,
+      "halfResolutionChangedDepthPixels": 13672,
+      "visibleAffectedPixels": 54788,
+      "skylineBoundaryOwnedSamples": 0,
+      "maxSkylineElevationDegrees": 9.838065427902649,
+      "maxSkylineAzimuthDegrees": -6.674999999999997,
+      "maxSkylineRangeMetres": 16828.71677411082,
+      "modifiedRadialHeightMinMetres": 2680.2397153841202,
+      "modifiedRadialHeightMaxMetres": 6400.0
+    }
+  }
+}

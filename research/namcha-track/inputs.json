@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E094_00_DEM/Copernicus_DSM_COG_10_N29_00_E094_00_DEM.tif",
+      "sha256": "a91cf8ca8e47bcaf3e5c1e6f2c39d71388227fb8ab70fcf688255ff9daa81642",
+      "bytes": 40248500
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/Copernicus_DSM_COG_10_N29_00_E095_00_DEM.tif",
+      "sha256": "b2374af9b76b2e9f5d7950f8df64295e3e76b0e73e2ee551f8d52a776b750587",
+      "bytes": 41838101
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_FLM.tif",
+      "sha256": "a894636bcc8101ae1aec45516942bc5a7e7d4e47ca27b1186b7ed074b3771942",
+      "bytes": 2009090
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E095_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E095_00_EDM.tif",
+      "sha256": "66dc980c514dac59e9a2b57975c992bf7ff7c4939a85d17677a124ee07ac533f",
+      "bytes": 1550809
+    }
+  ],
+  "references": {
+    "research/namcha-parallax/inputs.json": "d2c8bae8673b44c4ffc08b429de2324f9a21d342279aa92311d13dc55e0bd526",
+    "research/namcha-parallax/evidence/results.json": "8f0f3ec22b4b2b043b27decbacda301f93549a53fbf9652052435e9e3379f7ad",
+    "research/namcha-parallax/endpoint-regression.json": "6f506202341401895348864416625acf90ccb752f4ff2c7d17272843a64bc0d7",
+    "public/namcha/scene.json": "ba4f57131e52bbdedda771cae743ae283c4eb0996cd1e53f505a5954b8c76e23",
+    "public/namcha/max_line.json": "31845948d91528210d0161d4ded453e958f9da41b74f973430118d20f796f6a7",
+    "public/namcha/max_stencil.json": "c8d99970f6b25d712a6798e0b184a34b0a27fe79b898d3d46f47fbd4a87b75a2",
+    "public/namcha/max_line.bin.gz": "ef292f77cb7685bcf12f5a0f63f9447fcd983cf2a49a42022a7d82d8494c8e56",
+    "public/namcha/max_stencil.bin.gz": "23e4548b4b09d7285f00e04eb0614dd0bce6d0437945a1a5676b21a327924090"
+  },
+  "target": {
+    "lon": 95.06527777777777,
+    "lat": 29.639166666666668,
+    "height_m": 7354.8857421875,
+    "endpoint_scenario": "native",
+    "surface_at_endpoint_m": 7354.885742186501
+  },
+  "targets": {
+    "near_front_A10": {
+      "distance_m": 150.73079271750612,
+      "height_m": 1401.3820755493723,
+      "lon": 95.40225200824197,
+      "lat": 29.618492117852195
+    },
+    "far_front_B10": {
+      "distance_m": 25406.963494088996,
+      "height_m": 6053.133262804302,
+      "lon": 95.14938764343974,
+      "lat": 29.67364949448777
+    }
+  },
+  "stations": [
+    {
+      "id": "s00",
+      "fraction": 0.0,
+      "lon": 95.4037638798517,
+      "lat": 29.618160348471516
+    },
+    {
+      "id": "s01",
+      "fraction": 0.0625,
+      "lon": 95.40379270443489,
+      "lat": 29.61811813351168
+    },
+    {
+      "id": "s02",
+      "fraction": 0.125,
+      "lon": 95.40382152899392,
+      "lat": 29.61807591854561
+    },
+    {
+      "id": "s03",
+      "fraction": 0.15625,
+      "lon": 95.40383594126438,
+      "lat": 29.61805481106024
+    },
+    {
+      "id": "s04",
+      "fraction": 0.1875,
+      "lon": 95.40385035352881,
+      "lat": 29.61803370357331
+    },
+    {
+      "id": "s05",
+      "fraction": 0.21875,
+      "lon": 95.40386476578719,
+      "lat": 29.618012596084817
+    },
+    {
+      "id": "s06",
+      "fraction": 0.25,
+      "lon": 95.40387917803955,
+      "lat": 29.61799148859478
+    },
+    {
+      "id": "s07",
+      "fraction": 0.375,
+      "lon": 95.40393682698858,
+      "lat": 29.617907058619032
+    },
+    {
+      "id": "s08",
+      "fraction": 0.5,
+      "lon": 95.40399447584105,
+      "lat": 29.61782262861835
+    },
+    {
+      "id": "s09",
+      "fraction": 0.625,
+      "lon": 95.4040521245969,
+      "lat": 29.61773819859276
+    },
+    {
+      "id": "s10",
+      "fraction": 0.75,
+      "lon": 95.40410977325618,
+      "lat": 29.61765376854224
+    },
+    {
+      "id": "s11",
+      "fraction": 0.875,
+      "lon": 95.40416742181887,
+      "lat": 29.617569338466808
+    },
+    {
+      "id": "s12",
+      "fraction": 1.0,
+      "lon": 95.404225070285,
+      "lat": 29.617484908366453
+    }
+  ]
+}

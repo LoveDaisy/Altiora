@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "photograph_pages": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Four_Banal_de_Charrat_(%C3%A9xterieur).jpg",
+      "author": "Eginhard",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "status": 200,
+      "page_sha256": "5f062c3861be4898a9bf3395fb9e74b293b6568dccb4692a8dfa5596ce2130f2",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg",
+      "author": "Gilles Guillamot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "status": 200,
+      "page_sha256": "90e137db7ceb3c738229816d119dd527f8ea391e85b336dc1b215168a719aa08",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Somaggia_Canale_Meretta.jpg",
+      "author": "Torsade de Pointes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "status": 200,
+      "page_sha256": "481cea918683cd78e8d289100fbcb5a7aa11db9a429eae1bd77500bb20f82f5a",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mountain_Fashion_%2846550467502%29.jpg",
+      "author": "Paolo Gamba",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "3002a2d4ae85c7ff52f70428ab1070a16fdc616db9704a91e79b6bab6e4210ef",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Hunza_Valley_Karimabad.jpg",
+      "author": "Waleedshahid",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "d92992a8cec9a5b993737e36e6be4b624b8d93032fc19e52e6df1654d3ed7bf6",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Monte_Aconcagua.jpg",
+      "author": "Daniel Peppes Gauer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "7038bbd643b464322fa972de85449c7205003d9225f132392837c69b438b689a",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG",
+      "author": "Ocrambo (Commons attribution; author inferred from original uploader copyright claim)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "status": 200,
+      "page_sha256": "d81e01ce05463a9e1b0540de41eac48fedd4220d158df04a74d4d0bfb8d84497",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Rakaposhi_from_Hunza_valley.jpg",
+      "author": "Wasif Mehmood Arain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "22a379953721a94d2e9b95b8509dd23df1f0a53f5a93371674a16bce614d9f31",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg",
+      "author": "Cherry933",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "status": 200,
+      "page_sha256": "6b4188020b1ab3aa9751ddbcf808608fecc11fdf3075ff1a19f51aaaadb963bf",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NangaParbatView.jpg",
+      "author": "Hafiz Muhammad Umar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "d450219a5026dbb770e9542108f3a9ae0b3baa6287d911508d81086e0efabb83",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg",
+      "author": "Chenu2607",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "5bc853b8a82ec5ae1af17df451456c0b5396d016c13b5106b2b4d73b8771db31",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg",
+      "author": "Judith",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "8aae2242bc03b6060aeb422e9aa0e7781df380163c263e6e307f47dc9cc8d142",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mt_Rakaposhi_2.jpg",
+      "author": "Akbar Khan Niazi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "status": 200,
+      "page_sha256": "55b6b35a70e84846dfb5b53ce18448773814effdd939d62ba0da5fb53300aa5e",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NangaParbatKKH.jpg",
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "status": 200,
+      "page_sha256": "623c43abec4bb0d347e97aaec2437332b6ac0d540954ed4c52cbc883c294ca7c",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:梅里雪山_-_飞来寺观景台白塔_-_2025-05-10_01.jpg",
+      "author": "瑞丽江的河水 (xiliuheshui)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": 200,
+      "page_sha256": "32a38bafcbba89148f86cc3f210301f166dde966b95f1b32e703f8d6364422c0",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Annapurna_range_from_Pokhara.jpg",
+      "author": "Jean-Marie Hullot (Jmhullot); 2022 processing by UnpetitproleX",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": 200,
+      "page_sha256": "dbaec919bd97b81380d3e949884c7e9943e33c24c6f596e6cc73b7c9cf66a1f6",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "status": 200,
+      "page_sha256": "3b11934e60b5fad9eb49db8125fc9914758ee7ad6de326096d070c7a8d86fc24",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Petersburg_Harbor_-_53248908036.jpg",
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "status": 200,
+      "page_sha256": "e4e7bf732afb0741296fbf514e4eb93ce41d8d35ae86df92d6cdb9dca3233c2d",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toyama_City_Tram_Line.jpg",
+      "author": "Syuzo Tsushima",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "8decef444f48b6f2c97f50ad7b72120dd0e0a4e297fd11fd07d011d2828a3c1a",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E6%B0%B7%E8%A6%8B%E7%B7%9A%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2861.jpg",
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "status": 200,
+      "page_sha256": "09662876c4401b67b801ba302deba93e6b1bfa63dc2f77bdc411774b460ebde1",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_Bolivia_Illimani_-_panoramio.jpg",
+      "author": "Va de Carro",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "status": 200,
+      "page_sha256": "b3c3ef2c8d27822d8967071048eba242c9ac6d30a6dfd7225b1414312609fac9",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg",
+      "author": "Romainbehar",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "status": 200,
+      "page_sha256": "8b6d5d41e4a46e121ab4ce2088e768568b4c91f9d45eccc0a1dbdab872e06895",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lete,_Nepal_(2007)a.jpg",
+      "author": "Argenberg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "0df2fec932d67105a0d9ec4952036ad8fe56755f2545acdd07a6e33586fb4e25",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Namik_Village.jpg",
+      "author": "Suraj Bisht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "9c9ca33ab011d494bb06cbb6f26d5d26831517dbece1331b10181b1e4ef7d6b2",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gunung_Merapi_-_Sawah_-_Perumahan.jpg",
+      "author": "Petra Farohmawati",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": 200,
+      "page_sha256": "e390d87680053bbf149683e0ad08f8b6b365fc1ef23eb75af6ce69ec60e7ff1d",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Azumino_01.jpg",
+      "author": "Kuraken",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "status": 200,
+      "page_sha256": "578758611352577dace010a14e2ca1cfd50e4dbced40481e96314e1c89682837",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Jikka_Segi.jpg",
+      "author": "Qurren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "status": 200,
+      "page_sha256": "fdaa8c008cef5cef698393e25294dd25ea496e38fe1762de75b25ec65f341196",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_in_Ushguli,_June,_2018-2.jpg",
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": 200,
+      "page_sha256": "446b014d5698d8d8955197b58c6529873627508aa1ebd2df819c0775251d5d26",
+      "license_url_present": true,
+      "checked_date": "2026-12-31",
+      "scope": "Source page returned HTTP 200 and contains the listed license link (PD-self for public domain); authorship and version retained in per-photo source records. Not camera validation."
+    }
+  ]
+}

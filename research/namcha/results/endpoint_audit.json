@@ -1,0 +1,76 @@
+{
+  "skadi_source": {
+    "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N29/N29E095.hgt.gz",
+    "sha256": "3e90dab27790f3f17b10011d072d7344588974e882a84214d39134e762fed28e",
+    "bytes": 19581029,
+    "format": "3601x3601 big-endian int16; HGT postings; mixed SRTM/GMTED product, not independently surveyed truth",
+    "vertical_datum": "not harmonized; SRTM component uses EGM96, mixed product not assumed to be EGM2008"
+  },
+  "native_search_maxima": [
+    {
+      "search_halfwidth_deg": 0.012,
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "height_m": 7354.8857421875
+    },
+    {
+      "search_halfwidth_deg": 0.02,
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "height_m": 7354.8857421875
+    },
+    {
+      "search_halfwidth_deg": 0.04,
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "height_m": 7354.8857421875
+    },
+    {
+      "search_halfwidth_deg": 0.06,
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "height_m": 7354.8857421875
+    },
+    {
+      "search_halfwidth_deg": 0.1,
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "height_m": 7354.8857421875
+    }
+  ],
+  "skadi_local_max": {
+    "lon": 95.06527777777778,
+    "lat": 29.63888888888889,
+    "height_m": 7337
+  },
+  "named_points": [
+    {
+      "name": "geonames",
+      "lon": 95.05483,
+      "lat": 29.63144,
+      "glo30_bilinear_m": 6243.126154796822,
+      "skadi_nearest_m": 6207,
+      "skadi_sample_lon": 95.05472222222222,
+      "skadi_sample_lat": 29.63138888888889
+    },
+    {
+      "name": "wikipedia",
+      "lon": 95.05583,
+      "lat": 29.62917,
+      "glo30_bilinear_m": 6252.042373600991,
+      "skadi_nearest_m": 6207,
+      "skadi_sample_lon": 95.05583333333334,
+      "skadi_sample_lat": 29.629166666666666
+    },
+    {
+      "name": "native_surface_max",
+      "lon": 95.06527777777777,
+      "lat": 29.639166666666668,
+      "glo30_bilinear_m": 7354.885742186501,
+      "skadi_nearest_m": 7327,
+      "skadi_sample_lon": 95.06527777777778,
+      "skadi_sample_lat": 29.639166666666668
+    }
+  ],
+  "nominal_height_m": 7782
+}

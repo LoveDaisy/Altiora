@@ -1,0 +1,1150 @@
+{
+  "common_targets": [
+    {
+      "station": "max_line",
+      "target": "near_A10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 153.6999999996557,
+        "azimuth_deg": 284.1673400429339,
+        "target_angle_deg": 14.667962293567241,
+        "visible": true,
+        "min_clearance_m": 4.420977551281175e-06,
+        "control_distance_m": 153.69998999965568,
+        "control_lon": 95.40222222627067,
+        "control_lat": 29.61849865309811,
+        "terminal_min_clearance_m": 4.420977551281175e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 13.501333631764773,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 153.95128624378762,
+        "azimuth_deg": 284.09841804824407,
+        "target_angle_deg": 14.645054609527609,
+        "visible": true,
+        "min_clearance_m": 4.4149158793032534e-06,
+        "control_distance_m": 153.95127624378762,
+        "control_lon": 95.40222222627048,
+        "control_lat": 29.61849865309815,
+        "terminal_min_clearance_m": 4.4149158793032534e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 13.608723512220656,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": true,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "far_B10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 25478.03169394268,
+        "azimuth_deg": 284.15341739785356,
+        "target_angle_deg": 10.413113691718747,
+        "visible": false,
+        "min_clearance_m": -11.56408503377609,
+        "control_distance_m": 154.0,
+        "control_lon": 95.4022191223778,
+        "control_lat": 29.618498987110634,
+        "terminal_min_clearance_m": -0.00012524665585150985,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -11.56408503377609,
+        "first_negative_sample_m": 132.0
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 25519.80770037413,
+        "azimuth_deg": 284.0848759507876,
+        "target_angle_deg": 10.396273989643625,
+        "visible": false,
+        "min_clearance_m": -11.571813592054923,
+        "control_distance_m": 154.0,
+        "control_lon": 95.40222164685841,
+        "control_lat": 29.618498441674834,
+        "terminal_min_clearance_m": -0.0001252687958130947,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -11.571813592054923,
+        "first_negative_sample_m": 132.5
+      },
+      "endpoint_sensitive": true,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "proxy_endpoint",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 32800.00000000037,
+        "azimuth_deg": 274.1673400428938,
+        "target_angle_deg": 10.197628286223088,
+        "visible": true,
+        "min_clearance_m": 1.1410143499904545e-06,
+        "control_distance_m": 32799.99999000037,
+        "control_lon": 95.065277777881,
+        "control_lat": 29.63916666666039,
+        "terminal_min_clearance_m": 1.1410143499904545e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 7.861557017611199,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 32862.75209504632,
+        "azimuth_deg": 274.14671952566823,
+        "target_angle_deg": 10.178312553497035,
+        "visible": true,
+        "min_clearance_m": 1.1396849381672776e-06,
+        "control_distance_m": 32862.75208504632,
+        "control_lon": 95.0652777778808,
+        "control_lat": 29.639166666660405,
+        "terminal_min_clearance_m": 1.1396849381672776e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 7.867475624063207,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "near_front_A10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 150.73079271591237,
+        "azimuth_deg": 284.16734004276077,
+        "target_angle_deg": 14.167962293690458,
+        "visible": true,
+        "min_clearance_m": 4.5274020775914305e-06,
+        "control_distance_m": 150.73078271591237,
+        "control_lon": 95.40225200834229,
+        "control_lat": 29.618492117830183,
+        "terminal_min_clearance_m": 4.5274020775914305e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.066888639648633,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 150.9772244867328,
+        "azimuth_deg": 284.0984180107846,
+        "target_angle_deg": 14.145769612209444,
+        "visible": true,
+        "min_clearance_m": 4.5194553161805525e-06,
+        "control_distance_m": 150.9772144867328,
+        "control_lon": 95.40225200834212,
+        "control_lat": 29.61849211783022,
+        "terminal_min_clearance_m": 4.5194553161805525e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.173294097917168,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "far_front_B10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 25345.2955802476,
+        "azimuth_deg": 284.15268984411284,
+        "target_angle_deg": 10.363312587303248,
+        "visible": false,
+        "min_clearance_m": -11.700329017683892,
+        "control_distance_m": 154.0,
+        "control_lon": 95.40221911743163,
+        "control_lat": 29.618498970057967,
+        "terminal_min_clearance_m": 3.2711141376498325e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -11.700329017683892,
+        "first_negative_sample_m": 132.0
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 25386.854153538952,
+        "azimuth_deg": 284.08414997747605,
+        "target_angle_deg": 10.34654972515954,
+        "visible": false,
+        "min_clearance_m": -11.707838622912547,
+        "control_distance_m": 154.0,
+        "control_lon": 95.40222164195589,
+        "control_lat": 29.618498424600503,
+        "terminal_min_clearance_m": 3.264024131047559e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -11.707838622912547,
+        "first_negative_sample_m": 132.0
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_line_slope5",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 148.13905288236006,
+        "azimuth_deg": 279.16734004309126,
+        "target_angle_deg": 10.85394579622839,
+        "visible": true,
+        "min_clearance_m": 4.687084222278791e-06,
+        "control_distance_m": 148.13904288236006,
+        "control_lon": 95.40225096955099,
+        "control_lat": 29.61837259105851,
+        "terminal_min_clearance_m": 4.687084222278791e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.538371230915509,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 148.4071522322915,
+        "azimuth_deg": 279.1216688492907,
+        "target_angle_deg": 10.834805543910177,
+        "visible": true,
+        "min_clearance_m": 4.678139393545555e-06,
+        "control_distance_m": 148.4071422322915,
+        "control_lon": 95.40225096955079,
+        "control_lat": 29.618372591058534,
+        "terminal_min_clearance_m": 4.678139393545555e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.658033110982494,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_stencil_slope5",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 17351.51806965745,
+        "azimuth_deg": 279.0713603492752,
+        "target_angle_deg": 9.747470726458273,
+        "visible": false,
+        "min_clearance_m": -4.076882745714498,
+        "control_distance_m": 151.0,
+        "control_lon": 95.40222133648857,
+        "control_lat": 29.61837444377876,
+        "terminal_min_clearance_m": 3.1583607715285877e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -4.076882745714498,
+        "first_negative_sample_m": 143.0
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 17382.998435666654,
+        "azimuth_deg": 279.02637143565266,
+        "target_angle_deg": 9.730030594096014,
+        "visible": false,
+        "min_clearance_m": -4.070004901630207,
+        "control_distance_m": 151.5,
+        "control_lon": 95.40221902961302,
+        "control_lat": 29.618374769261038,
+        "terminal_min_clearance_m": 3.1503045176890566e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -4.070004901630207,
+        "first_negative_sample_m": 143.0
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_line_slope10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 150.73079271591237,
+        "azimuth_deg": 284.16734004276077,
+        "target_angle_deg": 14.167962293690458,
+        "visible": true,
+        "min_clearance_m": 4.5274020775914305e-06,
+        "control_distance_m": 150.73078271591237,
+        "control_lon": 95.40225200834229,
+        "control_lat": 29.618492117830183,
+        "terminal_min_clearance_m": 4.5274020775914305e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.066888639648633,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 150.9772244867328,
+        "azimuth_deg": 284.0984180107846,
+        "target_angle_deg": 14.145769612209444,
+        "visible": true,
+        "min_clearance_m": 4.5194553161805525e-06,
+        "control_distance_m": 150.9772144867328,
+        "control_lon": 95.40225200834212,
+        "control_lat": 29.61849211783022,
+        "terminal_min_clearance_m": 4.5194553161805525e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.173294097917168,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_stencil_slope10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 15146.658399007682,
+        "azimuth_deg": 284.0586596566799,
+        "target_angle_deg": 9.950665578881383,
+        "visible": false,
+        "min_clearance_m": -12.666665251060039,
+        "control_distance_m": 154.0,
+        "control_lon": 95.40221848027733,
+        "control_lat": 29.618496765686178,
+        "terminal_min_clearance_m": 3.4194322525022337e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -12.666665251060039,
+        "first_negative_sample_m": 130.5
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 15171.528075847376,
+        "azimuth_deg": 283.99041190111035,
+        "target_angle_deg": 9.934581207599177,
+        "visible": false,
+        "min_clearance_m": -12.672050977975886,
+        "control_distance_m": 154.0,
+        "control_lon": 95.40222101102178,
+        "control_lat": 29.618496219497345,
+        "terminal_min_clearance_m": 3.4153690875391065e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -12.672050977975886,
+        "first_negative_sample_m": 130.5
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_line_slope15",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 153.91363472137203,
+        "azimuth_deg": 289.1673400430041,
+        "target_angle_deg": 17.140864076165194,
+        "visible": true,
+        "min_clearance_m": 3.5999228434654785e-06,
+        "control_distance_m": 153.91362472137203,
+        "control_lon": 95.40225992130371,
+        "control_lat": 29.618614804298208,
+        "terminal_min_clearance_m": 3.5999228434654785e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 13.59344332548446,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 154.1279220276193,
+        "azimuth_deg": 289.0772475207733,
+        "target_angle_deg": 17.11843083870366,
+        "visible": true,
+        "min_clearance_m": 3.5972271508976775e-06,
+        "control_distance_m": 154.1279120276193,
+        "control_lon": 95.40225992130357,
+        "control_lat": 29.618614804298247,
+        "terminal_min_clearance_m": 3.5972271508976775e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 13.426328216214582,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_stencil_slope15",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 11190.655219183127,
+        "azimuth_deg": 289.0048068777875,
+        "target_angle_deg": 11.468026659829027,
+        "visible": false,
+        "min_clearance_m": -17.22970617289202,
+        "control_distance_m": 158.0,
+        "control_lon": 95.40221847525676,
+        "control_lat": 29.61862306054284,
+        "terminal_min_clearance_m": 9.354346444410309e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -17.22970617289202,
+        "first_negative_sample_m": 126.5
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 11206.362156145067,
+        "azimuth_deg": 288.9154983176504,
+        "target_angle_deg": 11.452319225967749,
+        "visible": false,
+        "min_clearance_m": -17.251694540958226,
+        "control_distance_m": 158.0,
+        "control_lon": 95.40222063881531,
+        "control_lat": 29.618622416320598,
+        "terminal_min_clearance_m": 9.344430828331219e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -17.251694540958226,
+        "first_negative_sample_m": 127.0
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_line_slope20",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 158.81546552873627,
+        "azimuth_deg": 294.1673400433168,
+        "target_angle_deg": 18.84989313619076,
+        "visible": true,
+        "min_clearance_m": 3.19085548400876e-06,
+        "control_distance_m": 158.81545552873627,
+        "control_lon": 95.40226494039794,
+        "control_lat": 29.61874507391964,
+        "terminal_min_clearance_m": 3.19085548400876e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.869041133041748,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 158.98843778034484,
+        "azimuth_deg": 294.0587983446558,
+        "target_angle_deg": 18.830834774268745,
+        "visible": true,
+        "min_clearance_m": 3.1871474430978935e-06,
+        "control_distance_m": 158.98842778034484,
+        "control_lon": 95.40226494039784,
+        "control_lat": 29.61874507391968,
+        "terminal_min_clearance_m": 3.1871474430978935e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.936160377590637,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_line",
+      "target": "max_stencil_slope20",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 8405.046319757426,
+        "azimuth_deg": 293.95071149378066,
+        "target_angle_deg": 11.679207952362619,
+        "visible": false,
+        "min_clearance_m": -22.43783476786507,
+        "control_distance_m": 192.0,
+        "control_lon": 95.40194867285338,
+        "control_lat": 29.618861289060153,
+        "terminal_min_clearance_m": 5.9297989123874835e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -22.43783476786507,
+        "first_negative_sample_m": 121.0
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 8414.339586015956,
+        "azimuth_deg": 293.84300256873576,
+        "target_angle_deg": 11.666628712812498,
+        "visible": false,
+        "min_clearance_m": -22.448074633021225,
+        "control_distance_m": 192.5,
+        "control_lon": 95.40194595303063,
+        "control_lat": 29.618862342517172,
+        "terminal_min_clearance_m": 5.923704491026039e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": -22.448074633021225,
+        "first_negative_sample_m": 121.5
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "near_A10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 224.03225745776362,
+        "azimuth_deg": 300.2095901490934,
+        "target_angle_deg": 6.366494981668683,
+        "visible": true,
+        "min_clearance_m": 7.420880116287814e-06,
+        "control_distance_m": 224.03224745776362,
+        "control_lon": 95.40222222625977,
+        "control_lat": 29.618498653074862,
+        "terminal_min_clearance_m": 7.420880116287814e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.172715396009547,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 224.17907038633498,
+        "azimuth_deg": 300.08317620627093,
+        "target_angle_deg": 6.362360084739058,
+        "visible": true,
+        "min_clearance_m": 7.41582456875105e-06,
+        "control_distance_m": 224.17906038633498,
+        "control_lon": 95.4022222262597,
+        "control_lat": 29.618498653074898,
+        "terminal_min_clearance_m": 7.41582456875105e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.2663830309109,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": true,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "far_B10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 25539.699999999822,
+        "azimuth_deg": 284.2925663097883,
+        "target_angle_deg": 10.354942920601616,
+        "visible": false,
+        "min_clearance_m": -0.00012348071533401734,
+        "control_distance_m": 25539.696570041793,
+        "control_lon": 95.14805555555556,
+        "control_lat": 29.673941633813264,
+        "terminal_min_clearance_m": -0.00012348071533401734,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 4.79243121094031,
+        "first_negative_sample_m": 25539.69551907985
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 25581.42777465462,
+        "azimuth_deg": 284.2234039087214,
+        "target_angle_deg": 10.338251325938746,
+        "visible": false,
+        "min_clearance_m": -0.00012350325007151128,
+        "control_distance_m": 25581.424339081044,
+        "control_lon": 95.14805555555554,
+        "control_lat": 29.673941633813435,
+        "terminal_min_clearance_m": -0.00012350325007151128,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 4.742318143128855,
+        "first_negative_sample_m": 25581.42329373465
+      },
+      "endpoint_sensitive": true,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "proxy_endpoint",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 32850.000000001106,
+        "azimuth_deg": 274.2925663097881,
+        "target_angle_deg": 10.156281717384163,
+        "visible": true,
+        "min_clearance_m": 1.1879470023938497e-06,
+        "control_distance_m": 32849.9999900011,
+        "control_lon": 95.06527777788097,
+        "control_lat": 29.639166666660202,
+        "terminal_min_clearance_m": 1.1879470023938497e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 9.11871814477098,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 32912.794802044526,
+        "azimuth_deg": 274.27131834081274,
+        "target_angle_deg": 10.137055630018486,
+        "visible": true,
+        "min_clearance_m": 1.187809223111029e-06,
+        "control_distance_m": 32912.79479204452,
+        "control_lon": 95.06527777788077,
+        "control_lat": 29.639166666660206,
+        "terminal_min_clearance_m": 1.187809223111029e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.2803088375119,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "near_front_A10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 221.18019520178973,
+        "azimuth_deg": 300.42214218510696,
+        "target_angle_deg": 5.889840288763425,
+        "visible": true,
+        "min_clearance_m": 7.523039424093564e-06,
+        "control_distance_m": 221.18018520178973,
+        "control_lon": 95.40225200833119,
+        "control_lat": 29.618492117806657,
+        "terminal_min_clearance_m": 7.523039424093564e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.014428777691123,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 221.32151280561192,
+        "azimuth_deg": 300.2951971984017,
+        "target_angle_deg": 5.886106134917001,
+        "visible": true,
+        "min_clearance_m": 7.518193682554526e-06,
+        "control_distance_m": 221.3215028056119,
+        "control_lon": 95.40225200833112,
+        "control_lat": 29.61849211780668,
+        "terminal_min_clearance_m": 7.518193682554526e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.001934964436785,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "far_front_B10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 25406.963494088035,
+        "azimuth_deg": 284.2925663097898,
+        "target_angle_deg": 10.304942920603743,
+        "visible": true,
+        "min_clearance_m": 3.2864530883706615e-06,
+        "control_distance_m": 25406.963484088035,
+        "control_lon": 95.14938764354011,
+        "control_lat": 29.67364949446576,
+        "terminal_min_clearance_m": 3.2864530883706615e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.91645773746702,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 25448.473836664998,
+        "azimuth_deg": 284.2234022400199,
+        "target_angle_deg": 10.288328564655055,
+        "visible": true,
+        "min_clearance_m": 3.2774980110993405e-06,
+        "control_distance_m": 25448.473826665,
+        "control_lon": 95.14938764353992,
+        "control_lat": 29.673649494465792,
+        "terminal_min_clearance_m": 3.2774980110993405e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.676722634607085,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_line_slope5",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 214.84559894713152,
+        "azimuth_deg": 297.35065110127044,
+        "target_angle_deg": 3.507772082026827,
+        "visible": true,
+        "min_clearance_m": 7.762862114041205e-06,
+        "control_distance_m": 214.84558894713152,
+        "control_lon": 95.40225096954075,
+        "control_lat": 29.61837259103152,
+        "terminal_min_clearance_m": 7.762862114041205e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 21.685241473827595,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 215.03224625596212,
+        "azimuth_deg": 297.23204073854663,
+        "target_angle_deg": 3.504734770311946,
+        "visible": true,
+        "min_clearance_m": 7.75518213577047e-06,
+        "control_distance_m": 215.03223625596212,
+        "control_lon": 95.40225096954066,
+        "control_lat": 29.618372591031555,
+        "terminal_min_clearance_m": 7.75518213577047e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 21.668237408304858,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_stencil_slope5",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 17407.513215116174,
+        "azimuth_deg": 279.2925663097899,
+        "target_angle_deg": 9.667534704017639,
+        "visible": true,
+        "min_clearance_m": 3.181013842512342e-06,
+        "control_distance_m": 17407.513205116175,
+        "control_lon": 95.22646634126987,
+        "control_lat": 29.642645359496445,
+        "terminal_min_clearance_m": 3.181013842512342e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.71258878278016,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 17438.988188557516,
+        "azimuth_deg": 279.24651305246164,
+        "target_angle_deg": 9.65028903714567,
+        "visible": true,
+        "min_clearance_m": 3.1729621970337106e-06,
+        "control_distance_m": 17438.988178557516,
+        "control_lon": 95.22646634126967,
+        "control_lat": 29.64264535949647,
+        "terminal_min_clearance_m": 3.1729621970337106e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 10.874130721191872,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_line_slope10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 221.18019520178973,
+        "azimuth_deg": 300.42214218510696,
+        "target_angle_deg": 5.889840288763425,
+        "visible": true,
+        "min_clearance_m": 7.523039424093564e-06,
+        "control_distance_m": 221.18018520178973,
+        "control_lon": 95.40225200833119,
+        "control_lat": 29.618492117806657,
+        "terminal_min_clearance_m": 7.523039424093564e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.014428777691123,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 221.32151280561192,
+        "azimuth_deg": 300.2951971984017,
+        "target_angle_deg": 5.886106134917001,
+        "visible": true,
+        "min_clearance_m": 7.518193682554526e-06,
+        "control_distance_m": 221.3215028056119,
+        "control_lon": 95.40225200833112,
+        "control_lat": 29.61849211780668,
+        "terminal_min_clearance_m": 7.518193682554526e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.001934964436785,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_stencil_slope10",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 15208.27562208299,
+        "azimuth_deg": 284.29256630978784,
+        "target_angle_deg": 9.854942920599443,
+        "visible": true,
+        "min_clearance_m": 3.44618846155173e-06,
+        "control_distance_m": 15208.27561208299,
+        "control_lon": 95.25171687942392,
+        "control_lat": 29.65116283984664,
+        "terminal_min_clearance_m": 3.44618846155173e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 13.057491318931348,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 15233.097299881549,
+        "azimuth_deg": 284.2232740568984,
+        "target_angle_deg": 9.839100659817285,
+        "visible": true,
+        "min_clearance_m": 3.4413054345020174e-06,
+        "control_distance_m": 15233.097289881549,
+        "control_lon": 95.25171687942377,
+        "control_lat": 29.65116283984668,
+        "terminal_min_clearance_m": 3.4413054345020174e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 12.908704565777553,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_line_slope15",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 227.75270199851695,
+        "azimuth_deg": 303.48049600189177,
+        "target_angle_deg": 8.056126382845738,
+        "visible": true,
+        "min_clearance_m": 5.93896394377828e-06,
+        "control_distance_m": 227.75269199851695,
+        "control_lon": 95.40225992129228,
+        "control_lat": 29.61861480427812,
+        "terminal_min_clearance_m": 5.93896394377828e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 21.981922174241085,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 227.8428756031841,
+        "azimuth_deg": 303.34669508490066,
+        "target_angle_deg": 8.052980140931696,
+        "visible": true,
+        "min_clearance_m": 5.939462338442894e-06,
+        "control_distance_m": 227.8428656031841,
+        "control_lon": 95.40225992129226,
+        "control_lat": 29.61861480427814,
+        "terminal_min_clearance_m": 5.939462338442894e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 22.04449041813494,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_stencil_slope15",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 11257.406600664232,
+        "azimuth_deg": 289.29256630978784,
+        "target_angle_deg": 11.326749103753954,
+        "visible": true,
+        "min_clearance_m": 9.416518592060487e-06,
+        "control_distance_m": 11257.406590664232,
+        "control_lon": 95.29427253288574,
+        "control_lat": 29.6508885101447,
+        "terminal_min_clearance_m": 9.416518592060487e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 26.099643677216488,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 11273.029782134241,
+        "azimuth_deg": 289.2021106506918,
+        "target_angle_deg": 11.311397799989484,
+        "visible": true,
+        "min_clearance_m": 9.404497727504565e-06,
+        "control_distance_m": 11273.029772134241,
+        "control_lon": 95.2942725328856,
+        "control_lat": 29.650888510144735,
+        "terminal_min_clearance_m": 9.404497727504565e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 25.83126461244308,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_line_slope20",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 235.66251152252588,
+        "azimuth_deg": 306.4843902704131,
+        "target_angle_deg": 9.393286100094768,
+        "visible": true,
+        "min_clearance_m": 5.479840424283609e-06,
+        "control_distance_m": 235.66250152252587,
+        "control_lon": 95.40226494038674,
+        "control_lat": 29.618745073902982,
+        "terminal_min_clearance_m": 5.479840424283609e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 18.105250166969103,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 235.69696062678364,
+        "azimuth_deg": 306.34533376188426,
+        "target_angle_deg": 9.391937812957853,
+        "visible": true,
+        "min_clearance_m": 5.478203266747566e-06,
+        "control_distance_m": 235.69695062678363,
+        "control_lon": 95.40226494038673,
+        "control_lat": 29.61874507390299,
+        "terminal_min_clearance_m": 5.478203266747566e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 18.129414608451107,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    },
+    {
+      "station": "max_stencil",
+      "target": "max_stencil_slope20",
+      "sphere": {
+        "geometry": "sphere-ECEF",
+        "distance_m": 8476.429214907963,
+        "azimuth_deg": 294.29256630979324,
+        "target_angle_deg": 11.484092317316307,
+        "visible": true,
+        "min_clearance_m": 5.9687405684875444e-06,
+        "control_distance_m": 8476.429204907963,
+        "control_lon": 95.32427722162468,
+        "control_lat": 29.64882177375455,
+        "terminal_min_clearance_m": 5.9687405684875444e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.606682652184096,
+        "first_negative_sample_m": null
+      },
+      "WGS84": {
+        "geometry": "WGS84",
+        "distance_m": 8485.610221809457,
+        "azimuth_deg": 294.1836993924435,
+        "target_angle_deg": 11.471963051775651,
+        "visible": true,
+        "min_clearance_m": 5.963990031737685e-06,
+        "control_distance_m": 8485.610211809457,
+        "control_lon": 95.32427722162457,
+        "control_lat": 29.64882177375458,
+        "terminal_min_clearance_m": 5.963990031737685e-06,
+        "terminal_offsets_m": [
+          1e-05,
+          1.0
+        ],
+        "native_terminal_grid_crossings_included": true,
+        "interior30_clearance_m": 14.650527828784927,
+        "first_negative_sample_m": null
+      },
+      "endpoint_sensitive": false,
+      "classification_agreement": true
+    }
+  ],
+  "max_sphere_angle_error_deg": 6.774545369125917e-10,
+  "note": "Orthometric heights approximated as ellipsoid heights; no geoid correction, no second DEM. Terminal samples 1m to 10 micrometres before target plus native grid crossings; interior30 excludes 30m at both ends."
+}

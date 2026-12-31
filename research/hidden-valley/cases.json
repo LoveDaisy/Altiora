@@ -1,0 +1,48 @@
+{
+  "sourceSha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "camera": {
+    "pitchDegrees": 2,
+    "verticalFovDegrees": 38,
+    "nearMetres": 0.5,
+    "farMetres": 90000,
+    "width": 1294,
+    "height": 230
+  },
+  "cases": {
+    "hidden_raise": {
+      "centerAlong": 3952.296141497731,
+      "centerSide": 0,
+      "radiusAlong": 450,
+      "radiusSide": 450,
+      "amplitude": 250
+    },
+    "hidden_dig": {
+      "centerAlong": 3952.296141497731,
+      "centerSide": 0,
+      "radiusAlong": 450,
+      "radiusSide": 450,
+      "amplitude": -718
+    },
+    "raise_718": {
+      "centerAlong": 3952.296141497731,
+      "centerSide": 0,
+      "radiusAlong": 450,
+      "radiusSide": 450,
+      "amplitude": 718
+    },
+    "visible_raise": {
+      "centerAlong": 8000,
+      "centerSide": 0,
+      "radiusAlong": 450,
+      "radiusSide": 450,
+      "amplitude": 250
+    },
+    "visible_718": {
+      "centerAlong": 8000,
+      "centerSide": 0,
+      "radiusAlong": 450,
+      "radiusSide": 450,
+      "amplitude": 718
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "dataset": "Copernicus DEM 2021 release / AWS GLO-90",
+  "accessed_utc": "2026-12-27T06:11:37.513981+00:00",
+  "lon0": -133,
+  "lat0": 57.4,
+  "dx": 0.00125,
+  "dy": 0.0008333333333333334,
+  "width": 841,
+  "height": 781,
+  "encoding": "int16 little endian rounded metres, north to south; native PixelIsPoint centers; EGM2008",
+  "sources": [
+    {
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N57_00_W133_00_DEM/Copernicus_DSM_COG_30_N57_00_W133_00_DEM.tif",
+      "headers": {
+        "ETag": "\"6d8b8506a1cbdd1ccf4044cffbc51836\"",
+        "Last-Modified": "Mon, 09 May 2022 13:10:22 GMT",
+        "Content-Length": "3565754"
+      },
+      "source_bytes": 3565754,
+      "source_sha256": "cc362c027c3932c335799f416c1bff87fc22d21e8afab4d6d3713f196656c237",
+      "window": [
+        0,
+        720,
+        800,
+        480
+      ],
+      "tags": {
+        "33550": [
+          0.00125,
+          0.0008333333333333334,
+          0.0
+        ],
+        "33922": [
+          0.0,
+          0.0,
+          0.0,
+          -133.0,
+          58.0,
+          0.0
+        ],
+        "34735": [
+          1,
+          1,
+          0,
+          7,
+          1024,
+          0,
+          1,
+          2,
+          1025,
+          0,
+          1,
+          2,
+          2048,
+          0,
+          1,
+          4326,
+          2049,
+          34737,
+          7,
+          0,
+          2054,
+          0,
+          1,
+          9102,
+          2057,
+          34736,
+          1,
+          1,
+          2059,
+          34736,
+          1,
+          0
+        ]
+      },
+      "float32_window_sha256": "c7359e5ea3f5c4f9fb5268f7ebddf0b779abdafd604a8835fc43406fd7dd9b26"
+    },
+    {
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N57_00_W132_00_DEM/Copernicus_DSM_COG_30_N57_00_W132_00_DEM.tif",
+      "headers": {
+        "ETag": "\"ab52af84405642125430b2823899586e\"",
+        "Last-Modified": "Mon, 09 May 2022 13:10:22 GMT",
+        "Content-Length": "3708426"
+      },
+      "source_bytes": 3708426,
+      "source_sha256": "8a2e4b106eab16aa9d84239e6a13703200a0b97696d272d009dc99806afb40f7",
+      "window": [
+        0,
+        720,
+        41,
+        480
+      ],
+      "tags": {
+        "33550": [
+          0.00125,
+          0.0008333333333333334,
+          0.0
+        ],
+        "33922": [
+          0.0,
+          0.0,
+          0.0,
+          -132.0,
+          58.0,
+          0.0
+        ],
+        "34735": [
+          1,
+          1,
+          0,
+          7,
+          1024,
+          0,
+          1,
+          2,
+          1025,
+          0,
+          1,
+          2,
+          2048,
+          0,
+          1,
+          4326,
+          2049,
+          34737,
+          7,
+          0,
+          2054,
+          0,
+          1,
+          9102,
+          2057,
+          34736,
+          1,
+          1,
+          2059,
+          34736,
+          1,
+          0
+        ]
+      },
+      "float32_window_sha256": "1104807dd1efe6ac6ad65f3bf0ece7b57f092f430e1724b6e32c20797e9d3c37"
+    },
+    {
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N56_00_W133_00_DEM/Copernicus_DSM_COG_30_N56_00_W133_00_DEM.tif",
+      "headers": {
+        "ETag": "\"40236180b030d42c606ad33a715da474\"",
+        "Last-Modified": "Mon, 09 May 2022 13:09:43 GMT",
+        "Content-Length": "3021670"
+      },
+      "source_bytes": 3021670,
+      "source_sha256": "6f5eb0a03de68e8a8b9d4ac4d9c72986d77c53e6c01c6fc66ad63da5f7140bfe",
+      "window": [
+        0,
+        0,
+        800,
+        301
+      ],
+      "tags": {
+        "33550": [
+          0.00125,
+          0.0008333333333333334,
+          0.0
+        ],
+        "33922": [
+          0.0,
+          0.0,
+          0.0,
+          -133.0,
+          57.0,
+          0.0
+        ],
+        "34735": [
+          1,
+          1,
+          0,
+          7,
+          1024,
+          0,
+          1,
+          2,
+          1025,
+          0,
+          1,
+          2,
+          2048,
+          0,
+          1,
+          4326,
+          2049,
+          34737,
+          7,
+          0,
+          2054,
+          0,
+          1,
+          9102,
+          2057,
+          34736,
+          1,
+          1,
+          2059,
+          34736,
+          1,
+          0
+        ]
+      },
+      "float32_window_sha256": "96a290c9d0e93e35b7b376bfb39203dfd03aa6862a746ae83574bc49d67b496a"
+    },
+    {
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N56_00_W132_00_DEM/Copernicus_DSM_COG_30_N56_00_W132_00_DEM.tif",
+      "headers": {
+        "ETag": "\"0d5095e65297965d0ae4eeb0e58d02fb\"",
+        "Last-Modified": "Mon, 09 May 2022 13:09:42 GMT",
+        "Content-Length": "3769633"
+      },
+      "source_bytes": 3769633,
+      "source_sha256": "b8f165aff839a1792699dce49d7044b95c6dc375556bbfa51e779114590ef428",
+      "window": [
+        0,
+        0,
+        41,
+        301
+      ],
+      "tags": {
+        "33550": [
+          0.00125,
+          0.0008333333333333334,
+          0.0
+        ],
+        "33922": [
+          0.0,
+          0.0,
+          0.0,
+          -132.0,
+          57.0,
+          0.0
+        ],
+        "34735": [
+          1,
+          1,
+          0,
+          7,
+          1024,
+          0,
+          1,
+          2,
+          1025,
+          0,
+          1,
+          2,
+          2048,
+          0,
+          1,
+          4326,
+          2049,
+          34737,
+          7,
+          0,
+          2054,
+          0,
+          1,
+          9102,
+          2057,
+          34736,
+          1,
+          1,
+          2059,
+          34736,
+          1,
+          0
+        ]
+      },
+      "float32_window_sha256": "d3445739e6e11ea6af48a3c2b7f7090276768407d6a8f0f4737c6f72caf2b641"
+    }
+  ],
+  "grid_sha256": "96b07438d54e620caacc9b6ce3a775bb72c1ed57fb897a65c194ec7f48f7e2d7"
+}

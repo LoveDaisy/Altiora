@@ -1,0 +1,248 @@
+{
+  "Copernicus_DSM_COG_10_N29_00_E101_00_DEM": {
+    "DEM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E101_00_DEM/Copernicus_DSM_COG_10_N29_00_E101_00_DEM.tif",
+      "sha256": "5d73b9cfa449a52af97d18a103e1f8af0427c9e73bd79f8b1dced9e8f796355e",
+      "bytes": 40498811,
+      "download_headers": {},
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          100.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "FLM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E101_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E101_00_FLM.tif",
+      "sha256": "64e887a4625d2675035789fc5302f14f4c419e462459e8e77c52fd0b676cdc8f",
+      "bytes": 1312187,
+      "download_headers": {
+        "ETag": "\"8c62bca1efcbf5e5fcccc59bd246e943\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:58 GMT",
+        "Content-Length": "1312187"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          100.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "EDM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E101_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E101_00_EDM.tif",
+      "sha256": "229a82eabb30972c8316130228c9efe6ed7103c7132f9ec3b21a9a59a2771df9",
+      "bytes": 1103523,
+      "download_headers": {
+        "ETag": "\"ec82b62332b62df5c1e3ac3d14cbea6b\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:58 GMT",
+        "Content-Length": "1103523"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          100.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    }
+  },
+  "Copernicus_DSM_COG_10_N29_00_E102_00_DEM": {
+    "DEM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E102_00_DEM/Copernicus_DSM_COG_10_N29_00_E102_00_DEM.tif",
+      "sha256": "2900561cdc013f9b74cf73ef8f9f2abec65c714b51af331a9838eec761c92094",
+      "bytes": 43080749,
+      "download_headers": {},
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          101.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "FLM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E102_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E102_00_FLM.tif",
+      "sha256": "9b04fa52eec979c04d26ad9f71240f85335e47f297f4e5ea89a20533c45a763f",
+      "bytes": 1947390,
+      "download_headers": {
+        "ETag": "\"d9ccc84b4d5825aea4a7bdd6af1e5f3b\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:58 GMT",
+        "Content-Length": "1947390"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          101.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "EDM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E102_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N29_00_E102_00_EDM.tif",
+      "sha256": "8ae302b0230c383faea375a27cae672b35c089c934ca0977c15a27b17f20c41d",
+      "bytes": 1656575,
+      "download_headers": {
+        "ETag": "\"cd8fc27f4e7d6efcccfab485199d8322\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:58 GMT",
+        "Content-Length": "1656575"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          101.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          30.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    }
+  },
+  "Copernicus_DSM_COG_10_N28_00_E098_00_DEM": {
+    "DEM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E098_00_DEM/Copernicus_DSM_COG_10_N28_00_E098_00_DEM.tif",
+      "sha256": "2e2a8b877dbf30aae1c345b4c00f23bec4518bae77890bfc9310ad5214b357ae",
+      "bytes": 41294776,
+      "download_headers": {},
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          97.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "FLM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E098_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N28_00_E098_00_FLM.tif",
+      "sha256": "2328ac0101ba11be34486996927336ecba5e2ceee9e06a59732e814cb6cbbc60",
+      "bytes": 2051253,
+      "download_headers": {
+        "ETag": "\"200445e25afac52b49685126fbfb9d59\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:17 GMT",
+        "Content-Length": "2051253"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          97.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    },
+    "EDM": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E098_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N28_00_E098_00_EDM.tif",
+      "sha256": "924a49dae49c8e901cccb710657fe6f4491d8d72540312ec778fa8763f84e9ba",
+      "bytes": 1647731,
+      "download_headers": {
+        "ETag": "\"f8baff5a6c702285a1f00f7c3d97b912\"",
+        "Last-Modified": "Mon, 09 May 2022 14:13:17 GMT",
+        "Content-Length": "1647731"
+      },
+      "geometry": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          97.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "tags": {
+          "AREA_OR_POINT": "Point"
+        }
+      }
+    }
+  }
+}
