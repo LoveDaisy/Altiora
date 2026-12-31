@@ -1,0 +1,2 @@
+# Normalize generated CSV text in git; Python csv outputs may use CRLF.
+*.csv text eol=lf

@@ -1,0 +1,2311 @@
+{
+  "max_line": {
+    "distance_m": 32299.999999999593,
+    "bearing_deg": 89.74999999999972,
+    "visible": true,
+    "min_clearance_m": 2.859803090250394,
+    "bottleneck_from_peak_m": 32299.0,
+    "central_clearance_m": 2.9441733013648017,
+    "ground_m": 1147.7127668201451,
+    "drop_m": 6634.287233179855,
+    "lon": 95.39000634279199,
+    "lat": 29.630018657089852,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.550897531862419,
+        "bottleneck_from_peak_m": 13694.0,
+        "central_clearance_m": 2.550897531862419,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 32300.05832549314,
+        "bearing_deg": 89.69678402445206,
+        "visible": true,
+        "min_clearance_m": 1.047580797371377,
+        "bottleneck_from_peak_m": 32300.0,
+        "central_clearance_m": 4.879466646555417,
+        "ground_m": 1157.2054685006128,
+        "drop_m": 6624.794531499387,
+        "lon": 95.39000634279199,
+        "lat": 29.63028845319897
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 32321.25151205348,
+        "bearing_deg": 89.71245094629144,
+        "visible": true,
+        "min_clearance_m": 2.0232596958880413,
+        "bottleneck_from_peak_m": 32320.0,
+        "central_clearance_m": 10.94771160049232,
+        "ground_m": 1167.5090408508127,
+        "drop_m": 6614.490959149187,
+        "lon": 95.39022581715197,
+        "lat": 29.6302094315675
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 32329.999967184183,
+        "bearing_deg": 89.75007867574934,
+        "visible": true,
+        "min_clearance_m": 3.305378474111205,
+        "bottleneck_from_peak_m": 32328.0,
+        "central_clearance_m": 14.243042685066312,
+        "ground_m": 1169.1839816658144,
+        "drop_m": 6612.816018334186,
+        "lon": 95.39031672582065,
+        "lat": 29.63001865672856
+      },
+      {
+        "offset_bearing_deg": 135,
+        "distance_m": 32321.188770991157,
+        "bearing_deg": 89.78766042126479,
+        "visible": true,
+        "min_clearance_m": 2.2497761244909915,
+        "bottleneck_from_peak_m": 32320.0,
+        "central_clearance_m": 9.695015226900935,
+        "ground_m": 1155.9208687850123,
+        "drop_m": 6626.079131214988,
+        "lon": 95.3902258163207,
+        "lat": 29.62982788225091
+      },
+      {
+        "offset_bearing_deg": 180,
+        "distance_m": 32299.96953797738,
+        "bearing_deg": 89.80321612182858,
+        "visible": false,
+        "min_clearance_m": -0.7693320723588865,
+        "bottleneck_from_peak_m": 13694.0,
+        "central_clearance_m": -0.7693320723588865,
+        "ground_m": 1133.7810692477021,
+        "drop_m": 6648.218930752298,
+        "lon": 95.39000634279199,
+        "lat": 29.629748860980737
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 3.576739231093503,
+        "bottleneck_from_peak_m": 13700.0,
+        "central_clearance_m": 3.576739231093503,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 3.4368783157563665,
+        "bottleneck_from_peak_m": 13690.0,
+        "central_clearance_m": 3.4368783157563665,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 3.0758637190893783,
+        "bottleneck_from_peak_m": 13695.0,
+        "central_clearance_m": 3.0758637190893783,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.975556018223654,
+        "bottleneck_from_peak_m": 13694.0,
+        "central_clearance_m": 2.975556018223654,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.859803090250394,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 2.9441733013648017,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.859803090250394,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 2.9441733013648017,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "k": 0.13,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.8597740888227845,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 5.767519213847003,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "k": 0.2,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.8597584361243453,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 7.287428776424337,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": false,
+        "min_clearance_m": -8.572108239764926,
+        "bottleneck_from_peak_m": 13693.0,
+        "central_clearance_m": -8.572108239764926,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6614.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.8604306104862944,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 14.460454842494528,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6654.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 32299.999999999593,
+        "bearing_deg": 89.74999999999972,
+        "visible": true,
+        "min_clearance_m": 2.859803090250394,
+        "bottleneck_from_peak_m": 32299.0,
+        "central_clearance_m": 2.9441733013648017,
+        "ground_m": 1147.7127668201451,
+        "drop_m": 6634.287233179855,
+        "lon": 95.39000634279199,
+        "lat": 29.630018657089852
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": false
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": false
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": false
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": false
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": false
+      }
+    ]
+  },
+  "max_stencil": {
+    "distance_m": 32350.00000000077,
+    "bearing_deg": 89.87500000000115,
+    "visible": true,
+    "min_clearance_m": 3.413990098175708,
+    "bottleneck_from_peak_m": 32349.0,
+    "central_clearance_m": 28.327410380101263,
+    "ground_m": 1170.284129871163,
+    "drop_m": 6611.715870128837,
+    "lon": 95.39052392804264,
+    "lat": 29.62938461329086,
+    "stencil_pass": true,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.8249344385956796,
+        "bottleneck_from_peak_m": 32348.0,
+        "central_clearance_m": 28.030335223621098,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 32349.99272104253,
+        "bearing_deg": 89.82186612129658,
+        "visible": true,
+        "min_clearance_m": 3.661830896609825,
+        "bottleneck_from_peak_m": 32348.0,
+        "central_clearance_m": 24.4952509506488,
+        "ground_m": 1181.0617915094595,
+        "drop_m": 6600.938208490541,
+        "lon": 95.39052392804264,
+        "lat": 29.629654409399976
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 32371.205175504165,
+        "bearing_deg": 89.83742677708219,
+        "visible": true,
+        "min_clearance_m": 2.34458883169137,
+        "bottleneck_from_peak_m": 32370.0,
+        "central_clearance_m": 34.46496040012854,
+        "ground_m": 1198.5278594525048,
+        "drop_m": 6583.472140547496,
+        "lon": 95.39074340102123,
+        "lat": 29.629575387768515
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 32379.99999252469,
+        "bearing_deg": 89.87496250597273,
+        "visible": true,
+        "min_clearance_m": 3.2023234832660914,
+        "bottleneck_from_peak_m": 32378.0,
+        "central_clearance_m": 42.67334749772929,
+        "ground_m": 1198.826248570769,
+        "drop_m": 6583.173751429231,
+        "lon": 95.39083430911774,
+        "lat": 29.62938461292958
+      },
+      {
+        "offset_bearing_deg": 135,
+        "distance_m": 32371.235121904843,
+        "bearing_deg": 89.91252014923128,
+        "visible": true,
+        "min_clearance_m": 2.438145336872911,
+        "bottleneck_from_peak_m": 32370.0,
+        "central_clearance_m": 41.13866301164578,
+        "ground_m": 1179.6383957824728,
+        "drop_m": 6602.361604217527,
+        "lon": 95.39074340018996,
+        "lat": 29.629193838451926
+      },
+      {
+        "offset_bearing_deg": 180,
+        "distance_m": 32350.035099411034,
+        "bearing_deg": 89.92813380909843,
+        "visible": true,
+        "min_clearance_m": 1.046684107983981,
+        "bottleneck_from_peak_m": 32350.0,
+        "central_clearance_m": 30.287297872537216,
+        "ground_m": 1153.1148872081797,
+        "drop_m": 6628.885112791821,
+        "lon": 95.39052392804264,
+        "lat": 29.629114817181744
+      },
+      {
+        "offset_bearing_deg": 225,
+        "distance_m": 32328.808754388203,
+        "bearing_deg": 89.91262249651673,
+        "visible": true,
+        "min_clearance_m": 2.1010311629921623,
+        "bottleneck_from_peak_m": 32328.0,
+        "central_clearance_m": 18.222225432391692,
+        "ground_m": 1134.1057661061513,
+        "drop_m": 6647.894233893849,
+        "lon": 95.39030445589532,
+        "lat": 29.629193838451926
+      },
+      {
+        "offset_bearing_deg": 270,
+        "distance_m": 32320.000007490737,
+        "bearing_deg": 89.87503756363017,
+        "visible": true,
+        "min_clearance_m": 3.4500160210920128,
+        "bottleneck_from_peak_m": 32318.0,
+        "central_clearance_m": 10.57420535060542,
+        "ground_m": 1135.1769850327019,
+        "drop_m": 6646.823014967298,
+        "lon": 95.39021354696754,
+        "lat": 29.62938461292958
+      },
+      {
+        "offset_bearing_deg": 315,
+        "distance_m": 32328.77876868672,
+        "bearing_deg": 89.83743057717184,
+        "visible": true,
+        "min_clearance_m": 2.0689662502417936,
+        "bottleneck_from_peak_m": 32328.0,
+        "central_clearance_m": 11.800841542721592,
+        "ground_m": 1153.6105724992499,
+        "drop_m": 6628.38942750075,
+        "lon": 95.39030445506405,
+        "lat": 29.629575387768515
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 16.121394005806785,
+        "bottleneck_from_peak_m": 32340.0,
+        "central_clearance_m": 29.81256811356253,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 16.121394005806785,
+        "bottleneck_from_peak_m": 32340.0,
+        "central_clearance_m": 28.707982266288393,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 9.061688732693034,
+        "bottleneck_from_peak_m": 32345.0,
+        "central_clearance_m": 28.702011317846924,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 4.825909291223634,
+        "bottleneck_from_peak_m": 32348.0,
+        "central_clearance_m": 28.454271692743394,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.413990098175708,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 28.327410380101263,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.413990098175708,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 28.327410380101263,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "k": 0.13,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.413888057573194,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 31.154717091661446,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "k": 0.2,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.4138330717234235,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 32.676759493717256,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.4133617942387953,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 16.797971257031616,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6591.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.4146184021135184,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 39.8568495031713,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6631.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 32350.00000000077,
+        "bearing_deg": 89.87500000000115,
+        "visible": true,
+        "min_clearance_m": 3.413990098175708,
+        "bottleneck_from_peak_m": 32349.0,
+        "central_clearance_m": 28.327410380101263,
+        "ground_m": 1170.284129871163,
+        "drop_m": 6611.715870128837,
+        "lon": 95.39052392804264,
+        "lat": 29.62938461329086
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": true
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": true
+      }
+    ]
+  },
+  "jump_8_before": {
+    "distance_m": 8000.000000000501,
+    "bearing_deg": 4.999999999994214,
+    "visible": true,
+    "min_clearance_m": 2.49172066992165,
+    "bottleneck_from_peak_m": 7999.0,
+    "central_clearance_m": 7.567690305714279,
+    "ground_m": 3507.3524253602586,
+    "drop_m": 4274.647574639741,
+    "lon": 95.06304885580546,
+    "lat": 29.700841658824654,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 1.9486471413490007,
+        "bottleneck_from_peak_m": 7998.0,
+        "central_clearance_m": 6.8423215625346705,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 8029.886104138676,
+        "bearing_deg": 4.981330182854137,
+        "visible": true,
+        "min_clearance_m": 1.9202286109448115,
+        "bottleneck_from_peak_m": 8028.0,
+        "central_clearance_m": 19.424677704799898,
+        "ground_m": 3506.6847488940957,
+        "drop_m": 4275.315251105904,
+        "lon": 95.06304885580546,
+        "lat": 29.701111454933763
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 8023.0057068037295,
+        "bearing_deg": 5.13770272644088,
+        "visible": true,
+        "min_clearance_m": 1.3888854237550037,
+        "bottleneck_from_peak_m": 8022.0,
+        "central_clearance_m": 1.7926674295528824,
+        "ground_m": 3500.69403923956,
+        "drop_m": 4281.30596076044,
+        "lon": 95.06326848474589,
+        "lat": 29.701032433301773
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 8002.672339513494,
+        "bearing_deg": 5.213969479923974,
+        "visible": false,
+        "min_clearance_m": -11.340446781716164,
+        "bottleneck_from_peak_m": 5830.0,
+        "central_clearance_m": -11.340446781716164,
+        "ground_m": 3501.022486226441,
+        "drop_m": 4280.97751377356,
+        "lon": 95.06335945744179,
+        "lat": 29.70084165846232
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 7.890169296626903,
+        "bottleneck_from_peak_m": 5800.0,
+        "central_clearance_m": 7.890169296626903,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 6.590802422459819,
+        "bottleneck_from_peak_m": 7990.0,
+        "central_clearance_m": 7.890169296626903,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 4.31826704923042,
+        "bottleneck_from_peak_m": 7995.0,
+        "central_clearance_m": 7.890169296626903,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.9490671060298435,
+        "bottleneck_from_peak_m": 7998.0,
+        "central_clearance_m": 7.567690305714279,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.49172066992165,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 7.567690305714279,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.49172066992165,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 7.567690305714279,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "k": 0.13,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.4916320150230953,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 7.7718762917910205,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "k": 0.2,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.4915842594969195,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 7.881811246523362,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.065345544781637,
+        "bottleneck_from_peak_m": 5798.0,
+        "central_clearance_m": 2.065345544781637,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4254.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.494226807777532,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 13.070035066647565,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4294.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 8000.000000000501,
+        "bearing_deg": 4.999999999994214,
+        "visible": true,
+        "min_clearance_m": 2.49172066992165,
+        "bottleneck_from_peak_m": 7999.0,
+        "central_clearance_m": 7.567690305714279,
+        "ground_m": 3507.3524253602586,
+        "drop_m": 4274.647574639741,
+        "lon": 95.06304885580546,
+        "lat": 29.700841658824654
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": false
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": false
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": false
+      }
+    ]
+  },
+  "jump_8_after": {
+    "distance_m": 9000.000000000147,
+    "bearing_deg": 6.500000000004905,
+    "visible": true,
+    "min_clearance_m": 2.005368340405805,
+    "bottleneck_from_peak_m": 8999.0,
+    "central_clearance_m": 13.568353001281205,
+    "ground_m": 3080.9246320881502,
+    "drop_m": 4701.07536791185,
+    "lon": 95.06637924628713,
+    "lat": 29.709588128881244,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 1.0095185933257458,
+        "bottleneck_from_peak_m": 8998.0,
+        "central_clearance_m": 12.91837436587424,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 9029.807485688278,
+        "bearing_deg": 6.478433902593634,
+        "visible": true,
+        "min_clearance_m": 1.054454926525263,
+        "bottleneck_from_peak_m": 9028.0,
+        "central_clearance_m": 14.648118669749808,
+        "ground_m": 3067.4568698225357,
+        "drop_m": 4714.543130177464,
+        "lon": 95.06637924628713,
+        "lat": 29.70985792499036
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 9023.499267991734,
+        "bearing_deg": 6.618568454090789,
+        "visible": true,
+        "min_clearance_m": 0.97814080408017,
+        "bottleneck_from_peak_m": 9018.0,
+        "central_clearance_m": 4.923204577345353,
+        "ground_m": 3060.37517919589,
+        "drop_m": 4721.624820804111,
+        "lon": 95.06659889435626,
+        "lat": 29.709778903358306
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 9003.448152386542,
+        "bearing_deg": 6.689684011897432,
+        "visible": false,
+        "min_clearance_m": -0.6393595260362347,
+        "bottleneck_from_peak_m": 5784.0,
+        "central_clearance_m": -0.6393595260362347,
+        "ground_m": 3065.516114558003,
+        "drop_m": 4716.483885441997,
+        "lon": 95.06668987497528,
+        "lat": 29.70958812851878
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.360493349086965,
+        "bottleneck_from_peak_m": 8980.0,
+        "central_clearance_m": 13.746870624553527,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0751164285236987,
+        "bottleneck_from_peak_m": 8990.0,
+        "central_clearance_m": 13.746870624553527,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0286557443125535,
+        "bottleneck_from_peak_m": 8995.0,
+        "central_clearance_m": 13.603751937517444,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0100334279230805,
+        "bottleneck_from_peak_m": 8998.0,
+        "central_clearance_m": 13.568353001281205,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.005368340405805,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 13.568353001281205,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.005368340405805,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 13.568353001281205,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "k": 0.13,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0053182809067986,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 13.858445623745197,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "k": 0.2,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0052913088455853,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 14.014631401377803,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.003141467396948,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 6.55834724827666,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4681.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.0075952134156627,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 20.578358754285098,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4721.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 9000.000000000147,
+        "bearing_deg": 6.500000000004905,
+        "visible": true,
+        "min_clearance_m": 2.005368340405805,
+        "bottleneck_from_peak_m": 8999.0,
+        "central_clearance_m": 13.568353001281205,
+        "ground_m": 3080.9246320881502,
+        "drop_m": 4701.07536791185,
+        "lon": 95.06637924628713,
+        "lat": 29.709588128881244
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": false
+      }
+    ]
+  },
+  "jump_38_before": {
+    "distance_m": 37800.00000000065,
+    "bearing_deg": 107.24999999999957,
+    "visible": true,
+    "min_clearance_m": 2.7276199200754876,
+    "bottleneck_from_peak_m": 37799.0,
+    "central_clearance_m": 15.663767603137261,
+    "ground_m": 2004.8405849288215,
+    "drop_m": 5777.159415071179,
+    "lon": 95.42894428468443,
+    "lat": 29.52784067428946,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.4501314673469685,
+        "bottleneck_from_peak_m": 37798.0,
+        "central_clearance_m": 14.905191999540088,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 37791.022540926286,
+        "bearing_deg": 107.20660553542824,
+        "visible": true,
+        "min_clearance_m": 1.5704749962761628,
+        "bottleneck_from_peak_m": 37790.0,
+        "central_clearance_m": 36.74799526755823,
+        "ground_m": 2013.4067075521134,
+        "drop_m": 5768.593292447887,
+        "lon": 95.42894428468443,
+        "lat": 29.528110470398577
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 37813.89237235138,
+        "bearing_deg": 107.20970381638729,
+        "visible": true,
+        "min_clearance_m": 2.2595524332504398,
+        "bottleneck_from_peak_m": 37812.0,
+        "central_clearance_m": 45.17008592800015,
+        "ground_m": 2022.803277044668,
+        "drop_m": 5759.196722955332,
+        "lon": 95.42916353700039,
+        "lat": 29.52803144876785
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 37828.62292145899,
+        "bearing_deg": 107.23638611424573,
+        "visible": true,
+        "min_clearance_m": 1.4769740895937846,
+        "bottleneck_from_peak_m": 37828.0,
+        "central_clearance_m": 37.8962512168184,
+        "ground_m": 2025.4261931646533,
+        "drop_m": 5756.573806835347,
+        "lon": 95.42925435369847,
+        "lat": 29.527840673929663
+      },
+      {
+        "offset_bearing_deg": 135,
+        "distance_m": 37826.59694063463,
+        "bearing_deg": 107.271028674052,
+        "visible": true,
+        "min_clearance_m": 1.5139321008139095,
+        "bottleneck_from_peak_m": 37826.0,
+        "central_clearance_m": 23.13701273781982,
+        "ground_m": 2017.0432357951436,
+        "drop_m": 5764.956764204857,
+        "lon": 95.42916353617339,
+        "lat": 29.527649899451266
+      },
+      {
+        "offset_bearing_deg": 180,
+        "distance_m": 37808.99913105442,
+        "bearing_deg": 107.29337383256417,
+        "visible": true,
+        "min_clearance_m": 1.867516075396268,
+        "bottleneck_from_peak_m": 37808.0,
+        "central_clearance_m": 2.4797100210249456,
+        "ground_m": 1999.2444142835745,
+        "drop_m": 5782.755585716425,
+        "lon": 95.42894428468443,
+        "lat": 29.527570878180345
+      },
+      {
+        "offset_bearing_deg": 225,
+        "distance_m": 37786.126338057664,
+        "bearing_deg": 107.29032579374746,
+        "visible": false,
+        "min_clearance_m": -10.304092604878697,
+        "bottleneck_from_peak_m": 28676.0,
+        "central_clearance_m": -10.304092604878697,
+        "ground_m": 1985.3383557968918,
+        "drop_m": 5796.661644203108,
+        "lon": 95.42872503319546,
+        "lat": 29.527649899451266
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 15.717764511816844,
+        "bottleneck_from_peak_m": 37780.0,
+        "central_clearance_m": 15.997217706780729,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 9.028694597152839,
+        "bottleneck_from_peak_m": 37790.0,
+        "central_clearance_m": 15.997217706780729,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 5.606419091561536,
+        "bottleneck_from_peak_m": 37795.0,
+        "central_clearance_m": 15.874291958683626,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 3.4509843618628784,
+        "bottleneck_from_peak_m": 37798.0,
+        "central_clearance_m": 15.663767603137261,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7276199200754876,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 15.663767603137261,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7276199200754876,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 15.663767603137261,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "k": 0.13,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7277029181761754,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 18.46677974367682,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "k": 0.2,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.727747560116989,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 19.97578987295933,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7270827435363953,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 10.821541481885669,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5757.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7281570966156288,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 20.50599372438885,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5797.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 37800.00000000065,
+        "bearing_deg": 107.24999999999957,
+        "visible": true,
+        "min_clearance_m": 2.7276199200754876,
+        "bottleneck_from_peak_m": 37799.0,
+        "central_clearance_m": 15.663767603137261,
+        "ground_m": 2004.8405849288215,
+        "drop_m": 5777.159415071179,
+        "lon": 95.42894428468443,
+        "lat": 29.52784067428946
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": true
+      }
+    ]
+  },
+  "jump_38_after": {
+    "distance_m": 39000.00000000073,
+    "bearing_deg": 111.99999999999957,
+    "visible": true,
+    "min_clearance_m": 2.888673268321147,
+    "bottleneck_from_peak_m": 38999.0,
+    "central_clearance_m": 15.340956968751993,
+    "ground_m": 1597.2191736569685,
+    "drop_m": 6184.780826343032,
+    "lon": 95.4294556900438,
+    "lat": 29.497258887552036,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.757504679614767,
+        "bottleneck_from_peak_m": 38998.0,
+        "central_clearance_m": 14.435690413240131,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 38988.68226402466,
+        "bearing_deg": 111.9591768247075,
+        "visible": false,
+        "min_clearance_m": -10.559700803526301,
+        "bottleneck_from_peak_m": 35312.0,
+        "central_clearance_m": -10.559700803526301,
+        "ground_m": 1578.6688617728385,
+        "drop_m": 6203.331138227161,
+        "lon": 95.4294556900438,
+        "lat": 29.49752868366115
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 15.458938591245873,
+        "bottleneck_from_peak_m": 35260.0,
+        "central_clearance_m": 15.458938591245873,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 10.710025638250992,
+        "bottleneck_from_peak_m": 38990.0,
+        "central_clearance_m": 15.345520516761917,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 6.360236227469967,
+        "bottleneck_from_peak_m": 38995.0,
+        "central_clearance_m": 15.345520516761917,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 3.7584231764172715,
+        "bottleneck_from_peak_m": 38998.0,
+        "central_clearance_m": 15.340956968751993,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.888673268321147,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 15.340956968751993,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.888673268321147,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 15.340956968751993,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "k": 0.13,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.888727511109679,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 16.750701736981224,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "k": 0.2,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.888756670246344,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 17.509657263336877,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.8881518847712004,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 13.428736259909812,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6164.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.8891946518710934,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 17.25317767759515,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6204.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 39000.00000000073,
+        "bearing_deg": 111.99999999999957,
+        "visible": true,
+        "min_clearance_m": 2.888673268321147,
+        "bottleneck_from_peak_m": 38999.0,
+        "central_clearance_m": 15.340956968751993,
+        "ground_m": 1597.2191736569685,
+        "drop_m": 6184.780826343032,
+        "lon": 95.4294556900438,
+        "lat": 29.497258887552036
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": true
+      }
+    ]
+  },
+  "west_8_12km": {
+    "distance_m": 12000.000000000495,
+    "bearing_deg": 259.74999999999847,
+    "visible": true,
+    "min_clearance_m": 2.413110499918597,
+    "bottleneck_from_peak_m": 11999.0,
+    "central_clearance_m": 15.927926315319093,
+    "ground_m": 2830.0,
+    "drop_m": 4952.0,
+    "lon": 94.93368254133821,
+    "lat": 29.609910656955307,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 1.8240582756008616,
+        "bottleneck_from_peak_m": 11998.0,
+        "central_clearance_m": 15.044829229150569,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 11994.666906304348,
+        "bearing_deg": 259.8909893973659,
+        "visible": true,
+        "min_clearance_m": 1.2754251320244805,
+        "bottleneck_from_peak_m": 11994.0,
+        "central_clearance_m": 33.56996593696038,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.610180453064427
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 11975.344759766052,
+        "bearing_deg": 259.8316898856953,
+        "visible": true,
+        "min_clearance_m": 1.5554795213299726,
+        "bottleneck_from_peak_m": 11974.0,
+        "central_clearance_m": 17.951992375334726,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.9339019719106,
+        "lat": 29.610101431433105
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 11970.485624422614,
+        "bearing_deg": 259.7242997359639,
+        "visible": true,
+        "min_clearance_m": 1.1988623985129303,
+        "bottleneck_from_peak_m": 11970.0,
+        "central_clearance_m": 1.8753721258523863,
+        "ground_m": 2830.060194996927,
+        "drop_m": 4951.939805003073,
+        "lon": 94.93399286244245,
+        "lat": 29.60991065659431
+      },
+      {
+        "offset_bearing_deg": 135,
+        "distance_m": 11982.951468031059,
+        "bearing_deg": 259.632054064414,
+        "visible": false,
+        "min_clearance_m": -4.715770816664753,
+        "bottleneck_from_peak_m": 10618.0,
+        "central_clearance_m": -4.715770816664753,
+        "ground_m": 2830.027760134547,
+        "drop_m": 4951.972239865453,
+        "lon": 94.93390197108015,
+        "lat": 29.609719882116515
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 10.23272861544707,
+        "bottleneck_from_peak_m": 11980.0,
+        "central_clearance_m": 16.96571562443822,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 6.117133061218996,
+        "bottleneck_from_peak_m": 11990.0,
+        "central_clearance_m": 16.12449230044474,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 4.059341177436733,
+        "bottleneck_from_peak_m": 11995.0,
+        "central_clearance_m": 16.12449230044474,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.824667934188818,
+        "bottleneck_from_peak_m": 11998.0,
+        "central_clearance_m": 15.927926315319093,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.413110499918597,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 15.927926315319093,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.413110499918597,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 15.927926315319093,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "k": 0.13,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.413031315837651,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 16.131054272276014,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "k": 0.2,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.412988656490726,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 16.240416489363458,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.411437560094013,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 13.576159447238476,
+        "ground_m": 2830.0,
+        "drop_m": 4932.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.414783439743847,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 18.279693183399708,
+        "ground_m": 2830.0,
+        "drop_m": 4972.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 12000.000000000495,
+        "bearing_deg": 259.74999999999847,
+        "visible": true,
+        "min_clearance_m": 2.413110499918597,
+        "bottleneck_from_peak_m": 11999.0,
+        "central_clearance_m": 15.927926315319093,
+        "ground_m": 2830.0,
+        "drop_m": 4952.0,
+        "lon": 94.93368254133821,
+        "lat": 29.609910656955307
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": true
+      }
+    ]
+  },
+  "east_32_34km": {
+    "distance_m": 32400.000000000415,
+    "bearing_deg": 90.00000000000063,
+    "visible": true,
+    "min_clearance_m": 3.006656164510802,
+    "bottleneck_from_peak_m": 32399.0,
+    "central_clearance_m": 43.310690978534666,
+    "ground_m": 1167.509240145801,
+    "drop_m": 6614.4907598541995,
+    "lon": 95.39103991218558,
+    "lat": 29.62874860648144,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.010264594614087,
+        "bottleneck_from_peak_m": 32398.0,
+        "central_clearance_m": 42.91288488535706,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "offset_bearing_deg": 0,
+        "distance_m": 32399.927117044783,
+        "bearing_deg": 89.94694821862171,
+        "visible": true,
+        "min_clearance_m": 2.714330894999396,
+        "bottleneck_from_peak_m": 32398.0,
+        "central_clearance_m": 49.99763421031926,
+        "ground_m": 1188.0122509939538,
+        "drop_m": 6593.987749006046,
+        "lon": 95.39103991218558,
+        "lat": 29.62901840259056
+      },
+      {
+        "offset_bearing_deg": 45,
+        "distance_m": 32421.15873788417,
+        "bearing_deg": 89.96240286204063,
+        "visible": true,
+        "min_clearance_m": 1.831635610241087,
+        "bottleneck_from_peak_m": 32420.0,
+        "central_clearance_m": 55.491673686729854,
+        "ground_m": 1195.6862594229212,
+        "drop_m": 6586.3137405770785,
+        "lon": 95.39125938377855,
+        "lat": 29.628939380959096
+      },
+      {
+        "offset_bearing_deg": 90,
+        "distance_m": 32429.999874628335,
+        "bearing_deg": 89.99984669533245,
+        "visible": true,
+        "min_clearance_m": 2.60770393842133,
+        "bottleneck_from_peak_m": 32428.0,
+        "central_clearance_m": 53.816473565174846,
+        "ground_m": 1187.01096940871,
+        "drop_m": 6594.98903059129,
+        "lon": 95.39135029130114,
+        "lat": 29.62874860612017
+      },
+      {
+        "offset_bearing_deg": 135,
+        "distance_m": 32421.281371202404,
+        "bearing_deg": 90.0373801318627,
+        "visible": true,
+        "min_clearance_m": 2.111591673324754,
+        "bottleneck_from_peak_m": 32420.0,
+        "central_clearance_m": 45.06856199780051,
+        "ground_m": 1165.2154086891023,
+        "drop_m": 6616.784591310898,
+        "lon": 95.39125938294733,
+        "lat": 29.62855783164251
+      },
+      {
+        "offset_bearing_deg": 180,
+        "distance_m": 32400.100660256016,
+        "bearing_deg": 90.05305149722304,
+        "visible": false,
+        "min_clearance_m": -11.454923843495692,
+        "bottleneck_from_peak_m": 31280.0,
+        "central_clearance_m": 34.35751217445956,
+        "ground_m": 1143.1463687297587,
+        "drop_m": 6638.853631270242,
+        "lon": 95.39103991218558,
+        "lat": 29.62847881037232
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 22.0946913824484,
+        "bottleneck_from_peak_m": 32380.0,
+        "central_clearance_m": 43.670259329389424,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 12.048026978767862,
+        "bottleneck_from_peak_m": 32390.0,
+        "central_clearance_m": 43.53093434946555,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 7.025011158442301,
+        "bottleneck_from_peak_m": 32395.0,
+        "central_clearance_m": 43.41340549737916,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 4.011240106244298,
+        "bottleneck_from_peak_m": 32398.0,
+        "central_clearance_m": 43.340369228776595,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006656164510802,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 43.310690978534666,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006656164510802,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 43.310690978534666,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "k": 0.13,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006609303602511,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 46.15141917167624,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "k": 0.2,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006584032614099,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 47.680687973012084,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006030091031471,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 31.850896253042215,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6594.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.0072822379901325,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 54.770485704027124,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6634.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 32400.000000000415,
+        "bearing_deg": 90.00000000000063,
+        "visible": true,
+        "min_clearance_m": 3.006656164510802,
+        "bottleneck_from_peak_m": 32399.0,
+        "central_clearance_m": 43.310690978534666,
+        "ground_m": 1167.509240145801,
+        "drop_m": 6614.4907598541995,
+        "lon": 95.39103991218558,
+        "lat": 29.62874860648144
+      }
+    ],
+    "ignore_500m_visible": true,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": true
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": true
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": true
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": true
+      }
+    ]
+  },
+  "terrain_low_40km": {
+    "distance_m": 40000.0,
+    "bearing_deg": 147.74999999999918,
+    "visible": false,
+    "min_clearance_m": -1807.7173682382027,
+    "bottleneck_from_peak_m": 36174.0,
+    "central_clearance_m": -1807.7173682382027,
+    "ground_m": 668.5610378369449,
+    "drop_m": 7113.438962163055,
+    "lon": 95.27599822534914,
+    "lat": 29.324756132131636,
+    "stencil_pass": false,
+    "stencil_trials": [
+      {
+        "offset_bearing_deg": null,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1808.6230804223621,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1808.6230804223621,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      }
+    ],
+    "sensitivity": [
+      {
+        "step_m": 20.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1806.213956944458,
+        "bottleneck_from_peak_m": 36180.0,
+        "central_clearance_m": -1806.213956944458,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "step_m": 10.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.1335967871403,
+        "bottleneck_from_peak_m": 36170.0,
+        "central_clearance_m": -1807.1335967871403,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "step_m": 5.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.5050575663722,
+        "bottleneck_from_peak_m": 36175.0,
+        "central_clearance_m": -1807.5050575663722,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "step_m": 2.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.7173682382027,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1807.7173682382027,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "step_m": 1.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.7173682382027,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1807.7173682382027,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      }
+    ],
+    "refraction": [
+      {
+        "k": 0.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.7173682382027,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1807.7173682382027,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "k": 0.13,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1805.9774717745179,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1805.9774717745179,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "k": 0.2,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1805.0407851479358,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1805.0407851479358,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      }
+    ],
+    "target_height_sensitivity": [
+      {
+        "peak_delta_m": -20.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1809.6233221801149,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1809.6233221801149,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7093.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "peak_delta_m": 20.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1805.8114142962895,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1805.8114142962895,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7133.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      },
+      {
+        "peak_delta_m": 0.0,
+        "distance_m": 40000.0,
+        "bearing_deg": 147.74999999999918,
+        "visible": false,
+        "min_clearance_m": -1807.7173682382027,
+        "bottleneck_from_peak_m": 36174.0,
+        "central_clearance_m": -1807.7173682382027,
+        "ground_m": 668.5610378369449,
+        "drop_m": 7113.438962163055,
+        "lon": 95.27599822534914,
+        "lat": 29.324756132131636
+      }
+    ],
+    "ignore_500m_visible": false,
+    "central_uniform_terrain_raise_tests": [
+      {
+        "raise_m": 5,
+        "central_only_pass": false
+      },
+      {
+        "raise_m": 10,
+        "central_only_pass": false
+      },
+      {
+        "raise_m": 20,
+        "central_only_pass": false
+      }
+    ],
+    "tapered_terrain_raise_tests": [
+      {
+        "max_raise_m": 5,
+        "pass_test": false
+      },
+      {
+        "max_raise_m": 10,
+        "pass_test": false
+      },
+      {
+        "max_raise_m": 20,
+        "pass_test": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+name: Verify and publish static experiments
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.13'
+      - run: npm ci
+      - name: Locked Python research environment
+        env:
+          UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/research-venv
+        run: |
+          python -m pip install uv==0.8.14
+          uv sync --project altiora --locked --python 3.13
+      - name: Install Chinese figure font
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+      - name: Four offline article checks and representative figures
+        env:
+          UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/research-venv
+          MPLCONFIGDIR: ${{ runner.temp }}/mpl
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          NUMBA_NUM_THREADS: '4'
+        run: |
+          mkdir -p "$RUNNER_TEMP/evidence"
+          uv run --project altiora --locked --offline python -B -m altiora.research > "$RUNNER_TEMP/evidence/articles.json"
+          uv run --project altiora --locked --offline python -B -m unittest discover -s altiora/tests -v > "$RUNNER_TEMP/evidence/article-tests.log" 2>&1
+          uv run --project altiora --locked --offline python -B -m altiora.research --rebuild "$RUNNER_TEMP/evidence/figures" > "$RUNNER_TEMP/evidence/figures.log" 2>&1
+      - name: Install isolated Chromium
+        run: |
+          npx playwright-core install --with-deps chromium
+          node --input-type=module -e "import {chromium} from 'playwright-core'; console.log('CHROME='+chromium.executablePath())" >> "$GITHUB_ENV"
+      - name: Scientific and source gates
+        run: |
+          mkdir -p "$RUNNER_TEMP/evidence"
+          npm test > "$RUNNER_TEMP/evidence/node-tests.log"
+          python3 -B research/replay.py > "$RUNNER_TEMP/evidence/replay.json"
+          python3 -B -m unittest discover -s research -p test_replay.py -v > "$RUNNER_TEMP/evidence/replay-tests.log" 2>&1
+          python3 -B -m unittest discover -s research/terrain-sources -p 'test_*.py' -v > "$RUNNER_TEMP/evidence/source-tests.log" 2>&1
+          python3 -B research/namcha-track/verify.py > "$RUNNER_TEMP/evidence/track.json"
+          python3 -B research/namcha-track/test_replay.py > "$RUNNER_TEMP/evidence/track-tests.log" 2>&1
+          node research/namcha-track/verify_buffers.mjs > "$RUNNER_TEMP/evidence/buffers.json"
+          python3 -B scripts/independent_geometry.py > "$RUNNER_TEMP/evidence/independent-geometry.json"
+          node scripts/verify_geometry.mjs > "$RUNNER_TEMP/evidence/geometry.json"
+          node scripts/measure.mjs > "$RUNNER_TEMP/evidence/measure.json"
+          python3 -B -m unittest discover -s scripts -p test_publication.py -v > "$RUNNER_TEMP/evidence/publication-tests.log" 2>&1
+          git ls-files -z > "$RUNNER_TEMP/source-files.nul"
+          python3 -B scripts/audit-publication.py --expected-files "$RUNNER_TEMP/source-files.nul" --out "$RUNNER_TEMP/evidence/publication-audit.json"
+      - name: Reproducible static artifact
+        run: |
+          npm run build
+          cp -R dist "$RUNNER_TEMP/site-first"
+          npm run build
+          diff -qr "$RUNNER_TEMP/site-first" dist
+          python3 -B scripts/audit-publication.py --root dist --kind site --out "$RUNNER_TEMP/evidence/site-audit.json"
+      - name: Ordinary static desktop and mobile browser gates
+        run: npm run verify-static -- --out "$RUNNER_TEMP/evidence/browser"
+      - name: Seal exact validated artifact
+        run: python3 scripts/seal-site.py --site dist --report "$RUNNER_TEMP/evidence/browser/validation.json" --out "$RUNNER_TEMP/publish"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verified-site
+          path: ${{ runner.temp }}/publish/
+          include-hidden-files: true
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: validation-evidence
+          path: ${{ runner.temp }}/evidence/
+          if-no-files-found: error
+  deploy:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: verified-site
+          path: verified
+      - name: Verify sealed identity without rebuilding
+        run: python3 scripts/seal-site.py --verify verified
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: verified/site
+      - name: Deploy validated site
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

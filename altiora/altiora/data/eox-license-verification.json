@@ -1,0 +1,12 @@
+{
+  "verified_date": "2026-12-30",
+  "service_url": "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml",
+  "service_sha256": "f778ca94449d86cac00dc997a9fcc46bedf22a4cc11c3fc9d51300a53a885761",
+  "layer": "s2cloudless-2024_3857",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "author": "EOX IT Services GmbH",
+  "official_release_page": "https://eox.at/2025/03/sentinel-2-cloudless-2024/",
+  "official_license_page": "https://cloudless.eox.at/license-non-commercial",
+  "finding": "2024 WMTS layer uses CC BY-NC-SA 4.0. 2016 uses a different license; it is not substituted for 2024."
+}

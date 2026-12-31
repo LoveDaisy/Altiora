@@ -1,0 +1,13 @@
+{
+  "method": "independent WGS84 ECEF + ENU + pinhole, geoid treated as ellipsoid",
+  "horizontal_m": 19000.865752527898,
+  "azimuth_deg": 269.08373227402694,
+  "elevation_deg": 9.48035152129792,
+  "projected_y_ndc": 0.3813334581279912,
+  "projected_x_ndc": 8.49291847566104e-05,
+  "viewport_css": [
+    1368,
+    460
+  ],
+  "height_caveat": "No geoid-to-ellipsoid correction; compare at 0.03 degree tolerance"
+}

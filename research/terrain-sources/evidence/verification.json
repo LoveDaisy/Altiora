@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "exact_evidence_replay": true,
+  "source_changes": {
+    "src/mesh-section.js": {
+      "historical": "4d1ffac56c9d81de9135f51b0b17033cc78d629bb0cbd2fa5c9487d229b17de9",
+      "current": "69135614c4b13bc2900eed714e0741f00beedfed735fa14fb735056ecd9d31f4"
+    }
+  },
+  "python": "3.13.7 (main, Aug 28 2025, 17:02:04) [Clang 20.1.4 ]",
+  "packages": {
+    "numpy": "2.2.6",
+    "rasterio": "1.4.3",
+    "pyproj": "3.7.2"
+  },
+  "audit": {
+    "passed": true,
+    "points": 17,
+    "cells": 39,
+    "input_hashes_checked": 6,
+    "support_methods": [
+      "bilinear",
+      "stride2_triangle"
+    ],
+    "max_material_residual_m": 4.474713932722807e-10,
+    "meili_exact_reextraction": true,
+    "raw_objects_checked": 9,
+    "source_changes": {}
+  },
+  "code_sha256": {
+    "meili-points.mjs": "16c5934a9f9af57b0bdb96e451207782339533f33a91f57e0258694944853564",
+    "probe.py": "09a84715c82a23edf5cae6695e4e51afaa0509807cdc4fbe5a033e5d8c29de8f",
+    "reproduce.py": "1d9c735ed6c4256e4c9b2c66e44318ec1dc88f94a0c1e271b5b2a60eb757990c",
+    "test_evidence.py": "441f6d3d5bdd6345bb36dd4db8b99b0c05154e26a545f14e561990e0337a8795",
+    "verify.py": "d003a9cd501c70aa2ab9c63a89bece82e02737570a61bfcd73e9fe36489f9dbf"
+  },
+  "historical_evidence_offline": {
+    "passed": true,
+    "points": 17,
+    "cells": 39,
+    "input_hashes_checked": 6,
+    "support_methods": [
+      "bilinear",
+      "stride2_triangle"
+    ],
+    "max_material_residual_m": 4.474713932722807e-10,
+    "meili_exact_reextraction": true,
+    "raw_objects_checked": 0,
+    "source_changes": {
+      "src/mesh-section.js": {
+        "historical": "4d1ffac56c9d81de9135f51b0b17033cc78d629bb0cbd2fa5c9487d229b17de9",
+        "current": "69135614c4b13bc2900eed714e0741f00beedfed735fa14fb735056ecd9d31f4"
+      }
+    }
+  },
+  "scope_note": "Retained scientific checks and source versions; execution transcript omitted."
+}

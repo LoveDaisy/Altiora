@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "negative_cache_rejected": true,
+  "python": "3.12.11 (main, Oct  7 2025, 15:34:39) [Clang 20.1.4 ]",
+  "input_bytes": 85646500,
+  "code_sha256": {
+    "research/namcha-parallax/export.py": "f0a5db6d844dc2607e83dfca811b71a2dd19628c3744a49e2c65772b40a0167c",
+    "research/namcha-parallax/figures.py": "5fb8497a944350eb10610ca1ce29cdc258b7c47fdf9ee0c0c230a9dd79605235",
+    "research/namcha-parallax/independent.py": "44702b6a723952a8ae0f82e806c2adcc9a5e08adb55d95fcbfdb7995c0caddb6",
+    "research/namcha-parallax/probe.py": "de87b73df2aa8f8577ac30325509b75e115f18db4708dc7b938b616ac4203bc5",
+    "research/namcha-parallax/reproduce.py": "da5ff77cc54a339275531931836d45dd896412c246b95df18d2635293d22af1c",
+    "research/namcha-parallax/test_endpoint.py": "77c43bbfb70626dd5359a150a795a9eebbc1085e98e0cf1a2a558b3b676c8f12",
+    "research/namcha-parallax/verify.py": "4963a8b918768c2f5650b328b89c41df0392b7fb2da449221f511eee1485bab0",
+    "research/namcha-parallax/inputs.json": "2f7b7a15203053e2c07d319f5c4137a8806c726249ce2cf9e3ae9dda082ebfa5",
+    "research/namcha-parallax/endpoint-regression.json": "6f506202341401895348864416625acf90ccb752f4ff2c7d17272843a64bc0d7",
+    "research/namcha/terrain.py": "6a2919e7ec289a2ef610e3f5e626876a2d6f2d11893a089c837b5e62d4d509c5",
+    "research/namcha/independent.py": "3c2dff4b3b71b1cffc0fe422bd04ea9023a3a1e1c25d76c569c10efec929a1f2"
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "rasterio": "1.4.3",
+    "pyproj": "3.7.2",
+    "matplotlib": "3.10.8"
+  },
+  "scope_note": "Retained scientific checks and source versions; execution transcript omitted."
+}

@@ -1,0 +1,118 @@
+{
+  "conditions": {
+    "radius_m": 6371008.8,
+    "camera": [
+      56.811218,
+      -132.968595
+    ],
+    "eye_altitude_m": 10,
+    "height_datum_assumption": "common EGM2008 / sea level; 10 m absolute altitude, not height above local ground; no tide or geoid correction",
+    "near_cutoff_m": 1000,
+    "far_cutoff_m": 60000,
+    "azimuth_step_deg": 0.1,
+    "radial_step_m": 100,
+    "refraction": false,
+    "interpretation": "distance envelopes, not snow/forest classification or continuous visibility"
+  },
+  "name_reference": {
+    "coordinate": [
+      57.09111111111111,
+      -132.36944444444444
+    ],
+    "distance_m": 47840.07693478599,
+    "azimuth_deg": 49.165823561278856
+  },
+  "proxy": {
+    "coordinate": [
+      57.09166666666667,
+      -132.3675
+    ],
+    "height_m": 2621,
+    "distance_m": 47969.614902780246,
+    "azimuth_deg": 49.20038312939562,
+    "elevation_deg": 2.899194641275255,
+    "role": "native maximum in fixed box +/-0.012 lat, +/-0.018 lon around official approximate feature center; post-photo proxy, not named peak tip",
+    "fore_max_before_proxy_minus_1km_deg": 2.2847610528077396,
+    "fore_distance_m": 42000.0,
+    "fore_height_m": 1824.6521655275956
+  },
+  "fov": {
+    "portrait_400mm_24mm_width_deg": 3.4367160033109143,
+    "portrait_400mm_36mm_height_deg": 5.153143660537661,
+    "landscape_95mm_36mm_width_deg": 21.4577185960201,
+    "landscape_95mm_retained_height_deg": 9.977775056743411,
+    "hypothetical_wide_deg": 60,
+    "hypothetical_wide_3to2_vertical_deg": 42.10344887074583,
+    "proxy_above_horizon_fraction_60deg_3to2": 0.06578812523767993,
+    "proxy_above_fore_fraction_60deg_3to2": 0.013959423822047918
+  },
+  "camera_separation_m": 27.192077982573156,
+  "sensitivities": [
+    {
+      "label": "wide_metadata",
+      "camera": [
+        56.810993,
+        -132.96842
+      ],
+      "eye_m": 10,
+      "proxy_distance_m": 47977.90607159923,
+      "proxy_azimuth_deg": 49.16960073745762,
+      "proxy_elevation_deg": 2.898620121927641,
+      "fore_max_deg": 2.290240530601609,
+      "proxy_minus_fore_deg": 0.6083795913260319
+    },
+    {
+      "label": "eye_2m",
+      "camera": [
+        56.811218,
+        -132.968595
+      ],
+      "eye_m": 2,
+      "proxy_distance_m": 47969.614902780246,
+      "proxy_azimuth_deg": 49.20038312939562,
+      "proxy_elevation_deg": 2.9087216322380276,
+      "fore_max_deg": 2.2956540662043774,
+      "proxy_minus_fore_deg": 0.6130675660336502
+    },
+    {
+      "label": "eye_20m",
+      "camera": [
+        56.811218,
+        -132.968595
+      ],
+      "eye_m": 20,
+      "proxy_distance_m": 47969.614902780246,
+      "proxy_azimuth_deg": 49.20038312939562,
+      "proxy_elevation_deg": 2.887285676993965,
+      "fore_max_deg": 2.2711445537618826,
+      "proxy_minus_fore_deg": 0.6161411232320826
+    },
+    {
+      "label": "north_100m",
+      "camera": [
+        56.81211732036372,
+        -132.968595
+      ],
+      "eye_m": 10,
+      "proxy_distance_m": 47904.33315920439,
+      "proxy_azimuth_deg": 49.29092206036296,
+      "proxy_elevation_deg": 2.903724681644811,
+      "fore_max_deg": 2.3063425524641046,
+      "proxy_minus_fore_deg": 0.5973821291807062
+    },
+    {
+      "label": "east_100m",
+      "camera": [
+        56.811218,
+        -132.96695210380167
+      ],
+      "eye_m": 10,
+      "proxy_distance_m": 47893.958746870616,
+      "proxy_azimuth_deg": 49.12359213653008,
+      "proxy_elevation_deg": 2.904445644751645,
+      "fore_max_deg": 2.305539543721959,
+      "proxy_minus_fore_deg": 0.5989061010296859
+    }
+  ],
+  "radial_100_vs_50m_max_layer_difference_deg": 0.09934394849381945
+}

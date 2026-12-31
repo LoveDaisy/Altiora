@@ -1,0 +1,2 @@
+# csv.DictWriter emits RFC-style CRLF; store canonical text line endings in git.
+*.csv text eol=lf

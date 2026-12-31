@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "lon": 102.28243727199559,
+      "lat": 29.314843552551924,
+      "purpose": "Closest relief to 6200 m among 5 m validated 48–52 km / 0–15 arcmin grid survivors; not the historical viewpoint."
+    },
+    {
+      "id": "B",
+      "lon": 102.28552552924715,
+      "lat": 29.314843516838568,
+      "purpose": "300 m east of A along a geodesic: similar observer height and relief, but local slope blocks summit."
+    },
+    {
+      "id": "C",
+      "lon": 102.29684892074813,
+      "lat": 29.31303861041036,
+      "purpose": "Counterexample: 60 m search claimed a 3.98 arcmin window; 5 m sampling reveals obstruction by nearby ridge."
+    },
+    {
+      "id": "D",
+      "lon": 102.28449611,
+      "lat": 29.27514694,
+      "purpose": "Heritage-marker context only; not claimed to be river water or an accessible viewpoint."
+    }
+  ],
+  "transect": {
+    "from_case": "A",
+    "azimuth_deg": 90,
+    "start_m": -300,
+    "end_m": 450,
+    "step_m": 25
+  }
+}

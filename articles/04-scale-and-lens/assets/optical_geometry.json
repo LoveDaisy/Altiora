@@ -1,0 +1,79 @@
+{
+  "model": "Hypothetical flat-ground pinhole geometry; object bases at horizon; no curvature, occlusion or terrain reconstruction",
+  "building_height_m": 12,
+  "mountain_height_m": 2621,
+  "retreat_m": 320,
+  "views": [
+    {
+      "building_distance_m": 30,
+      "mountain_distance_m": 48000,
+      "building_angle_deg": 21.80140948635181,
+      "mountain_angle_deg": 3.1254844293769994,
+      "angular_ratio": 0.14336157629320367,
+      "projected_ratio": 0.13651041666666666
+    },
+    {
+      "building_distance_m": 350,
+      "mountain_distance_m": 48320,
+      "building_angle_deg": 1.9636575340519626,
+      "mountain_angle_deg": 3.104826488620026,
+      "angular_ratio": 1.5811445910393993,
+      "projected_ratio": 1.5820743653421634
+    }
+  ],
+  "fixed_viewpoint": {
+    "view_index": 1,
+    "focal_lengths_mm": [
+      24,
+      95
+    ],
+    "sensor_mm": [
+      36,
+      24
+    ]
+  },
+  "overview": [
+    {
+      "label": "24 mm",
+      "focal_mm": 24,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 73.73979529168804
+    },
+    {
+      "label": "27 mm",
+      "focal_mm": 27,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 67.38013505195957
+    },
+    {
+      "label": "40 mm",
+      "focal_mm": 40,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 48.45549063590834
+    },
+    {
+      "label": "60 mm",
+      "focal_mm": 60,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 33.39848846798724
+    },
+    {
+      "label": "95 mm",
+      "focal_mm": 95,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 21.4577185960201
+    },
+    {
+      "label": "160 mm",
+      "focal_mm": 160,
+      "sensor_width_mm": 36,
+      "horizontal_fov_deg": 12.837573460477572
+    },
+    {
+      "label": "400 mm · 竖幅",
+      "focal_mm": 400,
+      "sensor_width_mm": 24,
+      "horizontal_fov_deg": 3.4367160033109143
+    }
+  ]
+}

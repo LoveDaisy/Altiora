@@ -1,0 +1,95 @@
+{
+  "accessed_beijing": "2026-12-27",
+  "photos": [
+    {
+      "id": "original",
+      "page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "page_sha256": "215cd6eb1635f6318d0bd8b14d95a96c53b474ae302370d5e975f837c3c0a040",
+      "permalink": "https://commons.wikimedia.org/w/index.php?title=File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg&oldid=1220766029",
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "date": "3 July 2023, 17:47:39",
+      "metadata": {
+        "Camera model": "Canon EOS 5D Mark IV",
+        "Lens focal length": "400 mm",
+        "Latitude": "56° 48′ 40.39″ N",
+        "Longitude": "132° 58′ 6.94″ W",
+        "Altitude": "20.8 meters below sea level",
+        "Software used": "Adobe Photoshop Lightroom Classic 13.0.1 (Macintosh)",
+        "GPS time (atomic clock)": "01:47:9.803",
+        "Measurement precision": "Good (2)"
+      },
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg/960px-Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "sha256": "c3478da3960d3e9dd7bb31422a7e0f19170a923c2981e41aeee1a9ca1c8ee13c",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "upload_dimensions": [
+        4480,
+        6720
+      ],
+      "camera_reference_deg": [
+        56.811218,
+        -132.968595
+      ],
+      "changes": "No local crop, color change, stitching or annotation. Full-frame thumbnail; upstream crop/processing unknown.",
+      "author_url": "https://www.flickr.com/photos/string_bass_dave/",
+      "photographer_source": "https://www.flickr.com/photos/string_bass_dave/53362838526/"
+    },
+    {
+      "id": "wide",
+      "page": "https://commons.wikimedia.org/wiki/File:Petersburg_Harbor_-_53248908036.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Petersburg_Harbor_-_53248908036.jpg",
+      "page_sha256": "62305b7532ad75d7bf29b6c5fdc07d31f11f34dab0cfa41b2e22eba224f30ac1",
+      "permalink": "https://commons.wikimedia.org/w/index.php?title=File:Petersburg_Harbor_-_53248908036.jpg&oldid=1220765658",
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "date": "3 July 2023, 13:31:38",
+      "metadata": {
+        "Camera model": "Canon EOS 5D Mark IV",
+        "Lens focal length": "95 mm",
+        "Latitude": "56° 48′ 39.58″ N",
+        "Longitude": "132° 58′ 6.31″ W",
+        "Altitude": "8.6 meters above sea level",
+        "Software used": "Adobe Photoshop Lightroom Classic 13.0.1 (Macintosh)",
+        "GPS time (atomic clock)": "21:31:8.088",
+        "Measurement precision": "Poor (7.4)"
+      },
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petersburg_Harbor_-_53248908036.jpg/1280px-Petersburg_Harbor_-_53248908036.jpg",
+      "sha256": "3a52557925e5f5b6f89a715e8738a56a130a4ba10f4fe58e3f7735c87425f9b0",
+      "dimensions": [
+        1280,
+        590
+      ],
+      "upload_dimensions": [
+        6720,
+        3096
+      ],
+      "camera_reference_deg": [
+        56.810993,
+        -132.96842
+      ],
+      "changes": "No local crop, color change, stitching or annotation. Full-frame thumbnail; upstream crop/processing unknown.",
+      "author_url": "https://www.flickr.com/photos/string_bass_dave/",
+      "photographer_source": "https://www.flickr.com/photos/string_bass_dave/53248908036/"
+    }
+  ],
+  "terrain": {
+    "info": "https://registry.opendata.aws/copernicus-dem/",
+    "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "attribution": "produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+  },
+  "name_reference": {
+    "page": "https://apps.gov.bc.ca/pub/bcgnws/names/25218.html",
+    "coordinate": [
+      57.09111111111111,
+      -132.36944444444444
+    ],
+    "meaning": "official named mountain approximate center, not surveyed photo tip",
+    "page_observation": "WGS84; adopted 1935; historical elevation 9077 feet"
+  }
+}

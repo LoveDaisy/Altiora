@@ -1,0 +1,1315 @@
+{
+  "method": "exact positive interpolation support; original material faces for deformed Meili points",
+  "source_version": "AWS GLO-30 hosted objects, retrieved 2026-12-26; SHA256 identifies bytes, no inferred internal release number",
+  "meili_chain": {
+    "full_delivered_grid_rebuilt": true,
+    "shape": [
+      651,
+      661
+    ],
+    "sha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+    "processing": "native pixel centres, stride 2, round to nearest integer metre; no fabricated detail",
+    "source_window": [
+      1940,
+      1370,
+      1321,
+      1301
+    ],
+    "peak_clearance_deg": -0.0238886415674191
+  },
+  "input_files": {
+    "research/gongga/results.json": "d212f00b83bef9379ace6163a0912eed40c019da80c1180ba2bfe6b56cad5249",
+    "research/gongga/data-manifest.json": "735912d180d60a12d508da9d4604f8cd5107a68a41d804219981e4bfe1958751",
+    "research/gongga/profiles/A.csv.gz": "2809e4af32c7c4d5c1b248fadb55c44a92d8d8dc7760f5a45b275ea3557c92d2",
+    "research/gongga/profiles/B.csv.gz": "650f10c2d03ae03b33f0ca9830705c579ea91e628976e255bbc2b9b70a6d3d23",
+    "public/data/meili.json": "bf33346f6e6059965050fd6c1b6b6d702e246559fa1879d6af7414e97efed455",
+    "public/data/meili.u16": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe"
+  },
+  "points": [
+    {
+      "id": "gongga_summit",
+      "lon": 101.87916666666666,
+      "lat": 29.595,
+      "definition": "native summit sample; 7508.9m point target is a separate height hypothesis",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E101_00_DEM",
+        "vertices": [
+          {
+            "row": 1458,
+            "col": 3165,
+            "weight": 1.0,
+            "cell": "1458,3165"
+          }
+        ],
+        "native_weighted_height_m": 7437.5244140625,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 7437.5244140625,
+      "height_difference_m": 0.0
+    },
+    {
+      "id": "gongga_A_eye",
+      "lon": 102.28243727199559,
+      "lat": 29.314843552551924,
+      "definition": "results.json ground under 2m eye",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E102_00_DEM",
+        "vertices": [
+          {
+            "row": 2466,
+            "col": 1016,
+            "weight": 0.09863609055704797,
+            "cell": "2466,1016"
+          },
+          {
+            "row": 2466,
+            "col": 1017,
+            "weight": 0.3381530963694415,
+            "cell": "2466,1017"
+          },
+          {
+            "row": 2467,
+            "col": 1016,
+            "weight": 0.1271847253177923,
+            "cell": "2467,1016"
+          },
+          {
+            "row": 2467,
+            "col": 1017,
+            "weight": 0.4360260877557182,
+            "cell": "2467,1017"
+          }
+        ],
+        "native_weighted_height_m": 1277.85177682348,
+        "classes": {
+          "FLM": [
+            5,
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 1277.851776823486,
+      "height_difference_m": 6.139089236967266e-12
+    },
+    {
+      "id": "gongga_A_control",
+      "lon": 102.06916962588787,
+      "lat": 29.463348319670814,
+      "definition": "maximum foreground elevation excluding only last 5km",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E102_00_DEM",
+        "vertices": [
+          {
+            "row": 1931,
+            "col": 249,
+            "weight": 0.053376066307843376,
+            "cell": "1931,249"
+          },
+          {
+            "row": 1931,
+            "col": 250,
+            "weight": 0.000574748623042454,
+            "cell": "1931,250"
+          },
+          {
+            "row": 1932,
+            "col": 249,
+            "weight": 0.9359707373729028,
+            "cell": "1932,249"
+          },
+          {
+            "row": 1932,
+            "col": 250,
+            "weight": 0.010078447696211312,
+            "cell": "1932,250"
+          }
+        ],
+        "native_weighted_height_m": 4425.9175222153945,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 4425.9175222153945,
+      "height_difference_m": 0.0
+    },
+    {
+      "id": "gongga_A_native_target_min",
+      "lon": 101.87943941377549,
+      "lat": 29.594811457251268,
+      "definition": "independent ECEF minimum clearance to native-height summit",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E101_00_DEM",
+        "vertices": [
+          {
+            "row": 1458,
+            "col": 3165,
+            "weight": 0.005817898102052072,
+            "cell": "1458,3165"
+          },
+          {
+            "row": 1458,
+            "col": 3166,
+            "weight": 0.3154282064625275,
+            "cell": "1458,3166"
+          },
+          {
+            "row": 1459,
+            "col": 3165,
+            "weight": 0.012292510146906193,
+            "cell": "1459,3165"
+          },
+          {
+            "row": 1459,
+            "col": 3166,
+            "weight": 0.6664613852885142,
+            "cell": "1459,3166"
+          }
+        ],
+        "native_weighted_height_m": 7434.153460082174,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "gongga_A_near_peak",
+      "lon": 101.8794095376,
+      "lat": 29.594832109,
+      "definition": "highest terrain elevation angle in retained final-5km profile (exact endpoint excluded)",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E101_00_DEM",
+        "vertices": [
+          {
+            "row": 1458,
+            "col": 3165,
+            "weight": 0.04971197653595515,
+            "cell": "1458,3165"
+          },
+          {
+            "row": 1458,
+            "col": 3166,
+            "weight": 0.34588042345898395,
+            "cell": "1458,3166"
+          },
+          {
+            "row": 1459,
+            "col": 3165,
+            "weight": 0.07595266347379005,
+            "cell": "1459,3165"
+          },
+          {
+            "row": 1459,
+            "col": 3166,
+            "weight": 0.5284549365312708,
+            "cell": "1459,3166"
+          }
+        ],
+        "native_weighted_height_m": 7434.549366601326,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 7434.5493664194,
+      "height_difference_m": 1.8192622519563884e-07
+    },
+    {
+      "id": "gongga_B_eye",
+      "lon": 102.28552552924715,
+      "lat": 29.314843516838568,
+      "definition": "results.json ground under 2m eye",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E102_00_DEM",
+        "vertices": [
+          {
+            "row": 2466,
+            "col": 1027,
+            "weight": 0.04720070307200757,
+            "cell": "2466,1027"
+          },
+          {
+            "row": 2466,
+            "col": 1028,
+            "weight": 0.3894599157735004,
+            "cell": "2466,1028"
+          },
+          {
+            "row": 2467,
+            "col": 1027,
+            "weight": 0.060894007178717686,
+            "cell": "2467,1027"
+          },
+          {
+            "row": 2467,
+            "col": 1028,
+            "weight": 0.5024453739757743,
+            "cell": "2467,1028"
+          }
+        ],
+        "native_weighted_height_m": 1283.4248996978647,
+        "classes": {
+          "FLM": [
+            5
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 1283.42489969787,
+      "height_difference_m": 5.229594535194337e-12
+    },
+    {
+      "id": "gongga_B_control",
+      "lon": 102.28520252782116,
+      "lat": 29.315067313043173,
+      "definition": "maximum foreground elevation excluding only last 5km",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E102_00_DEM",
+        "vertices": [
+          {
+            "row": 2465,
+            "col": 1026,
+            "weight": 0.06564633438184578,
+            "cell": "2465,1026"
+          },
+          {
+            "row": 2465,
+            "col": 1027,
+            "weight": 0.17668062103965818,
+            "cell": "2465,1027"
+          },
+          {
+            "row": 2466,
+            "col": 1026,
+            "weight": 0.2052535094578972,
+            "cell": "2466,1026"
+          },
+          {
+            "row": 2466,
+            "col": 1027,
+            "weight": 0.5524195351205988,
+            "cell": "2466,1027"
+          }
+        ],
+        "native_weighted_height_m": 1328.0492922185229,
+        "classes": {
+          "FLM": [
+            5
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 1328.0492922185185,
+      "height_difference_m": 4.320099833421409e-12
+    },
+    {
+      "id": "gongga_B_native_target_min",
+      "lon": 102.28445119583576,
+      "lat": 29.315587881040752,
+      "definition": "independent ECEF minimum clearance to native-height summit",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E102_00_DEM",
+        "vertices": [
+          {
+            "row": 2463,
+            "col": 1024,
+            "weight": 0.11354333038877781,
+            "cell": "2463,1024"
+          },
+          {
+            "row": 2463,
+            "col": 1025,
+            "weight": 0.0028284163191772188,
+            "cell": "2463,1025"
+          },
+          {
+            "row": 2464,
+            "col": 1024,
+            "weight": 0.8621516608853896,
+            "cell": "2464,1024"
+          },
+          {
+            "row": 2464,
+            "col": 1025,
+            "weight": 0.021476592406655302,
+            "cell": "2464,1025"
+          }
+        ],
+        "native_weighted_height_m": 1371.136602473709,
+        "classes": {
+          "FLM": [
+            5
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "gongga_B_near_peak",
+      "lon": 101.8794102516,
+      "lat": 29.5948329008,
+      "definition": "highest terrain elevation angle in retained final-5km profile (exact endpoint excluded)",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E101_00_DEM",
+        "vertices": [
+          {
+            "row": 1458,
+            "col": 3165,
+            "weight": 0.049046023487576355,
+            "cell": "1458,3165"
+          },
+          {
+            "row": 1458,
+            "col": 3166,
+            "weight": 0.3493968565130535,
+            "cell": "1458,3166"
+          },
+          {
+            "row": 1459,
+            "col": 3165,
+            "weight": 0.07404821648854976,
+            "cell": "1459,3165"
+          },
+          {
+            "row": 1459,
+            "col": 3166,
+            "weight": 0.5275089035108204,
+            "cell": "1459,3166"
+          }
+        ],
+        "native_weighted_height_m": 7434.545737535531,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "reference_height_m": 7434.5457381666,
+      "height_difference_m": 6.310692697297782e-07
+    },
+    {
+      "id": "meili_eye",
+      "definition": "model.sample observer ground: degree-space triangular interpolation",
+      "lon": 98.87596,
+      "lat": 28.44121,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2012,
+            "col": 3154,
+            "weight": 0.5500000000022283,
+            "derived_row": 321,
+            "derived_col": 607,
+            "rounded_height_m": 3436,
+            "cell": "2012,3154"
+          },
+          {
+            "row": 2012,
+            "col": 3152,
+            "weight": 0.271999999993227,
+            "derived_row": 321,
+            "derived_col": 606,
+            "rounded_height_m": 3424,
+            "cell": "2012,3152"
+          },
+          {
+            "row": 2010,
+            "col": 3154,
+            "weight": 0.17800000000454475,
+            "derived_row": 320,
+            "derived_col": 607,
+            "rounded_height_m": 3438,
+            "cell": "2010,3154"
+          }
+        ],
+        "native_weighted_height_m": 3433.0534160157185,
+        "classes": {
+          "FLM": [
+            2
+          ],
+          "EDM": [
+            1
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "eye",
+        "definition": "model.sample observer ground: degree-space triangular interpolation",
+        "lon": 98.87596,
+        "lat": 28.44121,
+        "eye": 1.7,
+        "ground_m": 3433.0920000000906,
+        "mesh_support": {
+          "vertices": [
+            {
+              "row": 321,
+              "col": 607,
+              "weight": 0.5500000000022283,
+              "height_m": 3436
+            },
+            {
+              "row": 321,
+              "col": 606,
+              "weight": 0.271999999993227,
+              "height_m": 3424
+            },
+            {
+              "row": 320,
+              "col": 607,
+              "weight": 0.17800000000454475,
+              "height_m": 3438
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_valley",
+      "definition": "minimum radial height on original camera-plane triangle cut",
+      "lon": 98.83555555621895,
+      "lat": 28.440632717787906,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2012,
+            "col": 3008,
+            "weight": 0.13889166975221567,
+            "derived_row": 321,
+            "derived_col": 534,
+            "rounded_height_m": 2012,
+            "cell": "2012,3008"
+          },
+          {
+            "row": 2014,
+            "col": 3008,
+            "weight": 0.8611083302477863,
+            "derived_row": 322,
+            "derived_col": 534,
+            "rounded_height_m": 1995,
+            "cell": "2014,3008"
+          }
+        ],
+        "native_weighted_height_m": 1997.4113438524014,
+        "classes": {
+          "FLM": [
+            1,
+            5
+          ],
+          "EDM": [
+            2,
+            10
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "valley",
+        "definition": "minimum radial height on original camera-plane triangle cut",
+        "amount": 0,
+        "distance_m": 3952.296141497731,
+        "original_position_m": [
+          -3951.7852308206884,
+          1996.1356233119363,
+          63.54745915716667
+        ],
+        "lon": 98.83555555621895,
+        "lat": 28.440632717787906,
+        "mesh_support": {
+          "face": 424787,
+          "residual_m": 0,
+          "vertices": [
+            {
+              "row": 321,
+              "col": 534,
+              "weight": 0.13889166975221567,
+              "height_m": 2012
+            },
+            {
+              "row": 322,
+              "col": 534,
+              "weight": 0.8611083302477863,
+              "height_m": 1995
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_fold99",
+      "definition": "limiting fold for original valley distance at 99% fill",
+      "lon": 98.8500000002858,
+      "lat": 28.440840465596327,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2012,
+            "col": 3060,
+            "weight": 0.5128373254792525,
+            "derived_row": 321,
+            "derived_col": 560,
+            "rounded_height_m": 2742,
+            "cell": "2012,3060"
+          },
+          {
+            "row": 2014,
+            "col": 3060,
+            "weight": 0.48716267452075035,
+            "derived_row": 322,
+            "derived_col": 560,
+            "rounded_height_m": 2723,
+            "cell": "2014,3060"
+          }
+        ],
+        "native_weighted_height_m": 2732.7604786050797,
+        "classes": {
+          "FLM": [
+            2
+          ],
+          "EDM": [
+            1
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "fold99",
+        "definition": "limiting fold for original valley distance at 99% fill",
+        "amount": 0.99,
+        "distance_m": 2539.9288349299595,
+        "original_position_m": [
+          -2539.324268735721,
+          2732.2378119367063,
+          40.83405745988061
+        ],
+        "lon": 98.8500000002858,
+        "lat": 28.440840465596327,
+        "mesh_support": {
+          "face": 424839,
+          "residual_m": 4.547473508864641e-13,
+          "vertices": [
+            {
+              "row": 321,
+              "col": 560,
+              "weight": 0.5128373254792525,
+              "height_m": 2742
+            },
+            {
+              "row": 322,
+              "col": 560,
+              "weight": 0.48716267452075035,
+              "height_m": 2723
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_first_hit99",
+      "definition": "first surface hit toward original valley distance at 99% fill",
+      "lon": 98.85373747959667,
+      "lat": 28.440893971438275,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2012,
+            "col": 3074,
+            "weight": 0.6091474811345641,
+            "derived_row": 321,
+            "derived_col": 567,
+            "rounded_height_m": 2697,
+            "cell": "2012,3074"
+          },
+          {
+            "row": 2014,
+            "col": 3072,
+            "weight": 0.272536229689313,
+            "derived_row": 322,
+            "derived_col": 566,
+            "rounded_height_m": 2683,
+            "cell": "2014,3072"
+          },
+          {
+            "row": 2014,
+            "col": 3074,
+            "weight": 0.1183162891761229,
+            "derived_row": 322,
+            "derived_col": 567,
+            "rounded_height_m": 2668,
+            "cell": "2014,3074"
+          }
+        ],
+        "native_weighted_height_m": 2689.693540097179,
+        "classes": {
+          "FLM": [
+            2
+          ],
+          "EDM": [
+            1
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "first_hit99",
+        "definition": "first surface hit toward original valley distance at 99% fill",
+        "amount": 0.99,
+        "distance_m": 2174.2522936127466,
+        "original_position_m": [
+          -2173.7202368490703,
+          2689.382378957274,
+          34.95489340807334
+        ],
+        "lon": 98.85373747959667,
+        "lat": 28.440893971438275,
+        "mesh_support": {
+          "face": 424853,
+          "residual_m": 0,
+          "vertices": [
+            {
+              "row": 321,
+              "col": 567,
+              "weight": 0.6091474811345641,
+              "height_m": 2697
+            },
+            {
+              "row": 322,
+              "col": 566,
+              "weight": 0.272536229689313,
+              "height_m": 2683
+            },
+            {
+              "row": 322,
+              "col": 567,
+              "weight": 0.1183162891761229,
+              "height_m": 2668
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_near_peak_blocker",
+      "definition": "limiting original mesh surface toward model summit",
+      "lon": 98.682777787169,
+      "lat": 28.438341974823434,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2020,
+            "col": 2458,
+            "weight": 0.015554515014115089,
+            "derived_row": 325,
+            "derived_col": 259,
+            "rounded_height_m": 6625,
+            "cell": "2020,2458"
+          },
+          {
+            "row": 2022,
+            "col": 2458,
+            "weight": 0.9844454849859084,
+            "derived_row": 326,
+            "derived_col": 259,
+            "rounded_height_m": 6635,
+            "cell": "2022,2458"
+          }
+        ],
+        "native_weighted_height_m": 6634.370702792995,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "near_peak_blocker",
+        "definition": "limiting original mesh surface toward model summit",
+        "amount": 0,
+        "distance_m": 18910.891812003767,
+        "original_position_m": [
+          -18908.447213675798,
+          6606.807391044727,
+          304.06100201628755
+        ],
+        "lon": 98.682777787169,
+        "lat": 28.438341974823434,
+        "mesh_support": {
+          "face": 429517,
+          "residual_m": 0,
+          "vertices": [
+            {
+              "row": 325,
+              "col": 259,
+              "weight": 0.015554515014115089,
+              "height_m": 6625
+            },
+            {
+              "row": 326,
+              "col": 259,
+              "weight": 0.9844454849859084,
+              "height_m": 6635
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_near_peak_first_hit",
+      "definition": "first original mesh surface hit toward model summit",
+      "lon": 98.68299401373606,
+      "lat": 28.438345337535267,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2020,
+            "col": 2460,
+            "weight": 0.02160703402091685,
+            "derived_row": 325,
+            "derived_col": 260,
+            "rounded_height_m": 6613,
+            "cell": "2020,2460"
+          },
+          {
+            "row": 2022,
+            "col": 2458,
+            "weight": 0.6107790297477316,
+            "derived_row": 326,
+            "derived_col": 259,
+            "rounded_height_m": 6635,
+            "cell": "2022,2458"
+          },
+          {
+            "row": 2022,
+            "col": 2460,
+            "weight": 0.3676139362313516,
+            "derived_row": 326,
+            "derived_col": 260,
+            "rounded_height_m": 6604,
+            "cell": "2022,2460"
+          }
+        ],
+        "native_weighted_height_m": 6622.718715313986,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "near_peak_first_hit",
+        "definition": "first original mesh surface hit toward model summit",
+        "amount": 0,
+        "distance_m": 18889.689853141663,
+        "original_position_m": [
+          -18887.247995576723,
+          6595.154283424845,
+          303.7201038227804
+        ],
+        "lon": 98.68299401373606,
+        "lat": 28.438345337535267,
+        "mesh_support": {
+          "face": 429519,
+          "residual_m": 9.094947017729282e-13,
+          "vertices": [
+            {
+              "row": 325,
+              "col": 260,
+              "weight": 0.02160703402091685,
+              "height_m": 6613
+            },
+            {
+              "row": 326,
+              "col": 259,
+              "weight": 0.6107790297477316,
+              "height_m": 6635
+            },
+            {
+              "row": 326,
+              "col": 260,
+              "weight": 0.3676139362313516,
+              "height_m": 6604
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_summit",
+      "definition": "retained native sample named by public/data/meili.json",
+      "lon": 98.68222222222222,
+      "lat": 28.438333333333333,
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2022,
+            "col": 2456,
+            "weight": 1,
+            "derived_row": 326,
+            "derived_col": 258,
+            "rounded_height_m": 6636,
+            "cell": "2022,2456"
+          }
+        ],
+        "native_weighted_height_m": 6635.61181640625,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      },
+      "mesh_point": {
+        "id": "summit",
+        "definition": "retained native sample named by public/data/meili.json",
+        "lon": 98.68222222222222,
+        "lat": 28.438333333333333,
+        "height": 6636,
+        "row": 326,
+        "col": 258,
+        "mesh_support": {
+          "vertices": [
+            {
+              "row": 326,
+              "col": 258,
+              "weight": 1,
+              "height_m": 6636
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meili_native_summit",
+      "lon": 98.6825,
+      "lat": 28.438333333333333,
+      "definition": "native local maximum before stride two; not the displayed summit vertex",
+      "support": {
+        "tile": "Copernicus_DSM_COG_10_N28_00_E098_00_DEM",
+        "vertices": [
+          {
+            "row": 2022,
+            "col": 2457,
+            "weight": 1.0,
+            "cell": "2022,2457"
+          }
+        ],
+        "native_weighted_height_m": 6636.88818359375,
+        "classes": {
+          "FLM": [
+            7
+          ],
+          "EDM": [
+            2
+          ]
+        }
+      }
+    }
+  ],
+  "cells": {
+    "Copernicus_DSM_COG_10_N29_00_E101_00_DEM": [
+      {
+        "row": 1458,
+        "col": 3165,
+        "lon": 101.87916666666666,
+        "lat": 29.595,
+        "DEM": 7437.5244140625,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1458,
+        "col": 3166,
+        "lon": 101.87944444444445,
+        "lat": 29.595,
+        "DEM": 7434.98095703125,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1459,
+        "col": 3165,
+        "lon": 101.87916666666666,
+        "lat": 29.594722222222224,
+        "DEM": 7436.64013671875,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1459,
+        "col": 3166,
+        "lon": 101.87944444444445,
+        "lat": 29.594722222222224,
+        "DEM": 7433.6865234375,
+        "FLM": 7,
+        "EDM": 2
+      }
+    ],
+    "Copernicus_DSM_COG_10_N29_00_E102_00_DEM": [
+      {
+        "row": 2466,
+        "col": 1016,
+        "lon": 102.28222222222222,
+        "lat": 29.315,
+        "DEM": 1247.2728271484375,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2466,
+        "col": 1017,
+        "lon": 102.2825,
+        "lat": 29.315,
+        "DEM": 1275.2476806640625,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2467,
+        "col": 1016,
+        "lon": 102.28222222222222,
+        "lat": 29.314722222222223,
+        "DEM": 1263.8162841796875,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2467,
+        "col": 1017,
+        "lon": 102.2825,
+        "lat": 29.314722222222223,
+        "DEM": 1290.8828125,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 1931,
+        "col": 249,
+        "lon": 102.06916666666666,
+        "lat": 29.46361111111111,
+        "DEM": 4434.7060546875,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1931,
+        "col": 250,
+        "lon": 102.06944444444444,
+        "lat": 29.46361111111111,
+        "DEM": 4424.7255859375,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1932,
+        "col": 249,
+        "lon": 102.06916666666666,
+        "lat": 29.463333333333335,
+        "DEM": 4425.61328125,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 1932,
+        "col": 250,
+        "lon": 102.06944444444444,
+        "lat": 29.463333333333335,
+        "DEM": 4407.6953125,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2466,
+        "col": 1027,
+        "lon": 102.28527777777778,
+        "lat": 29.315,
+        "DEM": 1316.959716796875,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2466,
+        "col": 1028,
+        "lon": 102.28555555555556,
+        "lat": 29.315,
+        "DEM": 1290.8740234375,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2467,
+        "col": 1027,
+        "lon": 102.28527777777778,
+        "lat": 29.314722222222223,
+        "DEM": 1293.3656005859375,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2467,
+        "col": 1028,
+        "lon": 102.28555555555556,
+        "lat": 29.314722222222223,
+        "DEM": 1273.2957763671875,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2465,
+        "col": 1026,
+        "lon": 102.285,
+        "lat": 29.315277777777776,
+        "DEM": 1356.085205078125,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2465,
+        "col": 1027,
+        "lon": 102.28527777777778,
+        "lat": 29.315277777777776,
+        "DEM": 1334.0853271484375,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2466,
+        "col": 1026,
+        "lon": 102.285,
+        "lat": 29.315,
+        "DEM": 1343.7332763671875,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2463,
+        "col": 1024,
+        "lon": 102.28444444444445,
+        "lat": 29.315833333333334,
+        "DEM": 1375.0023193359375,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2463,
+        "col": 1025,
+        "lon": 102.28472222222223,
+        "lat": 29.315833333333334,
+        "DEM": 1376.66650390625,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2464,
+        "col": 1024,
+        "lon": 102.28444444444445,
+        "lat": 29.315555555555555,
+        "DEM": 1370.6929931640625,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2464,
+        "col": 1025,
+        "lon": 102.28472222222223,
+        "lat": 29.315555555555555,
+        "DEM": 1367.779052734375,
+        "FLM": 5,
+        "EDM": 2
+      }
+    ],
+    "Copernicus_DSM_COG_10_N28_00_E098_00_DEM": [
+      {
+        "row": 2012,
+        "col": 3154,
+        "lon": 98.87611111111111,
+        "lat": 28.441111111111113,
+        "DEM": 3436.001220703125,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2012,
+        "col": 3152,
+        "lon": 98.87555555555555,
+        "lat": 28.441111111111113,
+        "DEM": 3423.71044921875,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2010,
+        "col": 3154,
+        "lon": 98.87611111111111,
+        "lat": 28.441666666666666,
+        "DEM": 3438.221923828125,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2012,
+        "col": 3008,
+        "lon": 98.83555555555556,
+        "lat": 28.441111111111113,
+        "DEM": 2012.361328125,
+        "FLM": 5,
+        "EDM": 2
+      },
+      {
+        "row": 2014,
+        "col": 3008,
+        "lon": 98.83555555555556,
+        "lat": 28.440555555555555,
+        "DEM": 1995.0,
+        "FLM": 1,
+        "EDM": 10
+      },
+      {
+        "row": 2012,
+        "col": 3060,
+        "lon": 98.85,
+        "lat": 28.441111111111113,
+        "DEM": 2741.9921875,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2014,
+        "col": 3060,
+        "lon": 98.85,
+        "lat": 28.440555555555555,
+        "DEM": 2723.042236328125,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2012,
+        "col": 3074,
+        "lon": 98.85388888888889,
+        "lat": 28.441111111111113,
+        "DEM": 2696.7880859375,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2014,
+        "col": 3072,
+        "lon": 98.85333333333334,
+        "lat": 28.440555555555555,
+        "DEM": 2683.242431640625,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2014,
+        "col": 3074,
+        "lon": 98.85388888888889,
+        "lat": 28.440555555555555,
+        "DEM": 2668.02734375,
+        "FLM": 2,
+        "EDM": 1
+      },
+      {
+        "row": 2020,
+        "col": 2458,
+        "lon": 98.68277777777777,
+        "lat": 28.43888888888889,
+        "DEM": 6625.44580078125,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2022,
+        "col": 2458,
+        "lon": 98.68277777777777,
+        "lat": 28.438333333333333,
+        "DEM": 6634.51171875,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2020,
+        "col": 2460,
+        "lon": 98.68333333333334,
+        "lat": 28.43888888888889,
+        "DEM": 6613.40625,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2022,
+        "col": 2460,
+        "lon": 98.68333333333334,
+        "lat": 28.438333333333333,
+        "DEM": 6603.67236328125,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2022,
+        "col": 2456,
+        "lon": 98.68222222222222,
+        "lat": 28.438333333333333,
+        "DEM": 6635.61181640625,
+        "FLM": 7,
+        "EDM": 2
+      },
+      {
+        "row": 2022,
+        "col": 2457,
+        "lon": 98.6825,
+        "lat": 28.438333333333333,
+        "DEM": 6636.88818359375,
+        "FLM": 7,
+        "EDM": 2
+      }
+    ]
+  },
+  "source_versions": {
+    "src/model.js": "fd3da2e12880e873475f3fd2e287357ae0793afe2063405df4db1306fd2e7860",
+    "src/mesh-section.js": "4d1ffac56c9d81de9135f51b0b17033cc78d629bb0cbd2fa5c9487d229b17de9",
+    "scripts/build_terrain.py": "d344f10205ac39029cfd1e7290f99de33c37cfe8d8019cad52571050162f50e7"
+  }
+}

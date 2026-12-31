@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "inputs": [
+    {
+      "file": "research/world/article4_photos.json",
+      "sha256": "369d43bde14aaaced4d9e387c074bcecced6a5038c1be0fee54e6f9b22a44057",
+      "bytes": 48601
+    },
+    {
+      "file": "research/world/petersburg/comparison.json",
+      "sha256": "886f280355a94f008d9f6d584df343ac97260ef995c0256f76eee92a24152c28",
+      "bytes": 3615
+    },
+    {
+      "file": "research/world/petersburg/contours.json",
+      "sha256": "bc3041a529f082079a804d45b1f8eef59e29102d5a6b36bb2cdd72a5a526e04a",
+      "bytes": 138039
+    },
+    {
+      "file": "research/world/petersburg/harbor-map.json",
+      "sha256": "8e5df2c84d53b2bb9d1d58a12235227be3fb80bf8cb8bee9c6988676351964c8",
+      "bytes": 1841
+    },
+    {
+      "file": "research/world/petersburg/profiles.json",
+      "sha256": "055a33668104f943266cdf94574b96d66a0aa991fa068fcb38eb68516c7b51c8",
+      "bytes": 162128
+    },
+    {
+      "file": "research/world/petersburg/sources.json",
+      "sha256": "922d6031794649874e31eaeb01124b2d2271121a75e058fd90cb7d301b223caf",
+      "bytes": 4502
+    },
+    {
+      "file": "research/world/petersburg/terrain.json",
+      "sha256": "daec79e07e4be2ef9802bd9dde75be23d9a0e2a9d4ad57dd0d1b9465e6ab3b72",
+      "bytes": 5871
+    }
+  ]
+}

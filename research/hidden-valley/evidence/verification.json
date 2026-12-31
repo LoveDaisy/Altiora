@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "zeroAmplitudeExact": true,
+  "unchangedVerticesExact": true,
+  "syntheticRayRasterAndNearClip": true,
+  "coverage": {
+    "touchedTriangles": 435,
+    "vertices": 190,
+    "supportMinAlong": 3461.551895837432,
+    "foregroundMaxAlong": 2980.694052764931,
+    "foregroundTriangles": 715,
+    "sweptAngularArea": 0.03635534482852215,
+    "uncoveredAngularArea": 0.0,
+    "coverage": true,
+    "paddedCoverage": true,
+    "paddedUncoveredArea": 0.0,
+    "padding": 1e-06,
+    "angularMargin": 0.009659747039422531,
+    "angularBounds": [
+      -0.12774106798891685,
+      -0.5461771722149744,
+      0.1289640855326224,
+      -0.2710286663748035
+    ]
+  },
+  "applicationComparison": {
+    "vertices": 430311,
+    "maxVertexCoordinateErrorMetres": 0.0,
+    "sectionPoints": 698,
+    "maxSectionCoordinateErrorMetres": 1.0913936421275139e-11,
+    "eyeErrorMetres": 0.0,
+    "peakExact": true,
+    "cameraProjectionMaxError": 1.0913936421275139e-11,
+    "cameraProjectionPoints": 41
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "selection_sequence": "GLO90 selection → uniform GLO30 evaluation → regional/global Pareto membership → editorial photo search; photographs never alter scientific sample selection",
+  "coldness_scope": "Editorial judgement relative to Articles 1–2, not an objective tourism measure; all names absent from those kits",
+  "candidates": [
+    {
+      "geonameid": 3169851,
+      "region": "alps",
+      "label_zh": "普雷圣迪迪耶",
+      "frontier_scope": "regional",
+      "photo_status": "实拍已找到",
+      "assessment": "仅 258 人的目录点进入阿尔卑斯区域精算前沿；街灯、民居与勃朗峰雪墙同框。原页坐标用于配对示意，摄影机高度未知。"
+    },
+    {
+      "geonameid": 2661209,
+      "region": "alps",
+      "label_zh": "沙拉",
+      "frontier_scope": "regional",
+      "photo_status": "实拍已找到",
+      "assessment": "1156 人的谷底聚落进入区域前沿；公共面包炉、葡萄园与对岸山墙保留生活尺度。原图 EXIF 磁方向不可信，按山体地理位置配对西北向。"
+    },
+    {
+      "geonameid": 6534731,
+      "region": "alps",
+      "label_zh": "萨莫拉科",
+      "frontier_scope": "regional",
+      "photo_status": "实拍已找到 · 街道参考配对",
+      "assessment": "运河原页明确为 Samolaco 市镇 Somaggia，房屋与西侧谷壁同框；地图街道交叉点及南向运河轴用于示意，非目录中心、非已知摄影机 GPS。原图没有记录朝向，配对限于同一谷壁，不能逐峰或逐像素对齐。"
+    },
+    {
+      "geonameid": 6380208,
+      "region": "andes",
+      "label_zh": "通帕",
+      "frontier_scope": "regional",
+      "photo_status": "实拍缺口",
+      "assessment": "891 人的秘鲁村落进入安第斯区域前沿，约 3.7 千米可见高差。找到的地方照片许可不足；不借用同名山谷或邻村照片。"
+    },
+    {
+      "geonameid": 1252578,
+      "region": "himalaya",
+      "label_zh": "加萨",
+      "frontier_scope": "regional",
+      "photo_status": "实拍缺口",
+      "assessment": "548 人的山地聚落在区域前沿；已核验开放许可的宗堡雪景没有清楚显示本次主山墙，故不计闭环。"
+    },
+    {
+      "geonameid": 1179082,
+      "region": "kpt",
+      "label_zh": "加库奇",
+      "frontier_scope": "regional",
+      "photo_status": "实拍缺口",
+      "assessment": "一万人的河谷节点进入区域前沿；若干开放图有明显水印，另一些云雾遮山或地名位置不符。保留线索，不裁水印或搬用邻近河谷。"
+    },
+    {
+      "geonameid": 6534765,
+      "region": "alps",
+      "label_zh": "瓦尔萨瓦朗什",
+      "frontier_scope": "regional",
+      "photo_status": "实拍缺口",
+      "assessment": "180 人的目录点有较大的抬头仰角。美丽的谷地照片多在其他村落或高处，仍缺目录聚落附近、同方向的明确生活视角。"
+    }
+  ],
+  "archetypes": [
+    {
+      "geonameid": 1849876,
+      "label_zh": "平原远墙 · 富山"
+    },
+    {
+      "geonameid": 3911925,
+      "label_zh": "高地都市 · 拉巴斯"
+    },
+    {
+      "geonameid": 6534731,
+      "label_zh": "深谷村镇 · 萨莫拉科"
+    },
+    {
+      "geonameid": 3874997,
+      "label_zh": "滨水聚落 · 艾森港"
+    }
+  ],
+  "terrain_plates": [
+    {
+      "file": "terrain01_pre_saint_didier.png",
+      "geonameid": 3169851,
+      "caption": "普雷圣迪迪耶：街区之外的勃朗峰雪墙",
+      "camera_lat": 45.765787,
+      "camera_lon": 6.984043,
+      "position_basis": "原页坐标 · 假定 2 米眼高",
+      "azimuth_deg": 321,
+      "hfov_deg": 75,
+      "pitch_deg": 11,
+      "max_dist_m": 27000,
+      "photo_pairing_scope": "Source-page camera coordinates; northwest Mont Blanc wall. Original height and lens unknown; no pixel-level or exact camera reconstruction."
+    },
+    {
+      "file": "terrain02_charrat.png",
+      "geonameid": 2661209,
+      "caption": "沙拉：越过葡萄园，山墙抬起",
+      "camera_lat": 46.123553,
+      "camera_lon": 7.141519,
+      "position_basis": "原页坐标 · 假定 2 米眼高",
+      "azimuth_deg": 310,
+      "hfov_deg": 75,
+      "pitch_deg": 10,
+      "max_dist_m": 18000,
+      "photo_pairing_scope": "Source-page coordinates; northwest Grand Chavalard valley wall, with the 310-degree framing inferred from the mountain position near the photograph right edge. EXIF magnetic heading 57 degrees contradicts geography and is not trusted. Original camera height/lens unknown; 30m foreground can differ substantially."
+    },
+    {
+      "file": "terrain03_samolaco.png",
+      "geonameid": 6534731,
+      "caption": "萨莫拉科：宽谷里抬头的距离",
+      "hfov_deg": 75,
+      "pitch_deg": 12,
+      "max_dist_m": 25000,
+      "camera_lat": 46.253914,
+      "camera_lon": 9.42155,
+      "position_basis": "原页街道参考 · 推定朝向",
+      "azimuth_deg": 177,
+      "photo_pairing_scope": "Same Samolaco municipality, Somaggia hamlet. Source names Via dell’Orto. Canal crossing is a map reference, not recorded camera GPS. Southward canal axis inferred by comparing the more distant western valley wall with terrain and afternoon backlighting; source lacks recorded heading. Not the benchmark primary direction 65 degrees; no exact lens/height reconstruction.",
+      "photo_direction_basis": {
+        "source_street_url": "https://www.openstreetmap.org/way/134577805",
+        "canal_geometry_url": "https://www.openstreetmap.org/way/650583685",
+        "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+        "camera_location_status": "inferred street reference; exact position unverified",
+        "bearing_status": "inferred southward canal axis after checking wall distance/shape and afternoon backlighting; not recorded in photograph"
+      }
+    },
+    {
+      "file": "terrain04_toyama.png",
+      "geonameid": 1849876,
+      "caption": "富山：平原尽头的远墙",
+      "hfov_deg": 45,
+      "pitch_deg": 2.5,
+      "max_dist_m": 85000
+    },
+    {
+      "file": "terrain05_la_paz.png",
+      "geonameid": 3911925,
+      "caption": "拉巴斯：都市盆地之上的雪山",
+      "hfov_deg": 65,
+      "pitch_deg": 5,
+      "max_dist_m": 70000
+    },
+    {
+      "file": "terrain06_puerto_aysen.png",
+      "geonameid": 3874997,
+      "caption": "艾森港：河口与湿润的山墙",
+      "hfov_deg": 75,
+      "pitch_deg": 8,
+      "max_dist_m": 25000
+    },
+    {
+      "file": "terrain07_crans_montana.png",
+      "geonameid": 6559506,
+      "caption": "克朗蒙大拿：高台步道之外的瓦莱雪墙",
+      "position_basis": "GeoNames 高台参考点 · 与实拍同聚落不同眼位",
+      "azimuth_deg": 149,
+      "hfov_deg": 55,
+      "pitch_deg": 4,
+      "max_dist_m": 50000,
+      "near_clip_m": 120,
+      "photo_pairing_scope": "Same Crans-Montana terrace and southeast Valais snow-wall sector. Rendering uses the calibrated GeoNames centroid, not the photo walking-path coordinates (46.311011,7.460918); forest hides the photograph’s valley bottom. No exact pose or full-gorge photographic proof. Near 120m excluded only from rendered surface intersections."
+    },
+    {
+      "file": "terrain08_karimabad.png",
+      "geonameid": 1183614,
+      "caption": "卡里马巴德：梯田与河槽前方的雪山",
+      "position_basis": "GeoNames 聚落参考点 · 实拍无 GPS",
+      "azimuth_deg": 187,
+      "hfov_deg": 65,
+      "pitch_deg": 10,
+      "max_dist_m": 45000,
+      "near_clip_m": 120,
+      "photo_pairing_scope": "Same source-named Karimabad settlement and Rakaposhi–Diran mountain sector. Photograph has no camera GPS; the GeoNames centroid is a terrain reference, not exact co-location. No per-peak pixel alignment or lens reconstruction; near 120m excluded from rendering only."
+    }
+  ],
+  "abyss_discoveries": [
+    {
+      "geonameid": 6559506,
+      "region": "alps",
+      "label_zh": "克朗蒙大拿",
+      "photo_status": "开放实拍已核验 · 同聚落不同眼位",
+      "assessment": "固定主扇区下方可见落差约 869 米。原页有生活步道坐标，向东南雪墙；前景林木遮住谷底，实拍只支持高台面向雪墙，不能当作完整峡谷或目录眼位复原。"
+    },
+    {
+      "geonameid": 1183614,
+      "region": "kpt",
+      "label_zh": "卡里马巴德",
+      "photo_status": "开放实拍已核验 · 聚落与方向闭合",
+      "assessment": "固定主扇区下方可见落差约 324 米，前方同时露出雪山。原图保留房屋、梯田、河槽与 Rakaposhi—Diran 方向；原页没有相机 GPS，配对为聚落参考点，不声称摄影机共址。"
+    }
+  ]
+}

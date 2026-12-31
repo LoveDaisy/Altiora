@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "stations": 13,
+  "controls": 1,
+  "independent_pairs": 28,
+  "replayed_witnesses": 84,
+  "coverage": [
+    {
+      "id": "s00",
+      "distance_from_A_m": 0.0,
+      "horizon10_distance_m": 153.7,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 146135,
+      "upper10_deg": 14.664000231772661,
+      "upper10_representative_distance_m": 154,
+      "upper10_representative_height_m": 1404,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s01",
+      "distance_from_A_m": 5.458786365119652,
+      "horizon10_distance_m": 156.58,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 148967,
+      "upper10_deg": 13.548000222072005,
+      "upper10_representative_distance_m": 158,
+      "upper10_representative_height_m": 1401,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s02",
+      "distance_from_A_m": 10.91757272932046,
+      "horizon10_distance_m": 159.46,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 152322,
+      "upper10_deg": 12.468000212684274,
+      "upper10_representative_distance_m": 160,
+      "upper10_representative_height_m": 1398,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s03",
+      "distance_from_A_m": 13.6469659113853,
+      "horizon10_distance_m": 160.9,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 153488,
+      "upper10_deg": 11.904000207781792,
+      "upper10_representative_distance_m": 162,
+      "upper10_representative_height_m": 1397,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s04",
+      "distance_from_A_m": 16.37635909409641,
+      "horizon10_distance_m": 162.34,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 154776,
+      "upper10_deg": 11.20800020173192,
+      "upper10_representative_distance_m": 164,
+      "upper10_representative_height_m": 1395,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s05",
+      "distance_from_A_m": 19.105752276659487,
+      "horizon10_distance_m": 173.82,
+      "far_visible": false,
+      "columns": 1201,
+      "runs": 156522,
+      "upper10_deg": 10.548000195994973,
+      "upper10_representative_distance_m": 174,
+      "upper10_representative_height_m": 1395,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s06",
+      "distance_from_A_m": 21.835145458652022,
+      "horizon10_distance_m": 25494.6,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 158666,
+      "upper10_deg": 10.404000194743276,
+      "upper10_representative_distance_m": 25480,
+      "upper10_representative_height_m": 6096,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s07",
+      "distance_from_A_m": 32.752718187375685,
+      "horizon10_distance_m": 25502.1,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 168898,
+      "upper10_deg": 10.404000194743276,
+      "upper10_representative_distance_m": 25520,
+      "upper10_representative_height_m": 6103,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s08",
+      "distance_from_A_m": 43.67029091800659,
+      "horizon10_distance_m": 25509.65,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 176507,
+      "upper10_deg": 10.392000194638968,
+      "upper10_representative_distance_m": 25480,
+      "upper10_representative_height_m": 6091,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s09",
+      "distance_from_A_m": 54.587863646090426,
+      "horizon10_distance_m": 25517.15,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 185903,
+      "upper10_deg": 10.392000194638968,
+      "upper10_representative_distance_m": 25520,
+      "upper10_representative_height_m": 6101,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s10",
+      "distance_from_A_m": 65.50543637606,
+      "horizon10_distance_m": 25524.65,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 193222,
+      "upper10_deg": 10.38000019453466,
+      "upper10_representative_distance_m": 25520,
+      "upper10_representative_height_m": 6099,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s11",
+      "distance_from_A_m": 76.4230091047704,
+      "horizon10_distance_m": 25532.2,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 199882,
+      "upper10_deg": 10.368000194430351,
+      "upper10_representative_distance_m": 25520,
+      "upper10_representative_height_m": 6097,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "s12",
+      "distance_from_A_m": 87.34058183482972,
+      "horizon10_distance_m": 25539.7,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 205880,
+      "upper10_deg": 10.356000194326043,
+      "upper10_representative_distance_m": 25520,
+      "upper10_representative_height_m": 6094,
+      "quantum_deg": 0.012000000104308128
+    },
+    {
+      "id": "A_raised_to_B_eye",
+      "distance_from_A_m": 0.0,
+      "horizon10_distance_m": 25479.6,
+      "far_visible": true,
+      "columns": 1201,
+      "runs": 154034,
+      "upper10_deg": 10.38000019453466,
+      "upper10_representative_distance_m": 25480,
+      "upper10_representative_height_m": 6100,
+      "quantum_deg": 0.012000000104308128
+    }
+  ],
+  "sensitivity": {
+    "independent_pairs": 24,
+    "eye_height_cases": 12,
+    "radial_phase_cases": 40
+  },
+  "negative_controls_rejected": [
+    "identity",
+    "target",
+    "visibility",
+    "witness"
+  ]
+}

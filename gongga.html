@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#eef1ef" />
+  <title>沿山梁，看贡嘎露出与消失 · Altiora</title>
+  <link rel="icon" href="/favicon.svg" />
+</head>
+<body>
+  <main>
+    <header data-altiora-nav data-mountain="gongga" data-method="#method-title"></header>
+    <div class="intro"><h1>贡嘎</h1><p>走 25 米，挡山的坡会换多远？</p></div>
+    <div class="explorer" data-ui>
+      <section class="scene-section" aria-labelledby="scene-title">
+        <div class="scene-heading"><h2 id="scene-title">同一视场，看见多少</h2><label class="check"><input id="hidden" type="checkbox" />透视轮廓（被挡也显示）</label></div>
+        <div class="view-tabs" role="group" aria-label="选择山景放大层级"><button id="overview-tab" aria-pressed="true">共同视场</button><button id="detail-tab" aria-pressed="false">中心放大</button></div>
+        <div class="scenes">
+          <figure class="overview"><canvas id="view" role="img" aria-label="真实表面模型生成的同角度山景"></canvas><figcaption><strong>共同视场 8° × 4°</strong> · 仰角 5–9°，白框对应中心放大。</figcaption></figure>
+          <figure class="detail"><canvas id="detail" role="img" aria-label="中心方向二度等角放大山景"></canvas><figcaption><strong>中心放大 2° × 2°</strong> · 仰角 6–8°，横纵同角比例。</figcaption></figure>
+        </div>
+        <div class="legend"><span><i class="terrain near"></i>近坡</span><span><i class="terrain far"></i>远脊</span><span><i class="terrain mass"></i>目标山体表面</span><span><i class="diamond"></i>7508.9 m 假设点</span><span><i class="control"></i>挡山的地形</span></div>
+        <p id="picked" class="picked">点山景量取该方向第一表面（采样）；挡山读数取目标方向的最大仰角前景坡，距离可不同。</p>
+      </section>
+
+      <aside class="walk" aria-labelledby="walk-title">
+        <div class="station-head"><h2 id="walk-title">切换站位</h2><output id="position" for="station">A · 0 m</output><button data-offset="0" id="reset">复位 A</button></div>
+        <div class="stops" aria-label="关键站位"><button data-offset="-100">−100</button><button data-offset="0">A</button><button data-offset="175">+175</button><button data-offset="200">+200</button><button data-offset="225">+225</button><button data-offset="300">B</button></div>
+        <div class="slider-row"><button id="west" aria-label="向西移动 25 米">←</button><input id="station" type="range" min="-300" max="450" step="25" value="0" aria-label="距 A 点的东西偏移，米" aria-describedby="station-help" /><button id="east" aria-label="向东移动 25 米">→</button></div>
+        <div class="range-labels"><span>西 −300 m</span><span>东 +450 m</span></div>
+        <p id="station-help" class="caption">31 个虚拟站位，每站 25 m。试试 +175 → +200；不是行走路线或定位精度。</p>
+        <div class="reading" aria-live="polite"><dl>
+          <div class="lead-reading"><dt>最大仰角前景坡离你</dt><dd id="control-distance">—</dd></div>
+          <div><dt>中心表面轮廓露出</dt><dd id="surface-margin">—</dd></div>
+          <div><dt>假设点 − 前景角差</dt><dd id="margin">—</dd></div>
+        </dl><p id="explanation"></p></div>
+        <p class="caption">1° = 60′（角分）。菱形仅标假设点方向，不能确认真峰可见。</p>
+        <p id="status" role="status">正在读取 A 点地形…</p>
+        <details class="numbers"><summary>当前站位的更多读数</summary><p>到目标 / 地面高差：<span id="relief">—</span></p></details>
+      </aside>
+
+      <section class="context" aria-label="当前站位的遮挡解释">
+        <figure class="profile-panel"><h2>沿目标方向，哪道坡挡住你</h2><canvas id="profile" role="img" aria-label="到贡嘎的地形剖面和点目标视线"></canvas><figcaption id="profile-caption"></figcaption></figure>
+        <figure class="angle-panel"><h2>坡面超出视场了吗</h2><canvas id="angle" role="img" aria-label="零至六十度仰角位置尺，标示共同视场5至9度、中心放大6至8度与控制地形方向"></canvas><figcaption id="angle-caption"></figcaption></figure>
+      </section>
+    </div>
+    <p class="note">山景横纵同角比例，无高差夸张。地形来自 Copernicus GLO-30 表面模型（DSM），配色与光影为示意；全遮挡时保留真实坡面。透视虚线不表示可见。</p>
+    <section class="analysis" aria-label="全剖线角差对照"><h2>窗口在哪里关上</h2><p>点目标 − 前景，有符号角差。点击曲线切站；连线只连接离散站位，25 m 站距不增加地形精度。</p><canvas id="curve" role="img" aria-label="全剖线有符号前景角差，含零附近放大"></canvas></section>
+
+    <section class="method" aria-labelledby="method-title">
+      <h2 id="method-title">数据与方法 · 这条线能回答什么</h2>
+      <p class="source-boundary">A 眼位混合 SRTM30 / SRTM30plus 填补，约 26.45 km 的控制脊来自 SRTM30plus；B 眼位与近坡含 SRTM30 填补。它们支持的是这个混合 GLO 表面上的虚拟对照，未验证现场窄窗或可达站位。</p>
+      <p class="cross-view-note">共同视场与中心放大各自固定，在本站内切站比较。三座山的视场和投影不同，不能直接跨图比山高。</p>
+      <div class="method-columns"><div><p>这是表面模型上的虚拟平移，不是徒步路线。眼睛在 DSM 表面之上 2 米，默认折射系数 k = 0.13。前景角差是 7508.9 米假设点目标的仰角，减去目标 5 公里归属圆之前的最高地形仰角。</p><p>西侧约 12 公里外的山脊、A 点约 26 公里外的远脊、东侧几十米内的近坡，先后控制这个窗口。B 的近坡升到约 47°，超过山景上边界；整个视场仍应被它填满。</p></div><div><p><a href="https://www.forestry.gov.cn/c/www/kjkjxw/529581.jhtml" target="_blank" rel="noreferrer">公告峰高 7508.9 米</a>与本 DSM 最高像元 7437.52 米相差 71.38 米。画面没有把表面抬到公告峰高；但 DSM 峰顶和近峰山体本身也来自 SRTM30plus 填补。A 的 DSM 近侧轮廓可露出，但最高像元这个点会被自身近侧坡面轻微遮挡；不能据此宣称真实峰尖已可见。</p><p>原生像元约 27 × 31 米；5 米视线采样与 25 米站距不增加实测精度。公告高程与 EGM2008 的严格转换未完成；临界站位、近坡、林木和可达性都需要更好的资料。</p></div></div>
+      <details><summary>计算条件、数据身份与复现</summary><div id="source-details"></div><p>关键点支持与类别见仓库 <code>research/terrain-sources/README.md</code> 和 <code>research/terrain-sources/evidence/points.json</code>。这是有限关键点核验，不是全视线来源普查，类别不代表误差概率。完整方法、许可、源 URL、验证记录和再生成入口见仓库 <code>docs/gongga/README.md</code> 与 <code>research/gongga/</code>。正常观看仅请求本地资源，不需要原始 COG 或外网。</p></details>
+      <p class="attribution">© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. 派生说明见 <a href="/gongga/NOTICE.txt">本地数据声明</a>。数据遵循 <a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" target="_blank" rel="noreferrer">Copernicus DEM 使用许可</a>，含来源署名与责任限制。负责 Copernicus 计划的组织不对本数据的任何使用承担责任；派生模拟不保证精确性、适用性或通行安全。</p>
+      <a class="return-link" href="#" data-return-scene>↑ 回到山景与操作</a>
+    </section>
+  </main>
+  <noscript>此地形场景需要 JavaScript。请通过根目录 npm run dev 打开 /gongga.html。</noscript>
+  <script type="module" src="/src/gongga/main.js"></script>
+</body>
+</html>

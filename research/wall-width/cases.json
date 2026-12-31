@@ -1,0 +1,49 @@
+{
+  "baselineSha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "units": "metres; along/side from sea-level spherical local coordinates",
+  "support": {
+    "sideInner": 700,
+    "sideFull": 1700,
+    "sidePlateau": 6500,
+    "sideOuter": 8500,
+    "alongStart": 14500,
+    "alongFull": 17000,
+    "alongPlateau": 21000,
+    "alongEnd": 24000
+  },
+  "cases": {
+    "real": {
+      "mode": "baseline"
+    },
+    "narrow": {
+      "mode": "lower",
+      "metres": 1500
+    },
+    "wall": {
+      "mode": "raiseTo",
+      "metres": 6400
+    }
+  },
+  "camera": {
+    "pitchDegrees": 2,
+    "verticalFovDegrees": 38,
+    "width": 1200,
+    "height": 600,
+    "nearMetres": 0.5,
+    "farMetres": 90000
+  },
+  "azimuthHalfSpanDegrees": 60,
+  "azimuthStepsDegrees": [
+    0.05,
+    0.025
+  ],
+  "relativeHeightThresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "metadataSha256": "bf33346f6e6059965050fd6c1b6b6d702e246559fa1879d6af7414e97efed455"
+}

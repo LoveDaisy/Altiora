@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>填平眼前的峡谷 · Altiora</title>
+    <meta
+      name="description"
+      content="站在飞来寺附近，固定视点，亲手填谷。真实高程驱动的梅里雪山交互实验。"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header data-altiora-nav data-mountain="meili" data-method="#notes"></header>
+    <main>
+      <div class="intro">
+        <div>
+          <h1>梅里雪山</h1>
+          <p>
+            眼前的峡谷，是怎样被遮住的？
+          </p>
+        </div>
+        <span class="experiment">表面模型 · 假想填谷</span>
+      </div>
+      <div class="explorer" data-ui>
+      <div class="mountain-column">
+      <section class="scene" aria-label="卡瓦格博固定相机地形画面">
+        <div id="viewport">
+          <div id="loading" role="status">正在展开梅里雪山地形…</div>
+        </div>
+        <div id="peak-label">卡瓦格博方向<i></i></div>
+        <button
+          id="scene-pick"
+          aria-label="沿山景中线点选当前可见表面"
+          title="沿中线上下点选山景落点"
+        ></button>
+        <button id="sight-marker" aria-label="选中这条方向在山景中的首次落点">
+          <i></i><span id="sight-marker-text"></span>
+        </button>
+      </section>
+      <div class="scene-caption"><span id="view-label">飞来寺附近 → 卡瓦格博</span><span id="state-label">原始地形</span><button id="enlarge" aria-pressed="false">展开山景</button></div>
+      <p class="scene-note">GLO 派生表面 · 示意雪色与光影 · 高差不夸张 · 固定相机</p>
+      </div>
+      <aside class="workbench" aria-label="填谷与视线操作台">
+      <section class="control" aria-label="填谷控制">
+        <div class="mode-row" role="group" aria-label="实验范围"><button id="mode-overall" aria-pressed="true">整体填谷</button><button id="mode-local" aria-pressed="false">局部挖填</button><button id="mode-wall" aria-pressed="false">山脊两翼</button></div>
+        <div id="overall-controls">
+        <div class="slider-title">
+          <label for="fill">抬升眼前的谷地</label
+          ><output id="fill-value" for="fill">0%</output>
+        </div>
+        <div class="slider-row">
+          <span>原始</span
+          ><input
+            id="fill"
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+            step="0.01"
+            disabled
+            aria-describedby="fill-help"
+          /><span>填平</span>
+        </div>
+        </div>
+        <div id="local-controls" hidden>
+          <label for="local-case">只改一小块，看山景是否改变</label>
+          <select id="local-case">
+            <option value="hidden_dig">谷底挖深 −718 米</option>
+            <option value="hidden_raise">谷底抬高 +250 米</option>
+            <option value="visible_raise">8 km 坡面抬高 +250 米</option>
+            <option value="raise_718">谷底抬高 +718 米</option>
+            <option value="visible_718">8 km 坡面抬高 +718 米</option>
+          </select>
+          <p id="case-help"></p>
+          <p id="local-metrics"></p>
+        </div>
+        <div id="wall-controls" hidden>
+          <label for="wall-case">固定剖面，只改两翼</label>
+          <select id="wall-case"><option value="real">真实地形</option><option value="narrow">假想 · 两翼降低</option><option value="wall">假想 · 两翼抬宽</option></select>
+          <div class="slider-title"><label for="wall-level">山不动，抬一条量线</label><output id="wall-q"></output></div>
+          <p id="wall-level-help">q = 量线仰角 ÷ 中心天际线仰角；八档非等距。</p>
+          <input id="wall-level" type="range" min="0" max="7" step="1" value="3" aria-describedby="wall-level-help wall-feedback" />
+          <div class="wall-presets"><button id="wall-before">鞍部前</button><button id="wall-after">鞍部后</button><button data-wall-q="0.8">.800</button><button data-wall-q="0.95">.950</button></div>
+
+          <p id="wall-readout" aria-live="polite"></p>
+          <label class="check"><input id="wall-lines" type="checkbox" checked />显示量线与断口位置</label>
+        </div>
+        <div class="compare-row"><button id="hold-original" disabled>按住看原貌</button><button id="reset" disabled>还原</button></div>
+        <div id="wall-analysis" hidden>
+          <p id="wall-feedback"></p>
+          <details id="wall-details"><summary>数值放大 · 为何突然变窄</summary>
+            <svg id="wall-zoom" viewBox="0 0 300 165" role="img" aria-label="鞍部仰角曲线的数值放大"></svg>
+            <p id="wall-zoom-note"></p>
+            <p>绿段含中心，金段仍过线但已分离。W 是含中心的连续角宽；T 是 ±30° 内全部过线段之和。中心天际线为 9.521860°（q = 1），峰顶方向为 9.497971°。八档依次为 .760 / .761 / .762 / .800 / .869 / .870 / .871 / .950；滑杆位置等距，q 数值非等距。</p>
+            <p>离散档位由全网格解析边线区间并集预计算，步进不代表地形精度。抬宽是靠近 6400 m 的理想化台地，两翼高度、坡度、雪色等一起改变；并非只改宽度。整条穿峰切面与峰顶不动。<a href="/method.html">数据许可与边界</a></p>
+          </details>
+        </div>
+        <div class="control-foot">
+          <p id="fill-help">拖动看坡面如何抬升，再按住对照。</p>
+          <label class="check"
+            ><input
+              type="checkbox"
+              id="highlight"
+              disabled
+            />标出被填且看得见的表面</label
+          >
+        </div>
+      </section>
+      <div class="analysis">
+        <section class="section-panel">
+          <div class="panel-heading">
+            <h2 id="section-heading">沿剖面追踪遮挡</h2>
+            <span>横纵同尺度</span>
+          </div>
+          <div class="pick-row">
+            <button id="pick-valley">原谷底位置</button
+            ><button id="pick-blocker">限制坡折</button
+            ><button id="pick-peak">峰顶方向</button
+            ><button id="near-full">填到 99%</button>
+          </div>
+          <svg
+            id="profile"
+            viewBox="0 0 900 260"
+            role="slider"
+            tabindex="0"
+            aria-valuemin="1"
+            aria-valuemax="19000"
+            aria-valuenow="3952"
+            aria-label="剖面选点距离；左右键移动100米，Home与End到两端"
+          ></svg>
+          <div class="legend">
+            <span class="original">原地形</span
+            ><span class="changed">假想挖填</span
+            ><span class="visible">理想计算可见段</span
+            ><span class="sight">所选视线（虚线为遮挡后）</span>
+          </div>
+          <details class="profile-help"><summary>怎样读这张剖面</summary><p class="caption">
+            可点剖面或山景中线，方向标记可选中首次落点。空心圆为原谷底与选点，蓝点为视线首次落点，棕色折记为限制坡折。蓝线为理想计算可见段，取整差异见读数。*纵轴为眼睛坐标系的上方米数，保留曲率，横纵同尺度。
+          </p></details>
+        </section>
+        <section class="readouts">
+          <h2 id="selection-title">原谷底位置的当前表面</h2>
+          <p id="selection-status"></p>
+          <details id="calculation"><summary>选点读数与计算差异</summary>
+          <p id="selection-detail"></p><p id="arithmetic-detail"></p><span id="peak-h"></span>
+          <dl>
+            <div>
+              <dt>峰顶仰角</dt>
+              <dd id="angle">—</dd>
+            </div>
+            <div>
+              <dt>选点相对前方折点</dt>
+              <dd id="clearance">—</dd>
+            </div>
+            <div>
+              <dt>原谷底位置高程变化</dt>
+              <dd id="rise">—</dd>
+            </div>
+            <div>
+              <dt>当前峰谷高差（剖面）</dt>
+              <dd id="relief">—</dd>
+            </div>
+          </dl>
+          <p id="pixel-gap" class="caption"></p>
+          <p class="caption">
+            峰距 <span id="distance"></span>。<span id="fixed"></span>
+          </p>
+          </details>
+          <p id="scene-message" role="status"></p>
+          <p id="explanation">
+            填谷改变山脚附近的地形；峰顶相对眼睛的方向与仰角保持不变。亲手拖动，观察谷地与前景的遮挡。
+          </p>
+        </section>
+      </div>
+      </aside>
+      </div>
+      <details id="notes">
+        <summary>数据与方法 · 这幅山景的依据与边界</summary>
+        <p class="source-boundary">这是一份表面模型上的对照：模型谷底含河流编辑与 SRTM30 填补，模型峰顶与近峰遮挡表面来自 SRTM30plus 填补。卡瓦格博标记仅为方向，模型峰顶被近脊遮挡。填谷阈值不能外推为现场结论。</p>
+        <p class="cross-view-note">只在本站的固定画幅内比较。梅里用针孔投影，贡嘎和南迦巴瓦用各自的等角视场；三站不能直接比图上山高。</p>
+        <div class="notes-grid">
+          <div>
+            <h2>在哪里看</h2>
+            <p>
+              取公开地图“飞来寺观景台”标注范围的中心：28.44121°N，98.87596°E，位于澜沧江东侧。眼睛在此处网格地面上方
+              1.7
+              米。这个点有公开地名依据，但没有实地核对平台边缘、树木和建筑遮挡，不能作为旅行选位保证。
+            </p>
+            <p id="coordinates"></p>
+            <a
+              href="https://en-gb.topographic-map.com/map-4mqmgp/飞来寺观景台/"
+              target="_blank"
+              rel="noreferrer"
+              >查看视点标注来源 ↗</a
+            >
+          </div>
+          <div>
+            <h2>填了哪里</h2>
+            <p id="mask-description"></p>
+            <p id="local-mask-description" hidden></p>
+            <p>
+              灰色剖面挖填和蓝色可见表面标记是诊断辅助。整体填谷沿用示意雪色、平滑法线、侧光与阴影。局部组统一用固定逐面诊断光照，无投影阴影、雾与平滑法线传播；其原貌也用同一规则。两组间不可用颜色差判断地形变化。所有画面均渲染当前网格，相机始终不动。
+            </p>
+          </div>
+          <div>
+            <h2>真实与示意</h2>
+            <p>
+              Copernicus GLO-30 是约 30
+              米的数字表面模型，含植被与建筑影响。本切片每隔一个原始像元取样，间距约东西
+              54 米、南北 62 米，高度取整至米；GLO 本身含编辑和填补，派生取样不另补细节、不夸张高差。坐标为
+              WGS84，高程为 EGM2008。
+            </p>
+            <p>
+              画面不是照片。示意雪色不代表真实雪线；坡面使用平滑顶点法线与固定侧光，含同一网格的近似投影阴影；远景雾化不代表当地天气。不模拟折射、地平线外地形或亚像元遮挡。
+            </p>
+          </div>
+          <div>
+            <h2>可复核</h2>
+            <p>
+              地形、相机、剖面与读数来自同一网格和变形函数。球形地球的局部坐标保留曲率；峰顶方向另用
+              WGS84
+              椭球独立核算。剖面可见段由沿线遮挡计算，不等于整幅画面的像素变化比例。
+            </p>
+            <p><a href="/method.html">方法、对照数字与重建入口 ↗</a></p>
+            <p>关键点来源：仓库 <code>research/terrain-sources/README.md</code> 与 <code>research/terrain-sources/evidence/points.json</code>。类别仅说明产品记录，不是误差概率；99% 时的前坡支持未标记填补，不能据此将整条视线视为原生测量。</p>
+            <p class="credit">
+              Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and ©
+              Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS
+              by the European Union and ESA; all rights reserved. The
+              organisations in charge of the Copernicus programme by law or by
+              delegation do not incur any liability for any use of the
+              Copernicus WorldDEM-30.
+            </p>
+          </div>
+        </div>
+        <a class="return-link" href="#" data-return-scene>↑ 回到山景与操作</a>
+      </details>
+    </main>
+    <footer>
+      <span>Altiora · 寻找高山</span
+      ><span>一个固定站位，一次可还原的地形实验。</span>
+    </footer>
+    <noscript
+      >此实验需要 JavaScript 和支持 WebGL 2 的浏览器。方法与离线重建说明见项目
+      README。</noscript
+    >
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

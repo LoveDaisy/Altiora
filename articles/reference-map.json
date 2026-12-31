@@ -1,0 +1,475 @@
+{
+  "schema_version": 2,
+  "scope": "Article images are served by the article site, not local research assets. Cross-article references resolve to the owning article. Research targets are indexed in docs/article-source-links.json.",
+  "images": [
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig01_prominence_diagram.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig01_prominence_diagram.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig02_world_prominence_top20.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig02_world_prominence_top20.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo01_aconcagua.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo01_aconcagua.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim01_everest_ebc.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim01_everest_ebc.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo02_everest_ebc.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo02_everest_ebc.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim02_rakaposhi_kkh.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim02_rakaposhi_kkh.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo08_rakaposhi_kkh.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo08_rakaposhi_kkh.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo03_rakaposhi_hunza.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo03_rakaposhi_hunza.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim03_namcha_cliff.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim03_namcha_cliff.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim04_namcha_suosong.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim04_namcha_suosong.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo04_namcha_suosong_area.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo04_namcha_suosong_area.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim05_nanga_fairy_meadows.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim05_nanga_fairy_meadows.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo05_nanga_fairy_meadows.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo05_nanga_fairy_meadows.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim06_nanga_indus.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim06_nanga_indus.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo09_nanga_kkh_overview.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo09_nanga_kkh_overview.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim07_kangchenjunga_darjeeling.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim07_kangchenjunga_darjeeling.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/darjeeling-hills.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/darjeeling-hills.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/photo07_kangchenjunga_darjeeling_tele.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/photo07_kangchenjunga_darjeeling_tele.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig03_namcha_summit_360.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig03_namcha_summit_360.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig04_namcha_scatter.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig04_namcha_scatter.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig05_peaks_envelope_4.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig05_peaks_envelope_4.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim08_gyala_peri.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim08_gyala_peri.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/fig06_peaks_envelope_5.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/fig06_peaks_envelope_5.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "reference": "img/sim09_gongga_dadu.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/sim09_gongga_dadu.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/fig01_angle_reduced_height.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/fig01_angle_reduced_height.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/photo01_feilaisi_meili.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/photo01_feilaisi_meili.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/fig02_meili_valley_profile.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/fig02_meili_valley_profile.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/sim01_meili_valley_fill_compare.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/sim01_meili_valley_fill_compare.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/sim02_meili_wings_compare.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/sim02_meili_wings_compare.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/fig03_wall_width_profiles.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/fig03_wall_width_profiles.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/sim03_gongga_window_shift.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/sim03_gongga_window_shift.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/sim04_namcha_parallax_shift.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/sim04_namcha_parallax_shift.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/photo02_pokhara_annapurna.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/photo02_pokhara_annapurna.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "reference": "img/fig04_multidim_pareto.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-2/img/fig04_multidim_pareto.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig01_global_settlement_scan.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig01_global_settlement_scan.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig02_population_regions.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig02_population_regions.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig03_pareto_dimensions.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig03_pareto_dimensions.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig04_skyline_archetypes.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig04_skyline_archetypes.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/terrain01_pre_saint_didier.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/terrain01_pre_saint_didier.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/photo_pre_saint_didier.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_pre_saint_didier.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/terrain02_charrat.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/terrain02_charrat.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/photo_charrat_oven.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_charrat_oven.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/photo_samolaco_somaggia.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_samolaco_somaggia.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/terrain03_samolaco.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/terrain03_samolaco.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig05_abyss_vs_wall.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig05_abyss_vs_wall.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/fig06_valley_floor_vs_abyss_skyline.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/fig06_valley_floor_vs_abyss_skyline.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/photo_crans_montana.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_crans_montana.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/terrain07_crans_montana.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/terrain07_crans_montana.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/terrain08_karimabad.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/terrain08_karimabad.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "reference": "img/photo_karimabad_hunza.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_karimabad_hunza.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_petersburg_400mm.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_petersburg_400mm.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_petersburg_95mm.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_petersburg_95mm.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/fig01_focal_length_vs_distance.png",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/fig01_focal_length_vs_distance.png"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_toyama_tram.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_toyama_tram.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_amaharashi_train.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_amaharashi_train.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_lapaz_traffic.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_lapaz_traffic.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_chamonix_crossing.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_chamonix_crossing.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_lete_gallery.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_lete_gallery.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_namik_courtyard.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_namik_courtyard.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "../03-mountains-3/img/photo_pre_saint_didier.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-3/img/photo_pre_saint_didier.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_merapi_paddy.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_merapi_paddy.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_azumino_train.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_azumino_train.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_jikka_canal.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_jikka_canal.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_ushguli_cows.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_ushguli_cows.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_taian_1929.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_taian_1929.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "img/photo_aksu_tianshan.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-4/img/photo_aksu_tianshan.jpg"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "reference": "../01-mountains-1/img/darjeeling-hills.jpg",
+      "kind": "article-image",
+      "served_by_article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "public_url": "https://wonderloom.space/writing/articles/mountains-1/img/darjeeling-hills.jpg"
+    }
+  ]
+}

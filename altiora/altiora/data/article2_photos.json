@@ -1,0 +1,32 @@
+{
+  "photos": [
+    {
+      "file": "photo01_feilaisi_meili.jpg",
+      "caption": "飞来寺白塔、人群与梅里山墙",
+      "author": "瑞丽江的河水 (xiliuheshui)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:梅里雪山_-_飞来寺观景台白塔_-_2025-05-10_01.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1306185840",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0%E7%99%BD%E5%A1%94_-_2025-05-10_01.jpg/3840px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0%E7%99%BD%E5%A1%94_-_2025-05-10_01.jpg",
+      "sha256": "24b5ef84e3372fb0fa412e7277beec238fee76502e3ffc16402f96bb01185ab7",
+      "verified_date": "2026-12-30",
+      "verification": "Source author/license and exact page revision checked online; pinned existing 3840px Commons thumbnail bytes from repo research records",
+      "changes": "Commons 3840px 缩放副本；本项目未再裁切、调色或加水印。上游 Lightroom 处理，具体调整未披露。"
+    },
+    {
+      "file": "photo02_pokhara_annapurna.jpg",
+      "caption": "费瓦湖聚落与安纳普尔纳群峰",
+      "author": "Jean-Marie Hullot (Jmhullot); 2022 processing by UnpetitproleX",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Annapurna_range_from_Pokhara.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1305545025",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/The_Annapurna_range_from_Pokhara.jpg/3840px-The_Annapurna_range_from_Pokhara.jpg",
+      "sha256": "acddeb49fc83cd7d417d8f35c3202047767ee2a219374f316daf8c449d7bfe5d",
+      "verified_date": "2026-12-30",
+      "verification": "Source author/license and exact page revision checked online; pinned existing 3840px Commons thumbnail bytes from repo research records",
+      "changes": "Commons 3840px 缩放副本；本项目未再裁切、调色或加水印。2022 版本由 UnpetitproleX 调阴影、曝光、色差与降噪。"
+    }
+  ]
+}

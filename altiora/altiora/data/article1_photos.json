@@ -1,0 +1,199 @@
+{
+  "photos": [
+    {
+      "file": "photo01_aconcagua.jpg",
+      "caption": "阿空加瓜山",
+      "author": "Daniel Peppes Gauer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Monte_Aconcagua.jpg",
+      "source_revision_id": 976333690,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Monte_Aconcagua.jpg",
+      "original_sha1": "27c30aeecd0c180e344a1ec44a7e97539d7e7df4",
+      "sha256": "7bb9029f348a70a2b6608d2e7b95924ba2b04a210b2f1cc208de26a4aa916a72",
+      "dimensions_px": [
+        4320,
+        3240
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "El Centinela de Piedra",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=976333690"
+    },
+    {
+      "file": "photo03_rakaposhi_hunza.jpg",
+      "caption": "从罕萨河谷望拉卡波希峰",
+      "author": "Wasif Mehmood Arain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_Rakaposhi_from_Hunza_valley.jpg",
+      "source_revision_id": 1273852083,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/View_of_Rakaposhi_from_Hunza_valley.jpg",
+      "original_sha1": "af3deb410e2b2035985bd4c40af15f871efcd6cb",
+      "sha256": "63709e57e2ca57f3e6d29f5f58755f74b35741b98ac4eb74d5eb1844a67bbda6",
+      "dimensions_px": [
+        5323,
+        3553
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "View of Hyderabad Hunza valley",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1273852083"
+    },
+    {
+      "file": "photo05_nanga_fairy_meadows.jpg",
+      "caption": "童话草甸与南迦帕尔巴特峰",
+      "author": "Hafiz Muhammad Umar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatView.jpg",
+      "source_revision_id": 1267458388,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NangaParbatView.jpg",
+      "original_sha1": "bf58c2c096db9a3c1599ac9c3dcfe004276f0367",
+      "sha256": "795c2fea665b16e11e975990b41bbf4be26b24e97e2ee3578739ad484b849e3d",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Nanga Parbat Shadow View",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1267458388"
+    },
+    {
+      "file": "photo06_kangchenjunga_darjeeling_hills.jpg",
+      "caption": "圣保罗学校望大吉岭丘陵与干城章嘉",
+      "author": "Chenu2607",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg",
+      "source_revision_id": 1042526320,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school%2Cdarjeeling.jpg",
+      "original_sha1": "e982bb128c3842afdb0585288fc42d835ed31df2",
+      "sha256": "03838cb97953802976d1bb4715690d583bdabec8e0caca6e6a3fbf9ae7495f14",
+      "dimensions_px": [
+        1080,
+        810
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "This is a view of downtown Darjeeling from the south, with Kangchenjunga in the centre of the background. This photo was taken from St. Paul's School.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1042526320"
+    },
+    {
+      "file": "photo07_kangchenjunga_darjeeling_tele.jpg",
+      "caption": "大吉岭城镇与干城章嘉：长焦视角",
+      "author": "Judith",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg",
+      "source_revision_id": 1165138211,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg",
+      "original_sha1": "6bc03b5b1d06338448c892f652fd5b2572d9fd94",
+      "sha256": "5a77e0a5ccd858a87c1b1e3cb14aaa5f0a3e624bfff20b60e49e167b8d156609",
+      "dimensions_px": [
+        3088,
+        2056
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Darjeeling with the Himalayas and the Kangchenjunga in the backdrop.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1165138211"
+    },
+    {
+      "file": "photo02_everest_ebc.jpg",
+      "caption": "绒布河谷近北坡大本营望珠峰",
+      "author": "Ocrambo (Commons attribution; author inferred from original uploader copyright claim)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG",
+      "source_revision_id": 1227548511,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mount_Everest_from_Rongbuk_may_2005.JPG",
+      "original_sha1": "1a63d10b52e73f051efaa38db9e51fca43802ce9",
+      "sha256": "6b6d01e08f236d5c8349c5973b7e811eb923214779b6636fa0e9a0365582b6f1",
+      "dimensions_px": [
+        3008,
+        2000
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "View of the majestic Mount Everest from the Rongbuk valley, close to base camp and the terminus of the Rongbuk glacier at 5,200m.",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1227548511"
+    },
+    {
+      "file": "photo04_namcha_suosong_area.jpg",
+      "caption": "南迦巴瓦西坡：直白观景台（索松周边峡谷）",
+      "author": "Cherry933",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg",
+      "source_revision_id": 1257876604,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Namcha_Barwa_from_the_west.jpg",
+      "original_sha1": "884743e9bac913301ee2f236db386dccba9202aa",
+      "sha256": "edf1ecab4848ea2befe1ab4a5e2f72938d21465a52d75630531b36dfb9a93024",
+      "dimensions_px": [
+        2000,
+        1333
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Namcha Barwa from the west, seen from the Zhibai observation platform, Tibet, China",
+      "viewpoint_note": "来源明确为直白观景台，属于索松周边峡谷西坡景观；不是29.5750N,94.8943E统一计算机位实拍。",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1257876604"
+    },
+    {
+      "file": "photo08_rakaposhi_kkh.jpg",
+      "caption": "从喀喇昆仑公路近望拉卡波希峰",
+      "author": "Akbar Khan Niazi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mt_Rakaposhi_2.jpg",
+      "source_revision_id": 1236755894,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mt_Rakaposhi_2.jpg",
+      "original_sha1": "eb41305652da214560ba6be78e9aee6aed585557",
+      "sha256": "367779f4ce3514dd213b23eb644017eb8d72d754bbed3363b1bdce6545fd1260",
+      "dimensions_px": [
+        5472,
+        3648
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Another view of majestic Beauty, Rakaposhi from KKH",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1236755894"
+    },
+    {
+      "file": "photo09_nanga_kkh_overview.jpg",
+      "caption": "喀喇昆仑公路远眺南迦帕尔巴特峰",
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatKKH.jpg",
+      "source_revision_id": 1125506948,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/NangaParbatKKH.jpg",
+      "original_sha1": "08e2540e2bf2959f4ebca14e7bc6bfc3bff04994",
+      "sha256": "94d1feb71f2b58f031bb7c271128e6d4c42b0510927636867a91713c7871b24c",
+      "dimensions_px": [
+        2977,
+        1898
+      ],
+      "verified_date": "2026-12-30",
+      "changes": "原图原尺寸，未裁切、未调色、未放大。",
+      "source_description": "Karakorum-Highway: Nanga Parbat",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1125506948"
+    }
+  ],
+  "gaps": [
+    {
+      "scene": "加拉白垒南坡近距离实拍",
+      "reason": "已检索 Commons Gyala Peri 类别和原文件。可核验开放照片为远眺方向，未找到可证明为近距离南壁的合适原图；以 sim08 地形图呈现，不以远景冒充南壁。"
+    },
+    {
+      "scene": "印度河北岸统一计算眼位实拍",
+      "reason": "已补入有明确许可的公路远眺全景 photo09；其为 KKH 方向，不能当作 sim06 北岸眼位的现场验证。"
+    },
+    {
+      "scene": "索松统一计算眼位实拍",
+      "reason": "photo04 为来源明确的邻近直白观景台西坡实拍，未取得与29.5750N,94.8943E完全一致且许可清晰的照片；区域替代与模拟机位分别标注。"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "points": [
+    {
+      "id": "eye",
+      "definition": "model.sample observer ground: degree-space triangular interpolation",
+      "lon": 98.87596,
+      "lat": 28.44121,
+      "eye": 1.7,
+      "ground_m": 3433.0920000000906,
+      "mesh_support": {
+        "vertices": [
+          {
+            "row": 321,
+            "col": 607,
+            "weight": 0.5500000000022283,
+            "height_m": 3436
+          },
+          {
+            "row": 321,
+            "col": 606,
+            "weight": 0.271999999993227,
+            "height_m": 3424
+          },
+          {
+            "row": 320,
+            "col": 607,
+            "weight": 0.17800000000454475,
+            "height_m": 3438
+          }
+        ]
+      }
+    },
+    {
+      "id": "valley",
+      "definition": "minimum radial height on original camera-plane triangle cut",
+      "amount": 0,
+      "distance_m": 3952.296141497731,
+      "original_position_m": [
+        -3951.7852308206884,
+        1996.1356233119363,
+        63.54745915716667
+      ],
+      "lon": 98.83555555621895,
+      "lat": 28.440632717787906,
+      "mesh_support": {
+        "face": 424787,
+        "residual_m": 0,
+        "vertices": [
+          {
+            "row": 321,
+            "col": 534,
+            "weight": 0.13889166975221567,
+            "height_m": 2012
+          },
+          {
+            "row": 322,
+            "col": 534,
+            "weight": 0.8611083302477863,
+            "height_m": 1995
+          }
+        ]
+      }
+    },
+    {
+      "id": "fold99",
+      "definition": "limiting fold for original valley distance at 99% fill",
+      "amount": 0.99,
+      "distance_m": 2539.9288349299595,
+      "original_position_m": [
+        -2539.324268735721,
+        2732.2378119367063,
+        40.83405745988061
+      ],
+      "lon": 98.8500000002858,
+      "lat": 28.440840465596327,
+      "mesh_support": {
+        "face": 424839,
+        "residual_m": 4.547473508864641e-13,
+        "vertices": [
+          {
+            "row": 321,
+            "col": 560,
+            "weight": 0.5128373254792525,
+            "height_m": 2742
+          },
+          {
+            "row": 322,
+            "col": 560,
+            "weight": 0.48716267452075035,
+            "height_m": 2723
+          }
+        ]
+      }
+    },
+    {
+      "id": "first_hit99",
+      "definition": "first surface hit toward original valley distance at 99% fill",
+      "amount": 0.99,
+      "distance_m": 2174.2522936127466,
+      "original_position_m": [
+        -2173.7202368490703,
+        2689.382378957274,
+        34.95489340807334
+      ],
+      "lon": 98.85373747959667,
+      "lat": 28.440893971438275,
+      "mesh_support": {
+        "face": 424853,
+        "residual_m": 0,
+        "vertices": [
+          {
+            "row": 321,
+            "col": 567,
+            "weight": 0.6091474811345641,
+            "height_m": 2697
+          },
+          {
+            "row": 322,
+            "col": 566,
+            "weight": 0.272536229689313,
+            "height_m": 2683
+          },
+          {
+            "row": 322,
+            "col": 567,
+            "weight": 0.1183162891761229,
+            "height_m": 2668
+          }
+        ]
+      }
+    },
+    {
+      "id": "near_peak_blocker",
+      "definition": "limiting original mesh surface toward model summit",
+      "amount": 0,
+      "distance_m": 18910.891812003767,
+      "original_position_m": [
+        -18908.447213675798,
+        6606.807391044727,
+        304.06100201628755
+      ],
+      "lon": 98.682777787169,
+      "lat": 28.438341974823434,
+      "mesh_support": {
+        "face": 429517,
+        "residual_m": 0,
+        "vertices": [
+          {
+            "row": 325,
+            "col": 259,
+            "weight": 0.015554515014115089,
+            "height_m": 6625
+          },
+          {
+            "row": 326,
+            "col": 259,
+            "weight": 0.9844454849859084,
+            "height_m": 6635
+          }
+        ]
+      }
+    },
+    {
+      "id": "near_peak_first_hit",
+      "definition": "first original mesh surface hit toward model summit",
+      "amount": 0,
+      "distance_m": 18889.689853141663,
+      "original_position_m": [
+        -18887.247995576723,
+        6595.154283424845,
+        303.7201038227804
+      ],
+      "lon": 98.68299401373606,
+      "lat": 28.438345337535267,
+      "mesh_support": {
+        "face": 429519,
+        "residual_m": 9.094947017729282e-13,
+        "vertices": [
+          {
+            "row": 325,
+            "col": 260,
+            "weight": 0.02160703402091685,
+            "height_m": 6613
+          },
+          {
+            "row": 326,
+            "col": 259,
+            "weight": 0.6107790297477316,
+            "height_m": 6635
+          },
+          {
+            "row": 326,
+            "col": 260,
+            "weight": 0.3676139362313516,
+            "height_m": 6604
+          }
+        ]
+      }
+    },
+    {
+      "id": "summit",
+      "definition": "retained native sample named by public/data/meili.json",
+      "lon": 98.68222222222222,
+      "lat": 28.438333333333333,
+      "height": 6636,
+      "row": 326,
+      "col": 258,
+      "mesh_support": {
+        "vertices": [
+          {
+            "row": 326,
+            "col": 258,
+            "weight": 1,
+            "height_m": 6636
+          }
+        ]
+      }
+    }
+  ],
+  "grid_sha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe",
+  "source_window": [
+    1940,
+    1370,
+    1321,
+    1301
+  ],
+  "source_stride": 2,
+  "peak_clearance_deg": -0.0238886415674191,
+  "valley_distance_m": 3952.296141497731
+}

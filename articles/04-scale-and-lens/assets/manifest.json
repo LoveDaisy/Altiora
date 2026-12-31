@@ -1,0 +1,303 @@
+{
+  "schema_version": 2,
+  "scope": "Public research evidence; article text and images are served by the article site. Photo entries are external source references, not local files.",
+  "data_files": [
+    {
+      "file": "optical_geometry.json",
+      "bytes": 1877,
+      "sha256": "56c8eb7934dc93c742164ba6cae376d22f2e97ee3487a43953c0a15a2497fb74",
+      "read_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/04-scale-and-lens/assets/optical_geometry.json"
+    },
+    {
+      "file": "petersburg_data.json",
+      "bytes": 343629,
+      "sha256": "cdefa639e27f1a25014a12e04277b3a499fba68febdb30d4e1debd9f7875c7af",
+      "read_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/04-scale-and-lens/assets/petersburg_data.json"
+    }
+  ],
+  "photograph_sources": [
+    {
+      "type": "photograph",
+      "place": "美国 · Petersburg｜窄竖幅／400mm",
+      "caption": "作业船与白厂房后，一根高岩柱",
+      "observation": "蓝色船尾、木桩和白厂房之上，近树、林脊、雪盆、岩柱逐层叠起。",
+      "caveat": "Canon EOS5D Mark IV／400mm；原作者称Devil’s Thumb，峰尖未认证。约48公里只对应地名参考与模型高点，不是相机到照片峰尖的实测距离。",
+      "author": "David Brossard",
+      "attribution": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg/960px-Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg",
+      "upstream_changes": "No local crop, color change, stitching or annotation. Full-frame thumbnail; upstream crop/processing unknown.",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_petersburg_400mm.jpg",
+      "sha256": "c3478da3960d3e9dd7bb31422a7e0f19170a923c2981e41aeee1a9ca1c8ee13c",
+      "bytes": 375373,
+      "dimensions_px": [
+        960,
+        1440
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "美国 · Petersburg｜较宽横幅／95mm",
+      "caption": "水面和厂房变多，岩柱退到左侧",
+      "observation": "绿色港区厂房与水面占据大部分下幅；同一组岩柱在白厂房后变小，右侧更长的雪脊进入画面。",
+      "caveat": "95mm仍是长焦，来源横幅比例也提示裁幅问题。两图同日不同时刻、元数据位置差约27米，实际站位差未核，不能把所有变化归给焦距。",
+      "author": "David Brossard",
+      "attribution": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Petersburg_Harbor_-_53248908036.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petersburg_Harbor_-_53248908036.jpg/1280px-Petersburg_Harbor_-_53248908036.jpg",
+      "upstream_changes": "No local crop, color change, stitching or annotation. Full-frame thumbnail; upstream crop/processing unknown.",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_petersburg_95mm.jpg",
+      "sha256": "3a52557925e5f5b6f89a715e8738a56a130a4ba10f4fe58e3f7735c87425f9b0",
+      "bytes": 235681,
+      "dimensions_px": [
+        1280,
+        590
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "日本 · 富山大桥｜经典长焦样板",
+      "caption": "灯杆的尽头，雪面填满电车背后",
+      "observation": "迎面电车、汽车与成排路灯同框，雪面占据上半幅；右下栏杆也提醒这是一处桥面。",
+      "caveat": "E-M5／105mm长焦。原页描述确认桥上电车，只有分类指向立山连峰区域，具体峰未核；无相机坐标，桥面不能换成邻近街面或车厢眼位。",
+      "author": "Syuzo Tsushima",
+      "attribution": "Syuzo Tsushima",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyama_City_Tram_Line.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Toyama_City_Tram_Line.jpg/1920px-Toyama_City_Tram_Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "upstream_changes": "使用Commons全幅缩图，未再裁切、调色、拼接或加标；原作者的既有后期／裁幅未验证。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_toyama_tram.jpg",
+      "sha256": "b93f398270126d4184b838f6bd048de84d0c1849dcb59b0789143177d5d74fde",
+      "bytes": 666348,
+      "dimensions_px": [
+        1920,
+        1440
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "日本 · 雨晴海岸｜经典长焦样板",
+      "caption": "红列车旁还有骑车人",
+      "observation": "红列车、公路汽车和骑行者在下，海水、防波堤和雪山链分层；车顶被从上方看见。",
+      "caveat": "EOS6D Mark II／160mm长焦，取景高于路面，确切平台未核。相机标注不是观景台认证，更不等于骑车人眼中的山体大小。",
+      "author": "くろふね",
+      "attribution": "くろふね",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E6%B0%B7%E8%A6%8B%E7%B7%9A%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2861.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E6%B0%B7%E8%A6%8B%E7%B7%9A%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "upstream_changes": "采用原页1600×1067全幅文件，未改动；原作者既有后期／裁幅未验证。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_amaharashi_train.jpg",
+      "sha256": "7102d0007cf6fbfbedfa2417d2f53bc5c5168c9158d26783b2027b4b873f4f6e",
+      "bytes": 523447,
+      "dimensions_px": [
+        1600,
+        1067
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "玻利维亚 · 拉巴斯｜城市样板",
+      "caption": "公交车后面，雪顶被一根线横过",
+      "observation": "下坡车流中有公交与出租车，教堂双塔夹在屋群里；电线越过大段白色山顶。",
+      "caveat": "标题把远山称作Illimani，未独立定峰。相机位置未闭合，Casio EX-S100／13.5mm未换算等效焦距，裁切史未知；不由此推出肉眼大小。",
+      "author": "Va de Carro",
+      "attribution": "Va de Carro",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_Bolivia_Illimani_-_panoramio.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Centro_de_La_Paz_Bolivia_Illimani_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "upstream_changes": "使用Commons提供的全幅副本；本轮未再裁剪、调色、拼接或去水印。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_lapaz_traffic.jpg",
+      "sha256": "e4df4f97c462dcdd5a09f26d3093dfe3b853b4cb96beeaf4b47c90ab5991c486",
+      "bytes": 695440,
+      "dimensions_px": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "法国 · 霞慕尼｜经典地区的街口",
+      "caption": "抬起的道口栏杆后，林坡一直升到尖岩",
+      "observation": "商店、人行道、汽车和铁路栏杆都在脚边，建筑之间的大幅林坡上接着雪沟与尖岩。",
+      "caveat": "Pixel 6a，EXIF等效27mm、HDR+；地点标签与EXIF略异，方位记录也有疑点，不给尖峰命名。旅游商街有生活设施，不代表纯居民社区。",
+      "author": "Romainbehar",
+      "attribution": "Romainbehar",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg/1280px-Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "upstream_changes": "Commons所提供的全幅缩略副本；本站未另裁、调色或叠线。源作者先前是否裁切/拼接未知。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_chamonix_crossing.jpg",
+      "sha256": "0cc23c9bd6d9c984ee57c530a4413ff902284a03d05f47f4ed267cc1e71de7c4",
+      "bytes": 762598,
+      "dimensions_px": [
+        1280,
+        1707
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "尼泊尔 · Lete｜新线索",
+      "caption": "木廊前走过，雪脊留在左上角",
+      "observation": "红木廊和客栈招牌旁，行人顺着石路往下走；电线斜过雪脊，右侧林坡把谷口收窄。",
+      "caveat": "村景与雪脊同框；无GPS、眼高未测。Olympus 7.9mm并非等效焦距；来源日期与EXIF有冲突，左上出框不等于峰顶被地形挡住。",
+      "author": "Argenberg",
+      "attribution": "Argenberg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lete,_Nepal_(2007)a.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lete%2C_Nepal_%282007%29a.jpg/1920px-Lete%2C_Nepal_%282007%29a.jpg",
+      "upstream_changes": "采用 Wikimedia 提供的全幅缩图；本地未裁切、调色、叠字或改变画幅。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_lete_gallery.jpg",
+      "sha256": "3d75891843018ca20e183728c1979b51cf4ca00a8329ed8ab49cf9a63142180c",
+      "bytes": 656731,
+      "dimensions_px": [
+        1920,
+        1280
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "印度 · Namik｜固定预测的部分相容",
+      "caption": "石屋院子尽头，一小段锯齿雪面",
+      "observation": "蓝门窗、院地和家畜在前，雪脊从屋身与右侧褐坡之间露出；右坡向右抬高。",
+      "caveat": "只有村落级参考，无相机坐标，焦距／既有裁幅未知。窄窗与右坡相容，左肩被屋身遮掉；未认领预测三点、原步道或345°–20°方向。",
+      "author": "Suraj Bisht",
+      "attribution": "© Suraj Bisht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Namik_Village.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Namik_Village.jpg/1920px-Namik_Village.jpg",
+      "upstream_changes": "保留所下载全幅，等比缩小并转存 JPEG；未裁切、未叠线、未调色。此副本按原 CC BY-SA 4.0 许可提供。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_namik_courtyard.jpg",
+      "sha256": "76eb01d95ac34ce4878c03dca6668ad9a1dd6aabd2ff156ce0000d688e2d7e61",
+      "bytes": 841019,
+      "dimensions_px": [
+        1200,
+        1800
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "印度尼西亚 · Kalasan区域｜新线索",
+      "caption": "两面房墙之间，稻田与火山都还在",
+      "observation": "近墙夹住稻田，围墙和村屋之后，锥形山体从电线后露出；顶端有一小团白色。",
+      "caveat": "作者称Merapi与Kalasan区域，未独立定位。Samsung SM-A536E，EXIF等效24mm；白团成因不明，不据此作天气或灾害判断。",
+      "author": "Petra Farohmawati",
+      "attribution": "Petra Farohmawati",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Gunung_Merapi_-_Sawah_-_Perumahan.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gunung_Merapi_-_Sawah_-_Perumahan.jpg/1280px-Gunung_Merapi_-_Sawah_-_Perumahan.jpg",
+      "upstream_changes": "采用Commons提供的1280px当前版本完整画幅缩图；本站未再裁切、调色或拼接。上传前处理史未认证。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_merapi_paddy.jpg",
+      "sha256": "38ade046c9c2dd51cba976e7784bafd8b677a8d487daaf1cd3cb6e1b02ae50d9",
+      "bytes": 303101,
+      "dimensions_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "日本 · 安曇野｜田渠对照 A",
+      "caption": "列车经过，田里还有人在干活",
+      "observation": "两节列车横过初插秧的水田，田间有两个人；中央雪尖和右肩高出低林脊。",
+      "caveat": "原页称常念岳；EOS20D／39mm，不把APS-C焦距当等效。相机模板未独立认证，前山仍挡住高山下部。",
+      "author": "Kuraken",
+      "attribution": "Kuraken",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Azumino_01.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Azumino_01.jpg/1920px-Azumino_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "upstream_changes": "使用Commons全幅缩图，未再裁切、调色、拼接或加标；原作者的既有后期／裁幅未验证。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_azumino_train.jpg",
+      "sha256": "e65e156daa51cd14091ece0298e512ff8976d4ec3782325123ef466d3dc2f126",
+      "bytes": 371937,
+      "dimensions_px": [
+        1920,
+        1280
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "日本 · 安曇野｜田渠对照 B",
+      "caption": "水渠拐了弯，雪尖退到左边",
+      "observation": "横桥、水渠、田间路和输电塔留在完整画框里；左侧雪尖与右肩仍从低山后露出。",
+      "caveat": "Canon IXY10S，可靠焦距未知。两图参考点相差约113米，只是元数据点距，不能推断实测站距或两相机精确相同方向。峰名对应仍待核。",
+      "author": "Qurren",
+      "attribution": "Qurren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jikka_Segi.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jikka_Segi.jpg/1920px-Jikka_Segi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "upstream_changes": "使用Commons全幅缩图，未再裁切、调色、拼接或加标；原作者的既有后期／裁幅未验证。",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_jikka_canal.jpg",
+      "sha256": "955ab6cc749244a4aa451bfa7f4de5482c3c97395f2496888ab4231c16fffeab",
+      "bytes": 714519,
+      "dimensions_px": [
+        1920,
+        1440
+      ]
+    },
+    {
+      "type": "photograph",
+      "place": "格鲁吉亚 · Ushguli｜经典村落换前景",
+      "caption": "先让牛过去，再看谷口的一角雪",
+      "observation": "两头牛迎面挡在泥路上，积水反着天光；右边河流和屋群很清楚，左上雪峰被云围住。",
+      "caveat": "Sony ILCE-6000／27mm、等效40mm；GPS只作参考，实际眼位未闭合。雪峰只露一角，云遮与出框不能当不通视反证。",
+      "author": "Alexey Komarov",
+      "attribution": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Cows_in_Ushguli,_June,_2018-2.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cows_in_Ushguli%2C_June%2C_2018-2.jpg/1920px-Cows_in_Ushguli%2C_June%2C_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "upstream_changes": "来源所提供全幅等比缩图，本地原样保存；无本轮裁切、调色、拼接。全幅指上传版本，摄影者更早的裁幅未知",
+      "changes": "Article 4：逐字节复制本地文件；未裁切、调色、重采样、叠字或加水印。",
+      "file": "photo_ushguli_cows.jpg",
+      "sha256": "9ee18df8f51c91ed323a3344573d927d98e74b0fb5e10d8a0e4af480503f4e20",
+      "bytes": 833967,
+      "dimensions_px": [
+        1920,
+        1280
+      ]
+    }
+  ],
+  "figure_reconstruction": [
+    {
+      "caption": "换镜头，还是换位置？",
+      "file": "fig01_focal_length_vs_distance.png",
+      "article_use": "included"
+    },
+    {
+      "caption": "港口背后，山隔着四层距离",
+      "file": "fig02_petersburg_layers.png",
+      "article_use": "supplementary research figure; not included in article"
+    },
+    {
+      "caption": "镜头留下多宽的山，也留下多少生活",
+      "file": "fig03_framing_and_scale_overview.png",
+      "article_use": "supplementary research figure; not included in article"
+    }
+  ],
+  "earth_radius_m": null,
+  "refraction_k": null
+}

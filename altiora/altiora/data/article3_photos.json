@@ -1,0 +1,133 @@
+{
+  "photos": [
+    {
+      "file": "photo_charrat_oven.jpg",
+      "geonameid": 2661209,
+      "caption": "沙拉：公共面包炉、葡萄园与对岸山墙",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Four_Banal_de_Charrat_(%C3%A9xterieur).jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1298103818",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Four_Banal_de_Charrat_%28%C3%A9xterieur%29.jpg",
+      "author": "Eginhard",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "3f22fb74100562c6ebe64b75c06a5fefe29f24e71a99e848ba2619b25070f879",
+      "commons_sha1": "a1eefb09019ad82c4702e6c48133d36590804a51",
+      "resolution_px": [
+        4624,
+        3472
+      ],
+      "changes": "None; original file bytes retained",
+      "watermark_free_visual_inspection": true,
+      "matching_scope": "原页坐标位于 Charrat Vison；Grand Chavalard 分类与地理方位支持西北向山墙。EXIF 磁方位 57° 与地形不符，不用于复原。配图采用原页坐标及西北向示意，不声称同一镜头或高度。",
+      "source_camera_coordinates": {
+        "GPSLatitude": 46.123553,
+        "GPSLongitude": 7.141519
+      },
+      "verified_utc": "2026-12-30",
+      "source_date_text": "2026-09-05 12:00:54",
+      "closure_level": "Open-licensed original depicting habitation and the same mountain-wall sector; camera height/lens unverified"
+    },
+    {
+      "file": "photo_pre_saint_didier.jpg",
+      "geonameid": 3169851,
+      "caption": "普雷圣迪迪耶：街灯之上，勃朗峰的雪墙",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1175328077",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg",
+      "author": "Gilles Guillamot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha256": "5b944753d4c9af4b244ddb11beec2e18cfa59a7711316991d50b62347e4725ed",
+      "commons_sha1": "e23e009deb3e19149b8dd20caba980f1705ed733",
+      "resolution_px": [
+        2516,
+        1250
+      ],
+      "changes": "None; original file bytes retained",
+      "watermark_free_visual_inspection": true,
+      "matching_scope": "原页标注 Pré-Saint-Didier 及拍摄坐标；勃朗峰在西北方向。配图使用原页坐标、2 米假定眼高及 321° 示意朝向，不声称原摄影机高度、镜头或逐像素复原。",
+      "source_camera_coordinates": {
+        "GPSLatitude": 45.765787,
+        "GPSLongitude": 6.984043
+      },
+      "verified_utc": "2026-12-30",
+      "source_date_text": "9 March 2015 (original upload date)",
+      "closure_level": "Open-licensed original depicting habitation and the same mountain-wall sector; camera height/lens unverified"
+    },
+    {
+      "file": "photo_samolaco_somaggia.jpg",
+      "geonameid": 6534731,
+      "caption": "萨莫拉科 · Somaggia：运河、住宅与谷壁",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Somaggia_Canale_Meretta.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1274455865",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Somaggia_Canale_Meretta.jpg",
+      "author": "Torsade de Pointes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "9069f766aecc3c3b396e6b96abd34ab18717d4c12fbd12fc2e32fa1d9fc30adf",
+      "commons_sha1": "58773e21e370c367fe550cbf141aaca4315fb574",
+      "resolution_px": [
+        2560,
+        1920
+      ],
+      "changes": "None; original file bytes retained",
+      "watermark_free_visual_inspection": true,
+      "matching_scope": "原页明确标注 Samolaco 市镇 Somaggia 的 Via dell’Orto 运河；照片没有 GPS 或方位。配图采用地图上的道路运河交叉口及推定南向，显示同一侧谷壁；非目录眼位，不能声称具体机位、逐峰或镜头复原。",
+      "source_camera_coordinates": {},
+      "verified_utc": "2026-12-30",
+      "source_date_text": "2025-06-18 14:49:52",
+      "closure_level": "Source-named Samolaco hamlet and valley-side wall; map-inferred reference and direction, exact pose unverified"
+    },
+    {
+      "file": "photo_crans_montana.jpg",
+      "geonameid": 6559506,
+      "caption": "克朗蒙大拿：步道上的行人和瓦莱雪墙",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mountain_Fashion_%2846550467502%29.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1098834699",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mountain_Fashion_%2846550467502%29.jpg",
+      "author": "Paolo Gamba",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "sha256": "f760d47459227e0ed6041ebfd3eee5c30af001dfcab8d2312ecf2ea851a73733",
+      "commons_sha1": "76398334aa1a10a65f3d05c39d3a87b11c286534",
+      "resolution_px": [
+        5208,
+        3992
+      ],
+      "changes": "None; original file bytes retained",
+      "watermark_free_visual_inspection": true,
+      "matching_scope": "原页明确为 Crans-Montana 步道并给出坐标，面向东南瓦莱山墙；前景树木遮住谷底，135 mm 长焦不展示完整峡谷。地形图改用统一目录眼位及更宽视场，与步道实拍不是同一坐标或镜头；869 米读数只属于统一目录眼位。",
+      "source_camera_coordinates": {
+        "GPSLatitude": 46.311011,
+        "GPSLongitude": 7.460918
+      },
+      "verified_utc": "2026-12-30",
+      "source_date_text": "2019-01-04 16:55",
+      "closure_level": "Same source-named settlement and mountain-wall direction; observer-specific abyss dimensions belong to the catalog eye, not the photograph"
+    },
+    {
+      "file": "photo_karimabad_hunza.jpg",
+      "geonameid": 1183614,
+      "caption": "卡里马巴德：梯田、河槽与 Rakaposhi—Diran 山墙",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Hunza_Valley_Karimabad.jpg",
+      "source_revision_url": "https://commons.wikimedia.org/w/index.php?oldid=1305359015",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hunza_Valley_Karimabad.jpg",
+      "author": "Waleedshahid",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "e1ef6b7f7e48511a647c49988f6dc5d8b0388d93958178fcecc7cdaf063e2a49",
+      "commons_sha1": "54dc3a80b03bc16a6d4ffdfc9f0c11cf70c788a1",
+      "resolution_px": [
+        5312,
+        2988
+      ],
+      "changes": "None; original file bytes retained",
+      "watermark_free_visual_inspection": true,
+      "matching_scope": "原页标注 Karimabad，保留民居、梯田、下切河槽及 Rakaposhi—Diran 山墙；相机 GPS 和方位未记录。地形图采用目录聚落参考点及 187° 主方向，不声称共址、相同镜头或每一峰的像素对齐。",
+      "source_camera_coordinates": {},
+      "verified_utc": "2026-12-30",
+      "source_date_text": "2017-05-09 16:28:53",
+      "closure_level": "Same source-named settlement and mountain-wall direction; observer-specific abyss dimensions belong to the catalog eye, not the photograph"
+    }
+  ]
+}

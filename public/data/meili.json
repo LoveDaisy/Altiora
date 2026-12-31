@@ -1,0 +1,44 @@
+{
+  "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E098_00_DEM/Copernicus_DSM_COG_10_N28_00_E098_00_DEM.tif",
+  "sourceCrs": "EPSG:4326",
+  "sourceTransform": [
+    0.0002777777777777778,
+    0.0,
+    97.99986111111112,
+    0.0,
+    -0.0002777777777777778,
+    29.000138888888888
+  ],
+  "sourceWindow": [
+    1940,
+    1370,
+    1321,
+    1301
+  ],
+  "width": 661,
+  "height": 651,
+  "lon0": 98.53888888888889,
+  "lat0": 28.619444444444444,
+  "dLon": 0.0005555555555555556,
+  "dLat": -0.0005555555555555556,
+  "encoding": "uint16 little endian, rounded metres EGM2008, row-major north to south",
+  "observer": {
+    "lon": 98.87596,
+    "lat": 28.44121,
+    "eye": 1.7
+  },
+  "nativeSummit": {
+    "lon": 98.6825,
+    "lat": 28.438333333333333,
+    "height": 6636.88818359375
+  },
+  "processing": "native pixel centres, stride 2, round to nearest integer metre; no fabricated detail",
+  "summit": {
+    "lon": 98.68222222222222,
+    "lat": 28.438333333333333,
+    "height": 6636,
+    "row": 326,
+    "col": 258
+  },
+  "sha256": "abcca8fe160cc0fa4bb6455fc8187c873dc433c047b96c76d8a0031637d467fe"
+}

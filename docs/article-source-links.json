@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "scope": "Research targets cited by the four articles; sizes and hashes describe this source tree.",
+  "links": [
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "source_relative_path": "altiora/README.md",
+      "bytes": 8027,
+      "sha256": "ec87123ec42ab61272239a1963426b3e5714ae16e8cffd273a9e414e81533e77",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/altiora/README.md"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-1/",
+      "source_relative_path": "articles/01-finding-high-mountains/assets/manifest.json",
+      "bytes": 60284,
+      "sha256": "484b5dee2b33cbe8f6f700a3613c5474b8639bc03f83bc336d98e091fd124a54",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "source_relative_path": "articles/02-invisible-valley-to-mountain-wall/README.md",
+      "bytes": 4612,
+      "sha256": "d8e3cf94aed5bb58f488d22d1395cb0a1a15814259864ec917a6e40aa9239eca",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/README.md"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "source_relative_path": "articles/02-invisible-valley-to-mountain-wall/assets/metrics_world_viewpoints.json",
+      "bytes": 5212554,
+      "sha256": "3e468c50a13f2e13526d569c3c6253a9b8a305acd90ed44ab8b29688b09e3521",
+      "public_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/metrics_world_viewpoints.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "source_relative_path": "articles/02-invisible-valley-to-mountain-wall/assets/mechanism_evidence.json",
+      "bytes": 2241031,
+      "sha256": "6688b17bc9b07965ff8890adf120472fa0cbf90f823c547d504c09b9a9b5d77f",
+      "public_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/mechanism_evidence.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-2/",
+      "source_relative_path": "articles/02-invisible-valley-to-mountain-wall/assets/manifest.json",
+      "bytes": 235624,
+      "sha256": "62aad0a329f3541315d428b2ff860f60f1fcd1d6cddbeca417869f36691a6bab",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/README.md",
+      "bytes": 6865,
+      "sha256": "9c1f4c3dcad0a829344432be9f8e07525b730c400134531d84db65f34d0c69f0",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/README.md"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/assets/settlement_scan_regions.json",
+      "bytes": 17671610,
+      "sha256": "b3b05d1c5eb9e54292700b42fbf850386e2fd5797c5b122c606129e6af978b75",
+      "public_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/settlement_scan_regions.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/assets/pareto_frontier_glo30.json",
+      "bytes": 23095180,
+      "sha256": "bebe6ef40ec70b53eb709efbd4548a338605f041aadddffcb7a9c5fd1f434d2f",
+      "public_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/pareto_frontier_glo30.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/assets/abyss_wall_glo30.json",
+      "bytes": 4716235,
+      "sha256": "ecf7d9b8549a4c0b0c11791d653997b0a4a20a7c4dfaa817c136205d9f52887c",
+      "public_url": "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/abyss_wall_glo30.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/assets/discovery_candidates.json",
+      "bytes": 8756,
+      "sha256": "dd353de2a712a07e729b8fa46874d0977746a57f447fdc9e4ebaf9e828327d44",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/discovery_candidates.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-3/",
+      "source_relative_path": "articles/03-looking-up-from-human-settlements/assets/manifest.json",
+      "bytes": 973823,
+      "sha256": "cc15418c55baa4bf918085808de50ff07e214d7c65763340762a087830cb24f7",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "source_relative_path": "articles/04-scale-and-lens/assets/petersburg_data.json",
+      "bytes": 343629,
+      "sha256": "cdefa639e27f1a25014a12e04277b3a499fba68febdb30d4e1debd9f7875c7af",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/petersburg_data.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "source_relative_path": "articles/04-scale-and-lens/README.md",
+      "bytes": 8274,
+      "sha256": "b1af6c5a319c0b920f8258e2666cb2ae2e2b31685c7c3bbe6b4a22dc4c81818d",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/README.md"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "source_relative_path": "articles/04-scale-and-lens/assets/optical_geometry.json",
+      "bytes": 1877,
+      "sha256": "56c8eb7934dc93c742164ba6cae376d22f2e97ee3487a43953c0a15a2497fb74",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/optical_geometry.json"
+    },
+    {
+      "article_url": "https://wonderloom.space/writing/articles/mountains-4/",
+      "source_relative_path": "articles/04-scale-and-lens/assets/manifest.json",
+      "bytes": 18832,
+      "sha256": "c574580b362b170694175fe4025aaeae32bdef62d2e7c96a3bebc684120670c4",
+      "public_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/manifest.json"
+    }
+  ]
+}
