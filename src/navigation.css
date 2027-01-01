@@ -34,3 +34,13 @@ code { overflow-wrap: anywhere; }
 .article-reading h2 { font-size: 18px; }
 .article-reading a { color: #265769; }
 .article-reading li a { display: inline-block; padding: 8px 0; }
+
+[data-reading-context] { margin-top: 12px; font-size: 13px; line-height: 1.6; }
+[data-reading-context] > a { display: inline-flex; align-items: center; min-height: 44px; color: #265769; }
+[data-reading-context] details { padding: 0; font-size: 12px; color: var(--page-muted); }
+[data-reading-context] summary { cursor: pointer; min-height: 32px; }
+[data-reading-context] p { margin: 8px 0; }
+[data-reading-context] details a { display: inline-block; padding-block: 6px; color: #265769; }
+
+/* Author layout rules must not reveal hidden state notices. */
+[hidden] { display: none !important; }

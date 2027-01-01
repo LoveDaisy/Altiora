@@ -96,3 +96,10 @@ button:disabled{opacity:.55;cursor:default}
 @media(min-width:751px) and (min-height:501px){#track-legend{margin-right:220px}}
 
 .track-tool-buttons{display:flex;gap:6px;flex-shrink:0}
+
+.track-comparison { font-size: 13px; line-height: 1.6; margin: 10px 0 2px; color: #526264; }
+#track-experiment [data-reading-context] { margin-top: 0; clear: both; }
+#track-experiment [data-reading-context] details { border: 0; padding: 0; }
+#track-experiment [data-reading-context] summary { font-size: 12px; font-weight: 400; }
+
+.track-actions { justify-content: flex-start; }

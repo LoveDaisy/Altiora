@@ -35,6 +35,8 @@ npm run preview
 npm run verify-static -- --out /absolute/external/evidence
 ```
 
+可单跑本次读者路径：`npm run verify-reader -- --out /absolute/external/evidence`（需先构建）。
+
 此命令针对普通静态托管（无 Vite 插件）运行桌面、手机触控与 gzip 回归，输出 JSON 和截图。更多数值、原始输入重建入口见 [研究指南](research/README.md)；[验证范围](docs/validation.md)列出可重复执行的门禁与边界。
 
 **读数的边界：** 梅里 6636 m 是模型峰顶，标称 6740 m 未被补造；贡嘎 7508.9 m 是假设点，DSM 高点约 7437.52 m；南迦约 7354.9 m 是 ASTER 填补区表面代理，未闭合到标称 7782 m 真峰。1 m 射线或细滑杆不增加约 30–60 m DSM 的精度。各站投影不同，只在同站画幅内比较，不提供现场可达性或“更壮观”的心理结论。

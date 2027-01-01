@@ -8,9 +8,11 @@
 | 发布全集 | `scripts/audit-publication.py` 遍历所有源码文件并可对照独立 NUL 路径清单；`--kind site --root dist` 另审完整静态产物、点文件与清单身份。 |
 | 数值与字节身份 | `npm test`；`python3 -B research/replay.py` 六组；独立 WGS84/ENU、THREE 射线及取整探针；派生资产 SHA 与结构。 |
 | 反例与写入保护 | research/test_replay.py 的 34 项：候选覆盖、位置漂移、配对/归属错乱与坏表；terrain-sources 的 13 项：有限支持证据与外部输出/别名写入保护。 |
-| 静态交互 | `npm run verify-static -- --out /absolute/external/evidence`：八个串行门禁，直接服务 dist，**无 Vite 中间件**。最终 validation.json 的站点清单 SHA 必须与部署制品一致。 |
+| 静态交互 | `npm run verify-static -- --out /absolute/external/evidence`：九个串行门禁，直接服务 dist，**无 Vite 中间件**。最终 validation.json 的站点清单 SHA 必须与部署制品一致。 |
 
 静态交互门禁包含：三山 16 种布局、方法／返回、梅里填谷与还原、局部 RGB/深度反例、山脊固定剖面与鞍部前后、按住原貌、窄屏与短横屏；贡嘎全 31 站、共同/放大、透视与读数；南迦六眼位加载成功/错误/恢复、分带/累计、地图和近峰裁剪反例；13 站、S05/S06、按实际距离吸附、快速切换与迟到响应、假想抬眼、手机触控。publication 门禁另检查 gzip 原始字节/哈希及浏览器解压、文章目的 URL（本地拦截的契约探针）、具体方法返回和梅里 mode 深链。
+
+读者路径门禁（也可用 `npm run verify-reader -- --out /absolute/external/evidence` 单跑）另覆盖1440/390/320宽的快捷半填、99/100通视与分辨说明、局部／山墙比较基准、贡嘎满幅近坡提示与退回、南迦B按住A及按模式就近正文回跳。正文使用本地契约探针，不替代主站联验。
 
 科学基准：梅里原谷底约 3952.296 m / 1997.361 m、峰顶被挡约 0.023889°、99% 首撞约 2174.252 m / 限制折点 2539.929 m、99.96% Float32 分步与融合路径分类不同；贡嘎 +175/+200 的控制坡距离突变；南迦约 5993.565 m 单线样本高差、s05 挡 / s06 有限检查通且 9° 仍撞近坡。具体数值和计算条件在 replay.json、各场景 verification.json 与仓内研究表格中可回查。
 

@@ -204,7 +204,7 @@ footer { display: flex; justify-content: space-between; color: var(--muted); fon
   .wall-mode #wall-readout { margin-top: 6px; }
   .wall-mode #wall-feedback { min-height: 2.8em; }
   .wall-mode #wall-details { padding: 2px 0; }
-  .wall-mode .analysis { padding-top: 8px; }
+  .wall-mode .analysis { padding-top: 0; }
 }
 
 /* Let the terrain carry the first impression; controls keep their own space. */
@@ -246,3 +246,14 @@ footer { display: flex; justify-content: space-between; color: var(--muted); fon
 @media (max-width: 850px) {
   .workbench :is(button, input, select, summary) { scroll-margin-block: 8px; }
 }
+
+.fill-presets { display: flex; gap: 6px; margin: 2px 0 6px; }
+.fill-presets button { flex: 1; min-height: 34px; font-size: 12px; }
+.fill-presets button[aria-pressed="true"] { background: #c6d3d4; }
+#comparison-baseline { font-size: 12px; line-height: 1.5; margin: 6px 0; color: var(--muted); }
+.case-numbers { padding: 2px 0; font-size: 12px; }
+@media (max-width: 650px) { .fill-presets button { min-height: 44px; } }
+
+#perception-note { position: absolute; left: 12px; bottom: 12px; max-width: min(38ch, calc(100% - 24px)); margin: 0; padding: 5px 8px; background: #edf1efed; color: #263b43; font-size: 12px; line-height: 1.6; pointer-events: none; }
+
+#hold-original.at-baseline { background: #d5ddde; color: #263b43; }

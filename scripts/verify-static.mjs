@@ -8,7 +8,7 @@ if(flag<0||!process.argv[flag+1])throw Error('Supply --out /absolute/external/ev
 const out=path.resolve(process.argv[flag+1]);
 if(out===process.cwd()||out.startsWith(process.cwd()+path.sep))throw Error('Evidence must be outside the delivery tree');
 fs.mkdirSync(out,{recursive:true});
-const scripts=['verify_three_mountains.mjs','verify_browser.mjs','verify_local_cases.mjs','verify_wall_cases.mjs','gongga/verify_browser.mjs','namcha/verify_browser.mjs','namcha/verify_parallax.mjs','verify-publication.mjs'];
+const scripts=['verify_three_mountains.mjs','verify_browser.mjs','verify_local_cases.mjs','verify_wall_cases.mjs','gongga/verify_browser.mjs','namcha/verify_browser.mjs','namcha/verify_parallax.mjs','verify-publication.mjs','verify_reader_journey.mjs'];
 const results=[];
 for(const script of scripts){
  const id=script.replaceAll('/','-').replace('.mjs','');
