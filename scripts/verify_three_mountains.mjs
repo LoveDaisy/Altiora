@@ -141,7 +141,8 @@ try {
   // The q correction is tested against actual projected roots, including broad gaps.
   const ctx = await context({ width: 1366, height: 768 }), page = await ctx.newPage();
   await page.goto(origin); await ready(page, 'meili'); await page.locator('#mode-wall').click();
-  assert.match(await page.locator('#wall-level-help').textContent(), /量线仰角.*中心天际线仰角.*八档非等距/s);
+  assert.match(await page.locator('#wall-level-help').textContent(), /抬高量线.*八档非等距/s);
+    assert.match(await page.locator('#wall-details').textContent(), /量线仰角.*中心天际线仰角.*八档/s);
   await page.locator('#wall-details summary').click();
   for (const [name, index, expectedWidth] of [['real', 2, .872996], ['real', 3, 3.657606], ['wall', 5, .001349]]) {
     await page.selectOption('#wall-case', name);

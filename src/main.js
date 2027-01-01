@@ -1,3 +1,4 @@
+import { setReadingContext } from './reading.js';
 import { mountNavigation } from './navigation.js';
 import { keepMeiliFocusVisible } from './meili-focus.js';
 import * as THREE from "three";
@@ -218,7 +219,9 @@ async function init() {
     if (next !== amount) renderer.shadowMap.needsUpdate = true;
     amount = next;
     uniforms.fill.value = amount;
+    $("hold-original").classList.toggle("at-baseline", mode === "overall" && amount === 0 && heldAmount === null);
     $("fill").value = amount * 100;
+    document.querySelectorAll("[data-fill]").forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.fill) === amount * 100)));
     $("fill-value").textContent = `${Number((amount * 100).toFixed(2))}%`;
     $("fill").setAttribute(
       "aria-valuetext",
@@ -254,6 +257,10 @@ async function init() {
     releaseOriginal();
     if (mode === "overall") overallAmount = amount;
     mode = next; localName = name;
+    const url = new URL(location.href);
+    if (next === 'overall') url.searchParams.delete('mode');
+    else url.searchParams.set('mode', next);
+    history.replaceState(null, '', url);
     $("local-case").value = name;
     applyTerrain(next === "wall" ? wallTerrain(model, wallName) : next === "local" ? localTerrain(model, name) : model.terrain);
     uniforms.diagnostic.value = Number(next !== "overall");
@@ -265,9 +272,15 @@ async function init() {
     document.body.classList.toggle('wall-active', next === 'wall');
     const titles = {overall:['填平眼前的峡谷','站在飞来寺附近，望向卡瓦格博。改变眼前谷地，追踪遮挡。'],local:['只挖填一小块','同样的改动，放在哪里会改变眼前的山？'],wall:['山脊两翼','固定穿峰剖面，比较两翼；山不动，再抬一条量线。']};
     document.querySelector('h1').textContent=next==='overall'?'梅里雪山':'梅里 · '+titles[next][0];
-    document.querySelector('.intro p').textContent=next==='overall'?'眼前的峡谷，是怎样被遮住的？':titles[next][1];
+    document.querySelector('.intro p').textContent=next==='overall'?'先猜：把澜沧江大峡谷填平，雪山会矮多少？':titles[next][1];
     document.querySelector('.experiment').textContent=next==='wall'?'表面模型 · 假想两翼':'表面模型 · 假想挖填';
     document.title=titles[next][0]+' · Altiora';
+    setReadingContext('meili', next);
+    $('comparison-baseline').textContent = next === 'wall'
+      ? '与真实两翼比较；穿峰剖面和峰顶不变。'
+      : next === 'local' ? '从未填谷的原貌出发；本组原貌也用诊断光照。'
+      : '相机与峰顶不动；与同机位原貌比较。';
+    $('hold-original').textContent = next === 'wall' ? '按住看真实两翼' : '按住看原貌';
     $('wall-controls').hidden=next!=='wall';
     $('wall-analysis').hidden=next!=='wall';
     $("overall-controls").hidden = next !== "overall";
@@ -299,6 +312,7 @@ async function init() {
     $("local-case").disabled = false;
     $("mode-overall").disabled = $("mode-local").disabled = $("mode-wall").disabled = false;
     $("wall-case").disabled = false;
+    document.querySelectorAll("[data-fill]").forEach(b => b.disabled = false);
     update(saved * 100);
   };
   const holdOriginal = () => {
@@ -309,6 +323,7 @@ async function init() {
     $("local-case").disabled = true;
     $("mode-overall").disabled = $("mode-local").disabled = $("mode-wall").disabled = true;
     $("wall-case").disabled = true;
+    document.querySelectorAll("[data-fill]").forEach(b => b.disabled = true);
     $("hold-original").setAttribute("aria-pressed", "true");
     $("state-label").textContent = "对照 · 原始地形";
   };
@@ -418,6 +433,11 @@ async function init() {
     if (sightState.blocker) select(sightState.blocker.d);
   });
   $("pick-peak").addEventListener("click", () => select(model.dist));
+  document.querySelectorAll('[data-fill]').forEach(button => {
+    button.disabled = false;
+    button.addEventListener('click', () => update(Number(button.dataset.fill)));
+  });
+  setReadingContext('meili', 'overall');
   $("near-full").addEventListener("click", () => update(99));
   $("reset").addEventListener("click", () => {
     releaseOriginal();
@@ -621,6 +641,14 @@ function drawSection() {
     : valleySight.visible
       ? "原谷底位置的表面在网格中刚能通视；与前坡的角隙远小于一个像素，不能据此声称人眼已能辨认。"
       : `填谷 ${Number((amount * 100).toFixed(2))}%：原谷底位置仍在前坡后面。试试 99% 与 100%，再点“限制坡折”。`;
+  $('perception-note').hidden = mode !== 'overall' || amount < .99;
+  $('perception-note').textContent = valleySight.roundingSensitive
+    ? '此处的通视判定对取整敏感；通视不等于人眼可辨。'
+    : valleySight.visible ? '网格中刚能通视；微小角隙不代表人眼能分辨。'
+    : '此处仍被前坡遮挡；通视变化不等于人眼可辨。';
+  if (mode === 'overall') $('fill-help').textContent = amount >= .99
+    ? '99%与100%的画面差异极小。视线通达是几何判定；100%的微小角隙不代表人眼能分辨。'
+    : '拖动抬升谷地，留意山脚与峰顶；按住看原貌。';
   if (mode === "local") {
     const baseline = sectionMetrics(model, model.terrain, orig);
     const current = sectionMetrics(model, terrain, pts);

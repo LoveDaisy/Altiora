@@ -18,6 +18,7 @@
         <div class="scenes">
           <figure class="overview"><canvas id="view" role="img" aria-label="真实表面模型生成的同角度山景"></canvas><figcaption><strong>共同视场 8° × 4°</strong> · 仰角 5–9°，白框对应中心放大。</figcaption></figure>
           <figure class="detail"><canvas id="detail" role="img" aria-label="中心方向二度等角放大山景"></canvas><figcaption><strong>中心放大 2° × 2°</strong> · 仰角 6–8°，横纵同角比例。</figcaption></figure>
+          <div id="occlusion-notice" class="occlusion-notice" hidden><p role="status">满屏是近坡，山仍被挡在后面。</p><button id="return-window">退回 +175 m</button></div>
         </div>
         <div class="legend"><span><i class="terrain near"></i>近坡</span><span><i class="terrain far"></i>远脊</span><span><i class="terrain mass"></i>目标山体表面</span><span><i class="diamond"></i>7508.9 m 假设点</span><span><i class="control"></i>挡山的地形</span></div>
         <p id="picked" class="picked">点山景量取该方向第一表面（采样）；挡山读数取目标方向的最大仰角前景坡，距离可不同。</p>
@@ -36,6 +37,7 @@
         </dl><p id="explanation"></p></div>
         <p class="caption">1° = 60′（角分）。菱形仅标假设点方向，不能确认真峰可见。</p>
         <p id="status" role="status">正在读取 A 点地形…</p>
+        <div data-reading-context></div>
         <details class="numbers"><summary>当前站位的更多读数</summary><p>到目标 / 地面高差：<span id="relief">—</span></p></details>
       </aside>
 
@@ -57,7 +59,7 @@
       <a class="return-link" href="#" data-return-scene>↑ 回到山景与操作</a>
     </section>
   </main>
-  <noscript>此地形场景需要 JavaScript。请通过根目录 npm run dev 打开 /gongga.html。</noscript>
+  <noscript>此地形场景需要 JavaScript。<a href="/method.html#gongga">阅读贡嘎方法与比较条件</a>。</noscript>
   <script type="module" src="/src/gongga/main.js"></script>
 </body>
 </html>

@@ -18,6 +18,16 @@ export function mountNavigation() {
     <nav aria-label="山名导航">${mountains.map(([id, href, name]) =>
       `<a href="${href}"${id === mountain ? ' aria-current="page"' : ''}>${name}</a>`).join('')}</nav>
     <a class="method-link" href="${method}">数据与方法</a><a class="reading-jump reading-nav" href="#reading">文章·研究 ↗</a>`;
+  const revealHash = () => {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target) return;
+    for (let parent = target; parent; parent = parent.parentElement)
+      if (parent.tagName === 'DETAILS') parent.open = true;
+  };
+  revealHash();
+  window.addEventListener('hashchange', revealHash);
   // Hash links reveal their destination and provide a keyboard return path.
   header.querySelector('.method-link').addEventListener('click', () => {
     const target = document.querySelector(method);
@@ -41,6 +51,6 @@ export function mountNavigation() {
       const box = control.getBoundingClientRect();
       if (box.top < 8 || box.bottom > innerHeight - 8) control.scrollIntoView({ block: 'center' });
     }
-    history.replaceState(null, '', location.pathname + (mountain === 'namcha' ? location.search : ''));
+    history.replaceState(null, '', location.pathname + location.search);
   }));
 }

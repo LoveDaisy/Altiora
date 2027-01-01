@@ -1,6 +1,8 @@
+import { setReadingContext } from '../reading.js';
 import './style.css';
 import { mountNavigation } from '../navigation.js';
 mountNavigation();
+setReadingContext('gongga');
 import { decodeTerrain, VIEWS, sampleTerrain, terrainColor, stationName, distanceText, marginText, centreReading, profileFrame } from './model.js';
 
 const $ = s => document.querySelector(s);
@@ -57,6 +59,7 @@ async function select(offset) {
     const {exposedMinutes}=centreReading(s);
     $('#surface-margin').textContent = exposedMinutes>0 ? `${exposedMinutes.toFixed(2)}′` : '0′ · 被挡';
     const near=s.control_distance_m<1000;
+    $('#occlusion-notice').hidden = !(near && s.control_elevation_deg > 9);
     $('#explanation').textContent = near
       ? `眼前近坡挡住中心山体。坡面升至 ${s.control_elevation_deg.toFixed(2)}°，超出共同视场上沿 9°（中心放大上沿 8°）；满屏坡色就是眼前地形。`
       : exposedMinutes>0
@@ -211,6 +214,7 @@ for(const [id,view] of [['view',VIEWS.overview],['detail',VIEWS.detail]]) $('#'+
   const sample=sampleTerrain(terrain,az,el);
   $('#picked').textContent=`相对方位 ${az.toFixed(2)}°，仰角 ${el.toFixed(2)}°：${sample?`第一表面（采样） · ${sample.mass?'目标圆内 DSM':'前景 / 其他 DSM'}，距你 ${distanceText(sample.distance)}`:'这里没有地形表面（天空）'}。挡山读数取目标方向的最大仰角前景坡，距离可不同。`;
 });
+$('#return-window').addEventListener('click', () => { select(175); $('#station').focus({preventScroll:true}); });
 $('#station').addEventListener('input',e=>select(Number(e.target.value)));
 $('#west').addEventListener('click',()=>select(Math.max(-300,Number($('#station').value)-25)));
 $('#east').addEventListener('click',()=>select(Math.min(450,Number($('#station').value)+25)));
