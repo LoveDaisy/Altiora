@@ -62,6 +62,10 @@
     td:first-child {
       text-align: left;
     }
+    details { margin: 12px 0; }
+    summary { cursor: pointer; min-height: 44px; align-content: center; }
+    nav a { display: inline-block; padding: 8px 0; }
+    :focus-visible { outline: 2px solid #1d5fbf; outline-offset: 3px; }
     small {
       font-size: 12px;
       color: #555;
@@ -70,19 +74,20 @@
   <nav aria-label="山名导航"><a href="/">← 梅里山景</a> · <a href="/gongga.html">贡嘎</a> · <a href="/namcha.html">南迦巴瓦</a></nav>
   <h1>三座山，三组有条件的实验</h1>
   <p>从具体问题进入方法，再回到同一实验。<a href="https://wonderloom.space/writing/mountains/">系列导读</a> · <a href="https://wonderloom.space/projects/altiora/">项目介绍</a></p>
+  <nav aria-label="方法目录"><a href="#meili">填谷与山墙</a> · <a href="#gongga">贡嘎换站</a> · <a href="#namcha">南迦眼位</a> · <a href="#rebuild">重建与复核</a></nav>
   <section id="meili"><h2>梅里：填谷、局部挖填与山脊两翼</h2>
-  <p><a href="/">整体填谷</a> · <a href="/?mode=local">局部挖填</a> · <a href="/?mode=wall">山脊两翼</a>。约 60 m 抽稀网格，针孔相机，球形曲率，无折射。6636 m 为模型峰顶；原谷底 3.952 km / 1997.361 m；50% 抬升约 718 m 仍被挡，99.96% 有 Float32 运算路径分歧。下文详列梅里算法与复现。</p>
-  <p>第二篇使用 70° 水平视场的卫星纹理模拟，部分近景侵蚀锐化；本站使用示意雪色、光照与不同画幅。文章 flat_to_eye 是填成与眼位地面同高的平地；本站 100% 沿曲率网格变形，100% 理想角隙仅 0.000012°，不能称为肉眼可辨。文章山墙是 ±50°、14–29 km 的露出角域；本站 W/T 为 ±30° 内量线以上的中心连续／总角宽。相同机制不意味着指标相同。</p>
+  <p><a href="/">整体填谷</a> · <a href="/?mode=local">局部挖填</a> · <a href="/?mode=wall">山脊两翼</a>。</p><p>改变谷地或两翼，与同机位原貌比较；先看山景，再追踪视线。</p><details><summary>模型条件、99% / 100%与文章的区别</summary><p>约 60 m 抽稀网格，针孔相机，球形曲率，无折射。6636 m 为模型峰顶；原谷底 3.952 km / 1997.361 m；50% 抬升约 718 m 仍被挡，99.96% 有 Float32 运算路径分歧。下文详列梅里算法与复现。</p>
+  <p>第二篇使用 70° 水平视场的卫星纹理模拟，部分近景侵蚀锐化；本站使用示意雪色、光照与不同画幅。文章 flat_to_eye 是填成与眼位地面同高的平地；本站 100% 沿曲率网格变形，100% 理想角隙仅 0.000012°，不能称为肉眼可辨。文章山墙是 ±50°、14–29 km 的露出角域；本站 W/T 为 ±30° 内量线以上的中心连续／总角宽。相同机制不意味着指标相同。</p></details><p><a href="#meili-details">本页网格与算法细节</a> · <a href="https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/README.md">研究资料与复算</a></p>
   <p><a href="https://wonderloom.space/writing/articles/mountains-2/#hidden-valley">第二篇 §2 澜沧江大峡谷</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#mountain-wall">§3 山墙有多宽</a></p></section>
   <section id="gongga"><h2>贡嘎：眼位与角窗</h2>
-  <p><a href="/gongga.html">回到贡嘎 31 眼位</a>。GLO-30、WGS84 测地线、有效地球半径，折射 k=0.13；眼高随地面 +2 m。本站 +175 → +200 m 跨 25 m，最大仰角前景坡约从 26.62 km 换到 25 m。文章第二篇的 +175/+185 m 跨 10 m，不能在滑杆里寻找 +185。文章第二篇用 DSM 山顶约 7437.52 m；本站 7508.9 m 为独立假设点，未拔高表面；第一篇标称峰高与前景窗口也不证明峰尖可见。</p>
+  <p><a href="/gongga.html">回到贡嘎 31 眼位</a>。</p><p>试试 +175 → +200，近坡填满视场后可以退回。</p><details><summary>本站25米与文章10米的比较条件</summary><p>GLO-30、WGS84 测地线、有效地球半径，折射 k=0.13；眼高随地面 +2 m。本站 +175 → +200 m 跨 25 m，最大仰角前景坡约从 26.62 km 换到 25 m。文章第二篇的 +175/+185 m 跨 10 m，不能在滑杆里寻找 +185。文章第二篇用 DSM 山顶约 7437.52 m；本站 7508.9 m 为独立假设点，未拔高表面；第一篇标称峰高与前景窗口也不证明峰尖可见。</p></details>
   <p><a href="https://wonderloom.space/writing/articles/mountains-1/#gongga-window">第一篇 §4 看得见多少</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#viewpoint-parallax">第二篇 §4 在哪里看山</a> · <a href="https://github.com/LoveDaisy/Altiora/blob/main/research/gongga/README.md">输入与复建</a></p></section>
   <section id="namcha"><h2>南迦巴瓦：近坡视差与有限六眼位</h2>
-  <p><a href="/namcha.html">13 站拖动眼位</a> · <a href="/namcha.html?mode=eyes">六个眼位</a>。球半径 6371008.8 m、无折射、原生约 30 m DSM；表面代理 7354.8857 m 位于 ASTER 填补区，未闭合到标称 7782 m 真峰。单线最优高差约 5993.6 m 仅针对已检验候选；九点眼位不是整个邻域保证。西侧 8–12 km 子集眼位不是文章索松村 18 km 的相机。</p>
-  <p>第一篇采用标称峰高、R=6371 km、k=0.13，并排除峰周 500 m；本站检查近峰末段，保留“裁剪会误判”的反例。第二篇 A/B 约 87 m、地面 +2 m 与本站路径两端相承，但文章有纹理与近景锐化，不能按像素核对。本站 13 站非等距，s05 距 A 19.10575 m、s06 为 21.83515 m；同一远坡点由挡转为有限检查通，不是连续临界值。s06 的 9° 射线仍撞约 161 m 近坡；天际线、首次命中与绘图区间代表样点须分读。</p>
+  <p><a href="/namcha.html">13 站拖动眼位</a> · <a href="/namcha.html?mode=eyes">六个眼位</a>。</p><p>选B并按住看A，比较同一近坡与远坡的位置；六眼位另问距离与高差。</p><details><summary>代理端点、眼高与文章的区别</summary><p>球半径 6371008.8 m、无折射、原生约 30 m DSM；表面代理 7354.8857 m 位于 ASTER 填补区，未闭合到标称 7782 m 真峰。单线最优高差约 5993.6 m 仅针对已检验候选；九点眼位不是整个邻域保证。西侧 8–12 km 子集眼位不是文章索松村 18 km 的相机。</p>
+  <p>第一篇采用标称峰高、R=6371 km、k=0.13，并排除峰周 500 m；本站检查近峰末段，保留“裁剪会误判”的反例。第二篇 A/B 约 87 m、地面 +2 m 与本站路径两端相承，但文章有纹理与近景锐化，不能按像素核对。本站 13 站非等距，s05 距 A 19.10575 m、s06 为 21.83515 m；同一远坡点由挡转为有限检查通，不是连续临界值。s06 的 9° 射线仍撞约 161 m 近坡；天际线、首次命中与绘图区间代表样点须分读。</p></details>
   <p><a href="https://wonderloom.space/writing/articles/mountains-1/#relative-height">第一篇 §2 相对高差</a> · <a href="https://wonderloom.space/writing/articles/mountains-1/#viewshed-envelope">§3 从山顶往下看</a> · <a href="https://wonderloom.space/writing/articles/mountains-2/#viewpoint-parallax">第二篇 §4 在哪里看山</a> · <a href="https://github.com/LoveDaisy/Altiora/blob/main/research/namcha/ENDPOINTS.md">端点审计</a></p></section>
   <p>章节 ID 是主站接入契约，尚需站主开通与实测；当前构建不代表线上已经可访问。</p>
-  <h2>梅里的网格、相机与计算细节</h2>
+  <h2 id="meili-details">梅里的网格、相机与计算细节</h2>
   <p>
     这是一项固定观察点的地形思想实验。依据是公开数字表面模型（含编辑与填补）；假想的是有限区域里的挖填和两翼变形；“看起来是否更高”留给观看者判断。地形高差、相机和光照在操作中不作夸张或重构。
   </p>
@@ -347,7 +352,7 @@
     取整探针瞄准取整后的表面，避免把离面点当成目标；实际光栅化仍受
     GPU、抗锯齿、深度缓冲和像素中心影响。
   </p>
-  <h2>重建与复核</h2>
+  <h2 id="rebuild">重建与复核</h2>
   <p>正常启动无需 Python、私有数据或旧仓库。仓库根目录：</p>
   <pre>
 npm ci

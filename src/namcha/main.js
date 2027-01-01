@@ -1,3 +1,4 @@
+import { setReadingContext } from '../reading.js';
 import {verifiedJson,verifiedBinary,validateSurface} from './assets.mjs';
 import './style.css';
 import './parallax.css';
@@ -26,7 +27,7 @@ $('#app').innerHTML=`<header data-altiora-nav data-mountain="namcha" data-method
 <div class="curve-head"><h2>距离与高差</h2><div class="segmented" role="group" aria-label="曲线含义"><button id="band" aria-pressed="true">逐公里分带</button><button id="radius" aria-pressed="false">半径内累计</button></div></div><svg id="curve" viewBox="0 0 900 173" role="group" aria-label="距离—高差曲线，彩色点可切换眼位"></svg><div id="curve-choices" hidden aria-label="东侧密集眼位选择"></div><p class="curve-note" id="curve-note"></p>
 </section><aside aria-label="眼位选择与结果"><h2>换个眼位，再看山</h2><div id="stations" role="group" aria-label="四个原生眼位"></div>
 <div class="reading" aria-live="polite"><div><strong id="drop"></strong><span>目标 − 地面高差</span></div><div><strong id="angle"></strong><span>目标方向仰角</span></div></div><div class="verdict"><span id="status"></span><p id="story"></p></div><button id="perturb">北移 30 米 / 眼高 1 米</button>
-<div class="map-wrap"><canvas id="map" aria-label="同一 DSM 的眼位相对位置图"></canvas><svg id="map-overlay" preserveAspectRatio="none" viewBox="0 0 360 175" role="group" aria-label="可选择的计算眼位地图"></svg><span>北 ↑ · DSM 位置（非等距）</span></div><p class="position" id="position"></p></aside></div>
+<div data-reading-context></div><div class="map-wrap"><canvas id="map" aria-label="同一 DSM 的眼位相对位置图"></canvas><svg id="map-overlay" preserveAspectRatio="none" viewBox="0 0 360 175" role="group" aria-label="可选择的计算眼位地图"></svg><span>北 ↑ · DSM 位置（非等距）</span></div><p class="position" id="position"></p></aside></div>
 <div class="bottom-note"><p>看到的是 <b>7354.9 米表面代理端点</b>，在 ASTER 填补区，尚未确认为真实主峰。</p><button id="negative">查看近峰裁剪反例 ↗</button></div>
 </div><section class="explanation" id="method"><div id="track-method"></div><div id="legacy-method" hidden><h2>数据与方法 · 哪些结论仍有条件？</h2><p class="cross-view-note">本站各眼位共用角尺度；三座山的投影与视场不同，不能直接跨图比较山高。米数是目标减地面的高差，角度是目标相对眼睛水平面的方向仰角，都不等于眼见的一整面山。</p><div class="method-grid"><article><h3>山景有层次，判定另有细线</h3><p>山景来自真实 GLO-30 DSM 可见表面，以等角柱面投影重建；各眼位横纵一度等长，同画幅共用 60° 水平视场、15° 中心仰角。坡面侧光、雪色与空气透视是示意，不是照片。点山坡能查看该层距离，并在位置图与剖面中定位。</p><p>画面方位步长 0.05°，远处距离步长至 40 米、仰角量化 0.012°；中心射线额外保留 1 米采样。精确通视取原研究完整射线，自峰周 0.25 米起，不删近峰地形。1 米采样没有创造 1 米精度，绘图中的细缝也不构成可见证据。</p></article>
 <article><h3>7354.9 与 7782 不能拼成一座山</h3><p>GLO 在公开标注坐标仅约 6243 米，附近最高像元 7354.9 米与其相距约 1.33 公里。该端点处已确认是 ASTER 填补；其他表面产品与卫星小窗也未闭合真实峰位与峰高。</p><p>只把目标抬到 7782 米，固定东侧单线原点可得 6420.7 米高差；换坐标并重新搜索还会改变可见候选。这些都是空中的端点假设，未改动山体，不能画成真山或当作误差上下界。旧说“约 33 公里、6300 米”仍未决。</p></article>
@@ -38,6 +39,7 @@ mountNavigation();
 const trackView = mountParallax();
 function switchExperiment(value) {
  const track=value==='parallax';
+ setReadingContext('namcha', value);
  document.body.dataset.namchaMode=value;
  for (const [id,show] of [['track-experiment',track],['track-method',track],['legacy-experiment',!track],['legacy-method',!track]]) $('#'+id).hidden=!show;
  for(const id of ['parallax','eyes']) $('#mode-'+id).setAttribute('aria-pressed',String(value===id));
@@ -128,6 +130,7 @@ new ResizeObserver(()=>guardLegacyDraw(drawProfile)).observe($('#profile'));
 function legacyControls(){
  const enabled=legacyState==='ready';
  $('#legacy-experiment').dataset.loadState=legacyState;
+ $('#legacy-experiment [data-reading-context]').inert=!enabled;
  for(const el of document.querySelectorAll('#legacy-experiment .explorer button, #negative')){
   if(el.id!=='legacy-retry')el.disabled=!enabled;
  }

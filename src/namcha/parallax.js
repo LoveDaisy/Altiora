@@ -18,6 +18,8 @@ export function mountParallax(){
  <div class="track-control-line"><label for="track-distance">距 A <output id="track-distance-label">—</output></label><span id="track-path-kind">等待已核验的眼位清单</span></div>
  <div class="track-range-row"><button id="track-prev" aria-label="前一站" disabled>← 前站</button><div class="track-range"><input id="track-distance" type="range" min="0" max="1" step="any" value="0" aria-label="距A实际米数，吸附已计算站点" disabled><div id="track-ticks" aria-hidden="true"></div></div><button id="track-next" aria-label="后一站" disabled>后站 →</button></div>
  <div class="track-actions"><div id="track-stations" role="group" aria-label="关键眼位"></div><button id="track-hold" aria-pressed="false" disabled>按住看 A</button></div>
+ <p id="track-compare-prompt" class="track-comparison">选 B，再按住看 A；松开回到所选站。各站瞄准同一目标，眼高和朝向随站位改变。</p>
+ <div data-reading-context></div>
  <p id="track-pick-note">点击坡面，查看绘图区间上沿的代表样点；不是精确点击交点。</p>
  <details id="track-depth"><summary>为什么天际线已到远山，低一度仍撞近坡？</summary><div id="track-depth-readings"></div><p>细线取各站自身朝向右10°：天际线找该方位最高方向的控制地形；9° / 10°射线找各自首次命中，不能把天际线距离套给整列。固定远坡点则有自己的地理坐标，并非每站重选右10°点。</p><label class="track-ray-toggle"><input id="track-rays" type="checkbox"> 在山景中标出右10°列及9° / 10°方向</label><p id="track-ray-status" role="status"></p><div id="track-geometry"></div></details>
  <details id="track-control"><summary>另一个问题：A不移动，只把眼睛抬高呢？</summary><p>保持 A 的经纬度与朝向，把眼睛抬到 B 的绝对高程 1378.56 m；相对 A 地面为 17.24 m。这是独立假想，不是路径第14站，不能分摊视差、眼高和转向的贡献百分比。</p><button id="track-raised">查看 A 原地抬眼</button><button id="track-resume">回到所选路径站</button><p id="track-control-note"></p></details>
@@ -41,7 +43,7 @@ export function mountParallax(){
   data=value;
   $('#track-distance').max=data.stations.at(-1).distance_from_A_m;
   $('#track-ticks').innerHTML=data.stations.map(s=>`<i style="left:${100*s.distance_from_A_m/data.stations.at(-1).distance_from_A_m}%"></i>`).join('');
-  $('#track-stations').innerHTML=['s00','s05','s06','s12'].map(id=>{const s=data.stations.find(s=>s.id===id);return `<button data-station="${s.id}">${stationName(s)} · ${nf(s.distance_from_A_m)} m</button>`;}).join('');
+  $('#track-stations').innerHTML=['s00','s05','s06','s12'].map(id=>{const s=data.stations.find(s=>s.id===id);return `<button data-station="${s.id}">${stationName(s)}${s.id==='s12'?' · 与A比较':''}</button>`;}).join('');
  }
  function updateControls(){
   root.querySelectorAll('#track-distance,#track-prev,#track-next,#track-hold,#track-raised,#track-resume').forEach(el=>el.disabled=!data);
@@ -75,11 +77,15 @@ export function mountParallax(){
  function select(i){if(!data)return;pathIndex=Math.max(0,Math.min(12,i));raised=false;holding=false;requestFrame();}
  function render(){
   if(!displayed)return;const s=displayed.station,n=s.points[near],f=s.points[far];
-  $('#track-frame').textContent=`${stationName(s)} · ${s.kind==='hypothetical_raised_eye'?'非路径站':`距A ${nf(s.distance_from_A_m)} m`} · 眼睛 ${nf(s.eye_absolute_m)} m`;
-  $('#track-legend').innerHTML=`<span class="track-near">◆ 同一近坡点 · ${nf(n.relative_deg)}° / ${nf(n.elevation_deg)}°</span><span class="track-far">${f.los.visible?'●':'×'} 同一远坡点 · ${f.los.visible?'有限检查通':'被挡方向'} · ${nf(f.elevation_deg)}°</span><span>○ 代理端点 ${nf(s.target_angle_deg,3)}°</span>`;
+  $('#track-compare-prompt').textContent = (holding
+    ? '正在按住看A；松开回到所选站。' : s.id === 's12'
+    ? '现在是B：按住看A，松开回到B；留意右侧同一近坡点的位置。'
+    : '选B，再按住看A；松开回到所选站。') + '各站瞄准同一目标，眼高和朝向随站位改变。';
+  $('#track-frame').textContent=`${stationName(s)} · ${s.kind==='hypothetical_raised_eye'?'非路径站':`距A ${nf(s.distance_from_A_m)} m`}`;
+  $('#track-legend').innerHTML=`<span class="track-near">◆ 同一近坡点</span><span class="track-far">${f.los.visible?'●':'×'} 同一远坡点 · ${f.los.visible?'有限检查通':'被挡方向'}</span><span>○ 表面代理端点</span>`;
   $('#track-legend').hidden=!marks;
   $('#track-depth-readings').innerHTML=`<h3>${stationName(s)} · 自身朝向右10°</h3><dl><div><dt>天际线控制地形</dt><dd>${distance(s.relative10.distance_m)} <small>/ 仰角 ${nf(s.relative10.angle_deg,4)}°</small></dd></div><div><dt>仰角9°首次命中</dt><dd>${distance(s.first_hits['9']?.distance_m)}</dd></div><div><dt>仰角10°首次命中</dt><dd>${distance(s.first_hits['10']?.distance_m)}</dd></div></dl><p>${s.id==='s06'?'远脊已控制天际线，但9°方向仍先撞约161米近坡；10°方向才到约25.22公里远坡。':'距离来自指定方向精算，不是点击代表点或整列统一深度。'}</p>`;
-  $('#track-geometry').innerHTML=`<p>当前眼位 ${nf(s.lon,8)}°E / ${nf(s.lat,8)}°N；地面 ${nf(s.ground_m,3)} m，眼高 +${nf(s.eye_m,3)} m。朝向 ${nf(s.azimuth_deg,5)}°；相对A转向 +${nf(s.heading_change_from_A_deg,5)}°。</p><p>固定近点 ${nf(data.targets[near].lon,8)}°E / ${nf(data.targets[near].lat,8)}°N，${nf(data.targets[near].height_m,3)} m；当前距眼 ${distance(n.distance_m)}，${n.los.visible?'有限检查通':'挡'}。</p><p>固定远点 ${nf(data.targets[far].lon,8)}°E / ${nf(data.targets[far].lat,8)}°N，${nf(data.targets[far].height_m,3)} m；当前相对方位 +${nf(f.relative_deg,6)}°，距眼 ${distance(f.distance_m)}；${f.los.visible?'有限检查通':'被挡'}。全线最小径向净空 ${nf(f.los.min_clearance_m,6)} m；内缩30米诊断 ${nf(f.los.interior30_clearance_m,6)} m，不能代替全线判定或当作现场余量。</p>`;
+  $('#track-geometry').innerHTML=`<p>当前眼位 ${nf(s.lon,8)}°E / ${nf(s.lat,8)}°N；眼睛绝对高程 ${nf(s.eye_absolute_m)} m；地面 ${nf(s.ground_m,3)} m，眼高 +${nf(s.eye_m,3)} m。朝向 ${nf(s.azimuth_deg,5)}°；相对A转向 +${nf(s.heading_change_from_A_deg,5)}°。</p><p>固定近点 ${nf(data.targets[near].lon,8)}°E / ${nf(data.targets[near].lat,8)}°N，${nf(data.targets[near].height_m,3)} m；当前相对方位 +${nf(n.relative_deg)}° / 仰角 ${nf(n.elevation_deg)}°，距眼 ${distance(n.distance_m)}，${n.los.visible?'有限检查通':'挡'}。</p><p>固定远点 ${nf(data.targets[far].lon,8)}°E / ${nf(data.targets[far].lat,8)}°N，${nf(data.targets[far].height_m,3)} m；当前相对方位 +${nf(f.relative_deg,6)}° / 仰角 ${nf(f.elevation_deg)}°，距眼 ${distance(f.distance_m)}；${f.los.visible?'有限检查通':'被挡'}。全线最小径向净空 ${nf(f.los.min_clearance_m,6)} m；内缩30米诊断 ${nf(f.los.interior30_clearance_m,6)} m，不能代替全线判定或当作现场余量。代理端点仰角 ${nf(s.target_angle_deg,3)}°。</p>`;
   $('#track-pick-note').textContent='点击坡面，查看绘图区间上沿的代表样点；不是精确点击交点。';
   $('#track-control-note').textContent=s.kind==='hypothetical_raised_eye'?'当前显示独立假想：固定远坡点通过有限检查；不表示整幅山景与B相同。':'';
   updateRayControls();draw();

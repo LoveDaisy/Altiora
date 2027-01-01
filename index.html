@@ -18,7 +18,7 @@
         <div>
           <h1>梅里雪山</h1>
           <p>
-            眼前的峡谷，是怎样被遮住的？
+            先猜：把澜沧江大峡谷填平，雪山会矮多少？
           </p>
         </div>
         <span class="experiment">表面模型 · 假想填谷</span>
@@ -38,13 +38,14 @@
         <button id="sight-marker" aria-label="选中这条方向在山景中的首次落点">
           <i></i><span id="sight-marker-text"></span>
         </button>
+        <p id="perception-note" hidden></p>
       </section>
       <div class="scene-caption"><span id="view-label">飞来寺附近 → 卡瓦格博</span><span id="state-label">原始地形</span><button id="enlarge" aria-pressed="false">展开山景</button></div>
       <p class="scene-note">GLO 派生表面 · 示意雪色与光影 · 高差不夸张 · 固定相机</p>
       </div>
       <aside class="workbench" aria-label="填谷与视线操作台">
       <section class="control" aria-label="填谷控制">
-        <div class="mode-row" role="group" aria-label="实验范围"><button id="mode-overall" aria-pressed="true">整体填谷</button><button id="mode-local" aria-pressed="false">局部挖填</button><button id="mode-wall" aria-pressed="false">山脊两翼</button></div>
+        <div class="mode-row" role="group" aria-label="实验范围"><button id="mode-overall" aria-pressed="true">整体填谷</button><button id="mode-local" aria-pressed="false">局部挖填</button><button id="mode-wall" aria-pressed="false">山墙两翼</button></div>
         <div id="overall-controls">
         <div class="slider-title">
           <label for="fill">抬升眼前的谷地</label
@@ -63,6 +64,7 @@
             aria-describedby="fill-help"
           /><span>填平</span>
         </div>
+        <div class="fill-presets" role="group" aria-label="填谷程度"><button data-fill="50" disabled>半填</button><button data-fill="99" disabled>99%</button><button data-fill="100" disabled>100%</button></div>
         </div>
         <div id="local-controls" hidden>
           <label for="local-case">只改一小块，看山景是否改变</label>
@@ -74,31 +76,32 @@
             <option value="visible_718">8 km 坡面抬高 +718 米</option>
           </select>
           <p id="case-help"></p>
-          <p id="local-metrics"></p>
+          <details class="case-numbers"><summary>本次挖填的剖面读数</summary><p id="local-metrics"></p></details>
         </div>
         <div id="wall-controls" hidden>
           <label for="wall-case">固定剖面，只改两翼</label>
           <select id="wall-case"><option value="real">真实地形</option><option value="narrow">假想 · 两翼降低</option><option value="wall">假想 · 两翼抬宽</option></select>
           <div class="slider-title"><label for="wall-level">山不动，抬一条量线</label><output id="wall-q"></output></div>
-          <p id="wall-level-help">q = 量线仰角 ÷ 中心天际线仰角；八档非等距。</p>
+          <p id="wall-level-help">向右抬高量线，观察山墙何处断开；八档非等距。</p>
           <input id="wall-level" type="range" min="0" max="7" step="1" value="3" aria-describedby="wall-level-help wall-feedback" />
           <div class="wall-presets"><button id="wall-before">鞍部前</button><button id="wall-after">鞍部后</button><button data-wall-q="0.8">.800</button><button data-wall-q="0.95">.950</button></div>
 
           <p id="wall-readout" aria-live="polite"></p>
           <label class="check"><input id="wall-lines" type="checkbox" checked />显示量线与断口位置</label>
         </div>
-        <div class="compare-row"><button id="hold-original" disabled>按住看原貌</button><button id="reset" disabled>还原</button></div>
+        <p id="comparison-baseline">相机与峰顶不动；与同机位原貌比较。</p>
+        <div class="compare-row"><button id="hold-original" disabled>按住看原貌</button><button id="reset" disabled>全部复位</button></div>
         <div id="wall-analysis" hidden>
           <p id="wall-feedback"></p>
           <details id="wall-details"><summary>数值放大 · 为何突然变窄</summary>
             <svg id="wall-zoom" viewBox="0 0 300 165" role="img" aria-label="鞍部仰角曲线的数值放大"></svg>
             <p id="wall-zoom-note"></p>
-            <p>绿段含中心，金段仍过线但已分离。W 是含中心的连续角宽；T 是 ±30° 内全部过线段之和。中心天际线为 9.521860°（q = 1），峰顶方向为 9.497971°。八档依次为 .760 / .761 / .762 / .800 / .869 / .870 / .871 / .950；滑杆位置等距，q 数值非等距。</p>
+            <p>q = 量线仰角 ÷ 中心天际线仰角。绿段含中心，金段仍过线但已分离。W 是含中心的连续角宽；T 是 ±30° 内全部过线段之和。中心天际线为 9.521860°（q = 1），峰顶方向为 9.497971°。八档依次为 .760 / .761 / .762 / .800 / .869 / .870 / .871 / .950；滑杆位置等距，q 数值非等距。</p>
             <p>离散档位由全网格解析边线区间并集预计算，步进不代表地形精度。抬宽是靠近 6400 m 的理想化台地，两翼高度、坡度、雪色等一起改变；并非只改宽度。整条穿峰切面与峰顶不动。<a href="/method.html">数据许可与边界</a></p>
           </details>
         </div>
         <div class="control-foot">
-          <p id="fill-help">拖动看坡面如何抬升，再按住对照。</p>
+          <p id="fill-help">拖动抬升谷地，留意山脚与峰顶；按住看原貌。</p>
           <label class="check"
             ><input
               type="checkbox"
@@ -172,6 +175,7 @@
           <p id="explanation">
             填谷改变山脚附近的地形；峰顶相对眼睛的方向与仰角保持不变。亲手拖动，观察谷地与前景的遮挡。
           </p>
+          <div data-reading-context></div>
         </section>
       </div>
       </aside>
@@ -243,8 +247,7 @@
       ><span>一个固定站位，一次可还原的地形实验。</span>
     </footer>
     <noscript
-      >此实验需要 JavaScript 和支持 WebGL 2 的浏览器。方法与离线重建说明见项目
-      README。</noscript
+      >此实验需要 JavaScript 和支持 WebGL 2 的浏览器。<a href="/method.html#meili">阅读方法、模型条件与离线重建说明</a>。</noscript
     >
     <script type="module" src="/src/main.js"></script>
   </body>

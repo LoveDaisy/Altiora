@@ -45,7 +45,7 @@ async function evidence(p,s){
   assert.ok(view.markers[i].x>=9&&view.markers[i].x<=view.w-9&&view.markers[i].y>=9&&view.markers[i].y<=view.h-9,JSON.stringify({s:s.id,view}));
  }
  close(view.scale,view.w*5/60,.001);assert.equal(view.markers[1].tag,s.points.far_front_B10.los.visible?'circle':'path');
- assert.ok(view.title.includes(nf(s.eye_absolute_m)));assert.ok(view.legend.includes(nf(s.points.near_front_A10.relative_deg)));assert.ok(view.geometry.includes(nf(s.lon,8))&&view.geometry.includes(nf(s.lat,8)));
+ assert.ok(view.geometry.includes(nf(s.eye_absolute_m)));assert.ok(view.geometry.includes(nf(s.points.near_front_A10.relative_deg)));assert.ok(view.geometry.includes(nf(s.points.far_front_B10.elevation_deg)));assert.ok(view.geometry.includes(nf(s.target_angle_deg,3)));assert.match(view.legend,/同一近坡点/);assert.doesNotMatch(view.legend,/\d/);assert.ok(view.geometry.includes(nf(s.lon,8))&&view.geometry.includes(nf(s.lat,8)));
  for(const k of ['9','10']){const d=s.first_hits[k]?.distance_m;assert.ok(view.readings.includes(d<1000?nf(d,1):nf(d/1000,2)));}
  assert.ok(view.readings.includes(nf(s.relative10.angle_deg,4)));frames.push({id:s.id,distance_from_A_m:s.distance_from_A_m,farVisible:s.points.far_front_B10.los.visible,...view});
 }
