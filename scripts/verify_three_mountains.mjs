@@ -82,9 +82,9 @@ try {
       assert.equal(boxes.overflow, false);
       assert.ok(boxes.scene.top >= boxes.title.bottom && boxes.scene.bottom <= viewport.height, JSON.stringify(boxes));
       assert.ok(boxes.control.top >= 0 && boxes.control.bottom <= viewport.height, JSON.stringify(boxes));
-      // Keyboard order: brand, each mountain in visual order, then methods.
+      // Keyboard order: brand, each mountain in visual order, Wonderloom return, then methods.
       await page.locator('.site-brand').focus();
-      for (const href of ['/', '/gongga.html', '/namcha.html', spec.method]) {
+      for (const href of ['/', '/gongga.html', '/namcha.html', 'https://wonderloom.space/projects/altiora/', spec.method]) {
         await page.keyboard.press('Tab');
         assert.equal(await page.evaluate(() => document.activeElement.getAttribute('href')), href);
       }
