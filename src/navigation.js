@@ -17,7 +17,7 @@ export function mountNavigation() {
   header.innerHTML = `<a class="site-brand" href="/">Altiora · 寻找高山</a>
     <nav aria-label="山名导航">${mountains.map(([id, href, name]) =>
       `<a href="${href}"${id === mountain ? ' aria-current="page"' : ''}>${name}</a>`).join('')}</nav>
-    <a class="method-link" href="${method}">数据与方法</a><a class="reading-jump reading-nav" href="#reading">文章·研究 ↗</a>`;
+    <a class="wonderloom-link" href="https://wonderloom.space/projects/altiora/">← Wonderloom</a><a class="method-link" href="${method}">数据与方法</a><a class="reading-jump reading-nav" href="#reading">文章·研究 ↗</a>`;
   const revealHash = () => {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }

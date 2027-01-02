@@ -44,7 +44,7 @@ try{
   await page.setViewportSize({width,height:568});
   await page.locator('#wall-details').evaluate(el=>{el.open=true;});
   for(const name of ['narrow','wall']) {
-   await page.selectOption('#wall-case',name);
+   await page.locator(`[data-wall-case="${name}"]`).click();
    for(const index of width===320?[5,0,1,2,3,4,6,7]:[5]) {
     await page.locator('#wall-level').evaluate((el,i)=>{el.value=i;el.dispatchEvent(new Event('input'));},index);await settle();
     const hold=page.locator('#hold-original');await hold.scrollIntoViewIfNeeded();
@@ -68,7 +68,7 @@ try{
  await page.locator('#wall-details').evaluate(el=>{el.open=false;});
  await page.setViewportSize({width:1366,height:768});await page.evaluate(()=>scrollTo(0,0));await settle();
  for(const name of ['real','narrow','wall']){
-  await page.selectOption('#wall-case',name);await settle();
+  await page.locator(`[data-wall-case="${name}"]`).click();await settle();
   assert.deepEqual(await page.evaluate(()=>experiment.camera.projectionMatrix.toArray()),frame.camera);
   assert.deepEqual(await page.evaluate(()=>experiment.snapshot().section),frame.section);
   await page.evaluate(()=>{window.still=rgb();});
@@ -124,14 +124,14 @@ try{
  assert.equal(await page.locator('#wall-overlay').isVisible(),false);
  assert.equal(await page.evaluate(()=>eq(changed,rgb())),true);await shot('wall-clean');
  await page.locator('#wall-lines').check();
- await page.selectOption('#wall-case','real');await page.locator('#wall-before').click();await shot('real-760-detail');
+ await page.locator('[data-wall-case="real"]').click();await page.locator('#wall-before').click();await shot('real-760-detail');
  await page.locator('#wall-level').evaluate(el=>{el.value=1;el.dispatchEvent(new Event('input'));});await settle();await checkZoom('real',.761);
  await page.locator('#wall-after').click();await settle();await checkZoom('real',.762);await shot('real-762-detail');
  await page.locator('#wall-details summary').click();
  for(const width of [320,390]){
   await page.setViewportSize({width,height:568});await page.evaluate(()=>scrollTo(0,0));await settle();
   for(const name of ['wall','narrow','real']){
-   await page.selectOption('#wall-case',name);await settle();
+   await page.locator(`[data-wall-case="${name}"]`).click();await settle();
    const r=await page.locator('.scene').boundingBox();assert.ok(r.y>=0&&r.y+r.height<568);
   }
   await page.evaluate(()=>scrollTo(0,0));await shot('mobile-'+width);
@@ -142,7 +142,7 @@ try{
   assert.ok(visible.scene[0]>=0&&visible.scene[1]<568&&visible.readout[1]<=568,JSON.stringify(visible));assert.equal(visible.overflow,false);
   records.push({width,drag:visible});await shot('mobile-drag-'+width);
  }
- await page.selectOption('#wall-case','wall');await page.locator('#wall-before').click();await settle();
+ await page.locator('[data-wall-case="wall"]').click();await page.locator('#wall-before').click();await settle();
  await hold.scrollIntoViewIfNeeded();const wallHold=await hold.boundingBox();
  await page.mouse.move(wallHold.x+wallHold.width/2,wallHold.y+wallHold.height/2);await page.mouse.down();await settle();
  assert.equal(await page.evaluate(()=>experiment.wall.name),'real');await shot('mobile-wall-held');await page.mouse.up();await settle();

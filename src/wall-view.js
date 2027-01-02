@@ -24,7 +24,8 @@ export function makeWallView(model,camera,viewport) {
     $('wall-q').textContent=level.q.toFixed(3);
     $('wall-level').value=index;
     $('wall-level').setAttribute('aria-valuetext',`q ${level.q.toFixed(3)}，连续角宽 ${level.connectedDegrees.toFixed(5)} 度`);
-    $('wall-readout').innerHTML=`<span>中心连续 W <b>${level.connectedDegrees.toFixed(5)}°</b></span><span>±30° 总宽 T <b>${level.totalDegrees.toFixed(5)}°</b></span>`;
+    document.querySelectorAll('[data-wall-case]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.wallCase===name)));
+    $('wall-readout').innerHTML=`<span>中心连续 W <b title="${level.connectedDegrees.toFixed(5)}°">${level.connectedDegrees.toFixed(1)}°</b></span><span>±30° 总宽 T <b title="${level.totalDegrees.toFixed(5)}°">${level.totalDegrees.toFixed(1)}°</b></span>`;
     const s=rec.saddle;
     $('wall-before').disabled=$('wall-after').disabled=!s;
     $('wall-feedback').textContent=s
@@ -35,7 +36,7 @@ export function makeWallView(model,camera,viewport) {
     for(const [a,b] of level.intervalsDegrees) drawing+=`<path d="${line(a,b,level.elevationDegrees)}" stroke="${a<=0&&b>=0?'#167963':'#dba042'}" stroke-width="3"/>`;
     if(s){
       const [x,y]=project(s.azimuthDegrees,s.elevationDegrees);
-      drawing+=`<circle cx="${x}" cy="${y}" r="7" stroke="#9e3e68" stroke-width="1.5"/><path d="M${x+7},${y}l20,-24" stroke="#9e3e68"/><text x="${x+30}" y="${y-24}">鞍部 · 数值放大见下</text>`;
+      drawing+=`<circle cx="${x}" cy="${y}" r="7" stroke="#9e3e68" stroke-width="1.5"/><path d="M${x+7},${y}l20,-24" stroke="#9e3e68"/><text x="${x+30}" y="${y-24}">鞍部</text>`;
     }
     overlay.innerHTML=drawing;
     if(!s){ $('wall-zoom-note').textContent='此态用于三态比较。切到真实或抬宽态，亲手跨过已核验的鞍部。';return; }
