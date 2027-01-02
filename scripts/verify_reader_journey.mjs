@@ -122,7 +122,7 @@ try {
         assert.match(await page.locator('[data-reading-context] details').innerText(), /不叠加整体填谷/);
       } else {
         for (const name of ['narrow', 'wall']) {
-          await page.selectOption('#wall-case', name);
+          await page.locator(`[data-wall-case="${name}"]`).click();
           assert.equal(await page.evaluate(() => experiment.wall.name), name);
           await shot('meili-wings-' + name, { mode, name });
         }

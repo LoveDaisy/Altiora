@@ -159,6 +159,10 @@ footer { display: flex; justify-content: space-between; color: var(--muted); fon
 #wall-overlay text { fill: #73304d; stroke: #f5f6f5; stroke-width: 2.5px; paint-order: stroke; font-size: 11px; }
 .wall-mode .scene { height: auto; aspect-ratio: 2; }
 #wall-case { width: 100%; margin: 5px 0 12px; padding: 6px; border: 0; background: #f5f6f5; }
+.wall-case-buttons { display: flex; gap: 4px; margin: 6px 0 6px; }
+.wall-case-buttons button { flex: 1; min-height: 34px; padding: 4px 6px; font-size: 13px; background: #f5f6f5; }
+.wall-case-buttons button[aria-pressed="true"] { background: #293c43; color: #fff; font-weight: 500; }
+.wall-case-select { display: none; }
 #wall-controls .slider-title label { font-size: 14px; }
 #wall-q { font-size: 20px; }
 .wall-presets { display: flex; gap: 4px; }

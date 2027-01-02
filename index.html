@@ -21,7 +21,7 @@
             先猜：把澜沧江大峡谷填平，雪山会矮多少？
           </p>
         </div>
-        <span class="experiment">表面模型 · 假想填谷</span>
+        <span class="experiment">飞来寺固定视点 · 地形实验</span>
       </div>
       <div class="explorer" data-ui>
       <div class="mountain-column">
@@ -80,7 +80,12 @@
         </div>
         <div id="wall-controls" hidden>
           <label for="wall-case">固定剖面，只改两翼</label>
-          <select id="wall-case"><option value="real">真实地形</option><option value="narrow">假想 · 两翼降低</option><option value="wall">假想 · 两翼抬宽</option></select>
+          <div class="wall-case-buttons" role="group" aria-label="快捷切换山墙两翼">
+            <button type="button" data-wall-case="real" aria-pressed="true">真实两翼</button>
+            <button type="button" data-wall-case="narrow" aria-pressed="false">降低两翼</button>
+            <button type="button" data-wall-case="wall" aria-pressed="false">抬宽两翼</button>
+          </div>
+          <select id="wall-case" class="wall-case-select"><option value="real">真实地形</option><option value="narrow">假想 · 两翼降低</option><option value="wall">假想 · 两翼抬宽</option></select>
           <div class="slider-title"><label for="wall-level">山不动，抬一条量线</label><output id="wall-q"></output></div>
           <p id="wall-level-help">向右抬高量线，观察山墙何处断开；八档非等距。</p>
           <input id="wall-level" type="range" min="0" max="7" step="1" value="3" aria-describedby="wall-level-help wall-feedback" />
@@ -243,7 +248,7 @@
       </details>
     </main>
     <footer>
-      <span>Altiora · 寻找高山</span
+      <span>Altiora · 寻找高山 · <a href="https://wonderloom.space/projects/altiora/">Wonderloom 项目</a> · <a href="https://wonderloom.space/writing/mountains/">系列文章</a></span
       ><span>一个固定站位，一次可还原的地形实验。</span>
     </footer>
     <noscript

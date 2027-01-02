@@ -371,6 +371,11 @@ async function init() {
   $("mode-local").addEventListener("click", () => setMode("local"));
   $('mode-wall').addEventListener('click',()=>setMode('wall'));
   $('wall-case').addEventListener('change',e=>{wallName=e.target.value;setMode('wall');});
+  document.querySelectorAll('[data-wall-case]').forEach(btn=>btn.addEventListener('click',()=>{
+    wallName=btn.dataset.wallCase;
+    $('wall-case').value=wallName;
+    setMode('wall');
+  }));
   function setWallLevel(index) { wallIndex=Math.max(0,Math.min(wallData.levels.length-1,Number(index)));drawWall(); }
   $('wall-level').addEventListener('input',e=>setWallLevel(e.target.value));
   $('wall-lines').addEventListener('change',drawWall);

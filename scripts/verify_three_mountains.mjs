@@ -82,9 +82,9 @@ try {
       assert.equal(boxes.overflow, false);
       assert.ok(boxes.scene.top >= boxes.title.bottom && boxes.scene.bottom <= viewport.height, JSON.stringify(boxes));
       assert.ok(boxes.control.top >= 0 && boxes.control.bottom <= viewport.height, JSON.stringify(boxes));
-      // Keyboard order: brand, each mountain in visual order, then methods.
+      // Keyboard order: brand, each mountain in visual order, Wonderloom return, then methods.
       await page.locator('.site-brand').focus();
-      for (const href of ['/', '/gongga.html', '/namcha.html', spec.method]) {
+      for (const href of ['/', '/gongga.html', '/namcha.html', 'https://wonderloom.space/projects/altiora/', spec.method]) {
         await page.keyboard.press('Tab');
         assert.equal(await page.evaluate(() => document.activeElement.getAttribute('href')), href);
       }
@@ -145,7 +145,7 @@ try {
     assert.match(await page.locator('#wall-details').textContent(), /量线仰角.*中心天际线仰角.*八档/s);
   await page.locator('#wall-details summary').click();
   for (const [name, index, expectedWidth] of [['real', 2, .872996], ['real', 3, 3.657606], ['wall', 5, .001349]]) {
-    await page.selectOption('#wall-case', name);
+    await page.locator(`[data-wall-case="${name}"]`).click();
     await page.locator('#wall-level').fill(String(index)); await settle(page);
     const record = await page.evaluate(() => {
       const s = experiment.wall, rec = s.intervalsDegrees;
@@ -162,14 +162,14 @@ try {
     if (record.pixels >= 1) assert.doesNotMatch(record.note, /小于一像素/);
     wall.push(record);
   }
-  await page.selectOption('#wall-case', 'real');
+  await page.locator('[data-wall-case="real"]').click();
   for (const [index, expected] of [[0, /尚未在此鞍部形成断口/], [7, /已越过此鞍部.*一侧已无过线段/]]) {
     await page.locator('#wall-level').fill(String(index)); await settle(page);
     assert.match(await page.locator('#wall-zoom-note').textContent(), expected);
     if (index === 7) assert.equal(await page.evaluate(() => experiment.wall.intervalsDegrees.length), 1);
     wall.push({ name: 'real', q: await page.evaluate(() => experiment.wall.q), note: await page.locator('#wall-zoom-note').textContent() });
   }
-  await page.selectOption('#wall-case', 'narrow');
+  await page.locator('[data-wall-case="narrow"]').click();
   assert.equal(await page.locator('#wall-zoom').isVisible(), false);
   assert.equal(await page.locator('#wall-zoom').evaluate(e => e.getBoundingClientRect().height), 0);
   await page.setViewportSize({ width: 320, height: 568 });
@@ -178,7 +178,7 @@ try {
     assert.equal(await page.locator('#wall-zoom').evaluate(e => e.getBoundingClientRect().height), 0);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
   }
-  await page.selectOption('#wall-case', 'wall'); await page.locator('#wall-before').click();
+  await page.locator('[data-wall-case="wall"]').click(); await page.locator('#wall-before').click();
   await page.locator('#wall-readout').scrollIntoViewIfNeeded(); await settle(page);
   const coVisible = await page.evaluate(() => ({ scene: document.querySelector('.scene').getBoundingClientRect().toJSON(), readout: document.querySelector('#wall-readout').getBoundingClientRect().toJSON() }));
   assert.ok(coVisible.scene.top >= 0 && coVisible.scene.bottom <= 568 && coVisible.readout.bottom <= 568, JSON.stringify(coVisible));
@@ -210,8 +210,7 @@ try {
       assert.equal(formerlyOccluded.reachable, false);
       await oldRule.evaluate(e => e.remove());
     }
-    await reachable('#wall-case'); await mobile.locator('#wall-case').tap();
-    await mobile.keyboard.press('Escape'); await mobile.selectOption('#wall-case', 'wall');
+    await reachable('[data-wall-case="wall"]'); await mobile.locator('[data-wall-case="wall"]').tap();
     await reachable('#wall-level');
     const range = await mobile.locator('#wall-level').boundingBox();
     await mobile.locator('#wall-level').tap({ position: { x: range.width * .95, y: range.height / 2 } });
@@ -327,9 +326,9 @@ try {
       await page.keyboard.press('Space'); await settle(page);
       assert.equal(await page.evaluate(() => scrollY), after);
       await page.keyboard.press('Tab'); await settle(page);
-      const nextTab = mode === 'wall' ? 'wall-case' : mode === 'local' ? 'mode-wall' : 'mode-local';
-      assert.equal(await page.evaluate(() => document.activeElement.id), nextTab);
-      const nextFocus = await centerHit(page, `#${nextTab}`, false);
+      const nextTab = mode === 'wall' ? '[data-wall-case="real"]' : mode === 'local' ? '#mode-wall' : '#mode-local';
+      assert.equal(await page.evaluate(sel => document.activeElement === document.querySelector(sel), nextTab), true);
+      const nextFocus = await centerHit(page, nextTab, false);
       assert.ok(nextFocus.reachable && nextFocus.focused && nextFocus.focusVisible && nextFocus.focusRingVisible, JSON.stringify(nextFocus));
       modeSwitches.push({ viewport, mode, before, after, focus, nextTab, nextFocus });
       if (mode === 'wall') await page.screenshot({ path: path.join(out, `mode-switch-${viewport.width}.jpg`), type: 'jpeg', quality: 86 });
