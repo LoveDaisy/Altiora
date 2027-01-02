@@ -190,6 +190,7 @@ function drawAngle() {
   const {ctx,w,h}=prepare($('#angle'));
   ctx.fillStyle='#e5ebe7';ctx.fillRect(0,0,w,h);ctx.font='11px system-ui';
   const ox=25,oy=h-24,r=Math.min(w-70,h-32);
+  if(r<=0) return;
   const point=(a,length=r)=>[ox+length*Math.cos(a*Math.PI/180),oy-length*Math.sin(a*Math.PI/180)];
   const ray=(a,color,dashed=false)=>{const [x,y]=point(a);ctx.strokeStyle=color;ctx.lineWidth=2;ctx.setLineDash(dashed?[4,3]:[]);ctx.beginPath();ctx.moveTo(ox,oy);ctx.lineTo(x,y);ctx.stroke();ctx.setLineDash([]);};
   ctx.fillStyle='#b6c8cf';ctx.beginPath();ctx.moveTo(ox,oy);ctx.arc(ox,oy,r,-9*Math.PI/180,-5*Math.PI/180);ctx.closePath();ctx.fill();
